@@ -21,7 +21,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4482,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -104,7 +104,7 @@
             {
               "node_type": "item",
               "title": "DistiLLM-2: A Contrastive Approach Boosts the Distillation of LLMs",
-              "description": "2025-03-10 · Direct OPD · CodeDistiLLM-2 applies skewed forward divergence to teacher-generated responses and skewed reverse divergence to student-generated responses. The paper proposes adaptive skew and loss weighting; student responses are generated before each epoch and reused within it.",
+              "description": "2025-03-10 · Hybrid OPD · CodeDistiLLM-2 applies skewed forward divergence to teacher-generated responses and skewed reverse divergence to student-generated responses. The paper proposes adaptive skew and loss weighting; student responses are generated before each epoch and reused within it.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -439,7 +439,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4482,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -876,7 +876,7 @@
             {
               "node_type": "item",
               "title": "Multi-Rollout On-Policy Distillation via Peer Successes and Failures",
-              "description": "2026-05-12 · Hybrid OPD · CodeFor each prompt, the student generates multiple rollouts that a verifier divides into successes and failures. A teacher uses other rollouts from the group to supervise each target rollout through token-level divergence; the approach depends on reliable success labels and available peers.",
+              "description": "2026-05-12 · Direct OPD · CodeFor each prompt, the student generates multiple rollouts that a verifier divides into successes and failures. A teacher uses other rollouts from the group to supervise each target rollout through token-level divergence; the approach depends on reliable success labels and available peers.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -938,8 +938,29 @@
             },
             {
               "node_type": "item",
+              "title": "Breaking the Tokenizer Barrier: On-Policy Distillation across Model Families",
+              "description": "2026-06-08 · Direct OPD · CodeThis cross-tokenizer method aligns student responses and teacher retokenizations into synchronized text chunks, then distributes teacher path likelihoods across student tokens. Two post-SFT comparisons evaluate the full recipe; they do not prove optimal allocation or lossless vocabulary mapping.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1262804542,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-06-09T07:16:21Z",
+                "open_issues": 1,
+                "owner": "ivanniu",
+                "repo": "On-Policy-Distill",
+                "stars": 17,
+                "topics": []
+              },
+              "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
               "title": "A Dual-Space Framework for General Knowledge Distillation of Large Language Models",
-              "description": "2025-04-15 · Direct OPD · CodeDSKD constructs comparable teacher and student output spaces through learned projections. Cross-tokenizer losses use exactly aligned positions; the student-space term also masks positions where the projected teacher fails to reproduce its top prediction. The method does not provide a lossless mapping between arbitrary tokenizers.",
+              "description": "2025-04-15 · Hybrid OPD · CodeDSKD constructs comparable teacher and student output spaces through learned projections. Cross-tokenizer losses use exactly aligned positions; the student-space term also masks positions where the projected teacher fails to reproduce its top prediction. The method does not provide a lossless mapping between arbitrary tokenizers.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -973,27 +994,6 @@
                 "open_issues": 0,
                 "owner": "Echochef",
                 "repo": "OPD-Aha",
-                "stars": 16,
-                "topics": []
-              },
-              "first_seen": "2026-10-05T19:03:38.723Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Breaking the Tokenizer Barrier: On-Policy Distillation across Model Families",
-              "description": "2026-06-08 · Direct OPD · CodeThis cross-tokenizer method aligns student responses and teacher retokenizations into synchronized text chunks, then distributes teacher path likelihoods across student tokens. Two post-SFT comparisons evaluate the full recipe; they do not prove optimal allocation or lossless vocabulary mapping.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1262804542,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-06-09T07:16:21Z",
-                "open_issues": 1,
-                "owner": "ivanniu",
-                "repo": "On-Policy-Distill",
                 "stars": 16,
                 "topics": []
               },
@@ -1304,6 +1304,27 @@
             },
             {
               "node_type": "item",
+              "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
+              "description": "2026-11-24 · Direct OPD · CodeSTAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official implementation of STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation.",
+                "homepage": null,
+                "id": 1471348193,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T09:41:25Z",
+                "open_issues": 0,
+                "owner": "xiaolingdudu",
+                "repo": "STAR",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-11-27T19:20:29.043Z"
+            },
+            {
+              "node_type": "item",
               "title": "Stable On-Policy Distillation through Adaptive Target Reformulation",
               "description": "2026-01-12 · Direct OPD · CodeVeto forms a product target from teacher probabilities and a detached student contribution. Its fixed-coefficient comparison tests target reweighting independently of annealing; the paper's parameter-gradient stability guarantee is not established by that empirical result.",
               "children": [],
@@ -1322,27 +1343,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
-            },
-            {
-              "node_type": "item",
-              "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
-              "description": "2026-11-24 · Direct OPD · CodeSTAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official implementation of STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation.",
-                "homepage": null,
-                "id": 1471348193,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T09:41:25Z",
-                "open_issues": 0,
-                "owner": "xiaolingdudu",
-                "repo": "STAR",
-                "stars": 2,
-                "topics": []
-              },
-              "first_seen": "2026-11-27T19:20:29.043Z"
             },
             {
               "node_type": "item",
@@ -1447,11 +1447,11 @@
                 "id": 1072725553,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T18:31:37Z",
-                "open_issues": 1070,
+                "last_commit": "2026-11-28T07:04:39Z",
+                "open_issues": 1073,
                 "owner": "radixark",
                 "repo": "miles",
-                "stars": 3420,
+                "stars": 3421,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -1990,7 +1990,7 @@
             {
               "node_type": "item",
               "title": "TCOD: Exploring Temporal Curriculum in On-Policy Distillation for Multi-turn Autonomous Agents",
-              "description": "2026-04-27 · Direct OPD · CodeTCOD addresses rising divergence across turns in interactive distillation by gradually extending the student’s training horizon. One variant lengthens student-generated prefixes; another starts student suffixes after successful teacher-executed prefixes, which require pre-collected trajectories and do not contribute gradients.",
+              "description": "2026-04-27 · Hybrid OPD · CodeTCOD addresses rising divergence across turns in interactive distillation by gradually extending the student’s training horizon. One variant lengthens student-generated prefixes; another starts student suffixes after successful teacher-executed prefixes, which require pre-collected trajectories and do not contribute gradients.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2312,7 +2312,7 @@
                 "open_issues": 2,
                 "owner": "Thinking-Space",
                 "repo": "Rethinking-OPD",
-                "stars": 1079,
+                "stars": 1080,
                 "topics": [
                   "llms",
                   "mechanism",
@@ -2802,7 +2802,7 @@
                 "open_issues": 75,
                 "owner": "QwenLM",
                 "repo": "Qwen3",
-                "stars": 27773,
+                "stars": 27774,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2823,7 +2823,7 @@
                 "open_issues": 23,
                 "owner": "XiaomiMiMo",
                 "repo": "MiMo-V2-Flash",
-                "stars": 1404,
+                "stars": 1403,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2844,7 +2844,7 @@
                 "open_issues": 0,
                 "owner": "LAMDA-effML",
                 "repo": "AdaFlash",
-                "stars": 134,
+                "stars": 135,
                 "topics": [
                   "diffusion-language-models",
                   "efficient-inference",
@@ -2871,7 +2871,7 @@
                 "open_issues": 1,
                 "owner": "Tencent",
                 "repo": "WeMM-Ecom",
-                "stars": 77,
+                "stars": 80,
                 "topics": [
                   "e-commerce",
                   "mllms",
@@ -2896,7 +2896,7 @@
                 "open_issues": 1,
                 "owner": "DeepExperience",
                 "repo": "HyperEyes",
-                "stars": 77,
+                "stars": 78,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2983,11 +2983,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:17:17Z",
-                "open_issues": 11269,
+                "last_commit": "2026-11-28T15:11:39Z",
+                "open_issues": 11276,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97709,
+                "stars": 97757,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -3025,11 +3025,11 @@
                 "id": 881221486,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:06:43Z",
-                "open_issues": 1568,
+                "last_commit": "2026-11-28T02:48:32Z",
+                "open_issues": 1574,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24374,
+                "stars": 24386,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3047,10 +3047,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T21:18:57Z",
-                "open_issues": 172,
+                "open_issues": 161,
                 "owner": "thinking-machines-lab",
                 "repo": "tinker-cookbook",
-                "stars": 4365,
+                "stars": 4369,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -3071,7 +3071,7 @@
                 "open_issues": 131,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2979,
+                "stars": 2980,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3116,7 +3116,7 @@
             {
               "node_type": "item",
               "title": "Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models",
-              "description": "2024-01-02 · Background · CodeSPIN repeatedly generates responses from a previous version of a supervised fine-tuned model and trains the next version to favor existing human demonstrations over those responses. Its comparison target is a fixed demonstration dataset, not a teacher’s token distributions on current student rollouts.",
+              "description": "2024-01-02 · Background · CodeSPIN repeatedly generates responses from a previous version of a supervised fine-tuned model and trains the next version to favor existing SFT demonstrations over those responses. Its comparison target is a fixed demonstration dataset, not a teacher’s token distributions on current student rollouts.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3260,7 +3260,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:20:29.043Z",
+    "last_updated": "2026-11-28T17:56:33.840Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of papers and resources on On-Policy Distillation for Large Language Models.",
@@ -3268,11 +3268,11 @@
       "id": 1201758422,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-27T12:51:11Z",
+      "last_commit": "2026-11-28T16:10:18Z",
       "open_issues": 9,
       "owner": "nick7nlp",
       "repo": "Awesome-LLM-On-Policy-Distillation",
-      "stars": 598,
+      "stars": 599,
       "topics": [
         "awesome-list",
         "awesome-opd",
@@ -3289,7 +3289,7 @@
         "survey"
       ]
     },
-    "original_repository_sha": "e69718affa588a5332a964edaa06937a93721972",
+    "original_repository_sha": "db9d148906e5e0709c45fc62e45316876aec6749",
     "enhanced_repository": "enhansome/enhansome-Awesome-LLM-On-Policy-Distillation",
     "enhanced_repository_description": null,
     "title": "Awesome LLM On Policy Distillation with stars"
