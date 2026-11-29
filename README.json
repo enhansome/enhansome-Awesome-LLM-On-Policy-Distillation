@@ -54,7 +54,7 @@
                 "open_issues": 1,
                 "owner": "RUCBM",
                 "repo": "G-OPD",
-                "stars": 302,
+                "stars": 303,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -159,7 +159,7 @@
                 "open_issues": 2,
                 "owner": "LeapLabTHU",
                 "repo": "OPDVR",
-                "stars": 45,
+                "stars": 46,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -264,7 +264,7 @@
                 "open_issues": 0,
                 "owner": "597358816",
                 "repo": "Distilled-RL",
-                "stars": 13,
+                "stars": 12,
                 "topics": []
               },
               "first_seen": "2026-10-13T17:21:28.335Z"
@@ -472,7 +472,7 @@
                 "open_issues": 11,
                 "owner": "lasgroup",
                 "repo": "SDPO",
-                "stars": 1156,
+                "stars": 1157,
                 "topics": [
                   "distillation",
                   "llm",
@@ -721,7 +721,7 @@
                 "open_issues": 2,
                 "owner": "Yu-Fangxu",
                 "repo": "W2S-OPD",
-                "stars": 35,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -1084,7 +1084,7 @@
                 "open_issues": 0,
                 "owner": "AmberHeart",
                 "repo": "Uni-MOPD",
-                "stars": 10,
+                "stars": 11,
                 "topics": [
                   "knowledge-distillation",
                   "mixture-of-experts",
@@ -1226,6 +1226,27 @@
             },
             {
               "node_type": "item",
+              "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
+              "description": "2026-11-24 · Direct OPD · CodeSTAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official implementation of STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation.",
+                "homepage": null,
+                "id": 1471348193,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T09:41:25Z",
+                "open_issues": 0,
+                "owner": "xiaolingdudu",
+                "repo": "STAR",
+                "stars": 4,
+                "topics": []
+              },
+              "first_seen": "2026-11-27T19:20:29.043Z"
+            },
+            {
+              "node_type": "item",
               "title": "LastOPD: Taming Collapse in Latent On-Policy Distillation",
               "description": "2026-09-23 · Direct OPD · CodeLastOPD aligns the student’s final pre-head representation with the teacher’s on student-generated responses, then fades that latent loss into token-level distillation. The crossfade is motivated by observed collapse under continued latent supervision in the tested cross-size model pairs.",
               "children": [],
@@ -1304,27 +1325,6 @@
             },
             {
               "node_type": "item",
-              "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
-              "description": "2026-11-24 · Direct OPD · CodeSTAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official implementation of STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation.",
-                "homepage": null,
-                "id": 1471348193,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T09:41:25Z",
-                "open_issues": 0,
-                "owner": "xiaolingdudu",
-                "repo": "STAR",
-                "stars": 3,
-                "topics": []
-              },
-              "first_seen": "2026-11-27T19:20:29.043Z"
-            },
-            {
-              "node_type": "item",
               "title": "Stable On-Policy Distillation through Adaptive Target Reformulation",
               "description": "2026-01-12 · Direct OPD · CodeVeto forms a product target from teacher probabilities and a detached student contribution. Its fixed-coefficient comparison tests target reweighting independently of annealing; the paper's parameter-gradient stability guarantee is not established by that empirical result.",
               "children": [],
@@ -1360,7 +1360,7 @@
                 "open_issues": 0,
                 "owner": "HJSang",
                 "repo": "Delta-MOPD",
-                "stars": 1,
+                "stars": 2,
                 "topics": []
               },
               "first_seen": "2026-11-27T19:20:29.043Z"
@@ -1447,11 +1447,11 @@
                 "id": 1072725553,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T07:04:39Z",
-                "open_issues": 1073,
+                "last_commit": "2026-11-29T00:41:05Z",
+                "open_issues": 1075,
                 "owner": "radixark",
                 "repo": "miles",
-                "stars": 3421,
+                "stars": 3424,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -1920,7 +1920,7 @@
                 "open_issues": 77,
                 "owner": "Gen-Verse",
                 "repo": "OpenClaw-RL",
-                "stars": 5753,
+                "stars": 5752,
                 "topics": [
                   "async",
                   "coding",
@@ -2255,7 +2255,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-02T16:25:04Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "wgcyeo",
                 "repo": "HINT-SD",
                 "stars": 4,
@@ -2802,7 +2802,7 @@
                 "open_issues": 75,
                 "owner": "QwenLM",
                 "repo": "Qwen3",
-                "stars": 27774,
+                "stars": 27778,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2871,7 +2871,7 @@
                 "open_issues": 1,
                 "owner": "Tencent",
                 "repo": "WeMM-Ecom",
-                "stars": 80,
+                "stars": 82,
                 "topics": [
                   "e-commerce",
                   "mllms",
@@ -2896,7 +2896,7 @@
                 "open_issues": 1,
                 "owner": "DeepExperience",
                 "repo": "HyperEyes",
-                "stars": 78,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2983,11 +2983,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:11:39Z",
-                "open_issues": 11276,
+                "last_commit": "2026-11-29T14:02:39Z",
+                "open_issues": 11363,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97757,
+                "stars": 97824,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -3026,10 +3026,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T02:48:32Z",
-                "open_issues": 1574,
+                "open_issues": 1592,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24386,
+                "stars": 24397,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3047,10 +3047,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T21:18:57Z",
-                "open_issues": 161,
+                "open_issues": 165,
                 "owner": "thinking-machines-lab",
                 "repo": "tinker-cookbook",
-                "stars": 4369,
+                "stars": 4379,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -3068,10 +3068,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T01:33:19Z",
-                "open_issues": 131,
+                "open_issues": 133,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2980,
+                "stars": 2979,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3260,7 +3260,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:56:33.840Z",
+    "last_updated": "2026-11-29T18:31:02.802Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of papers and resources on On-Policy Distillation for Large Language Models.",
