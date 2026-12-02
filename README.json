@@ -21,7 +21,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4480,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -159,7 +159,7 @@
                 "open_issues": 2,
                 "owner": "LeapLabTHU",
                 "repo": "OPDVR",
-                "stars": 46,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -319,11 +319,11 @@
               "repo_info": {
                 "archived": false,
                 "description": null,
-                "homepage": null,
+                "homepage": "https://holi-lab.github.io/vOPD/",
                 "id": 1232726857,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-03T08:35:27Z",
+                "last_commit": "2026-12-02T03:24:41Z",
                 "open_issues": 1,
                 "owner": "holi-lab",
                 "repo": "vOPD",
@@ -439,7 +439,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4480,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -469,10 +469,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-01T13:51:47Z",
-                "open_issues": 11,
+                "open_issues": 15,
                 "owner": "lasgroup",
                 "repo": "SDPO",
-                "stars": 1157,
+                "stars": 1160,
                 "topics": [
                   "distillation",
                   "llm",
@@ -519,7 +519,7 @@
                 "open_issues": 9,
                 "owner": "siyan-zhao",
                 "repo": "OPSD",
-                "stars": 726,
+                "stars": 730,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -536,11 +536,11 @@
                 "id": 1237274132,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-27T14:13:20Z",
+                "last_commit": "2026-12-01T16:13:10Z",
                 "open_issues": 8,
                 "owner": "VisionOPD",
                 "repo": "Vision-OPD",
-                "stars": 357,
+                "stars": 358,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -561,7 +561,7 @@
                 "open_issues": 1,
                 "owner": "THU-BPM",
                 "repo": "RLCSD",
-                "stars": 118,
+                "stars": 119,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -749,6 +749,27 @@
             },
             {
               "node_type": "item",
+              "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+              "description": "2026-05-09 · Direct OPD · CodeOPHSD prepares teacher context through a dynamic reasoning harness and supervises direct student rollouts with a frozen initial teacher. Comparisons with static privileged context evaluate the complete preparation recipe, including additional harness computation.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2026] Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+                "homepage": "https://arxiv.org/abs/2605.08741",
+                "id": 1231018959,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-10-19T06:56:45Z",
+                "open_issues": 2,
+                "owner": "zzy1127",
+                "repo": "OPHSD-On-Policy-Harness-Self-Distillation",
+                "stars": 28,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:05:04.438Z"
+            },
+            {
+              "node_type": "item",
               "title": "Data-Efficient Autoregressive-to-Diffusion Language Models via On-Policy Distillation",
               "description": "2026-06-04 · Direct OPD · CodeOPDLM converts an autoregressive model into a diffusion language model by matching a frozen AR teacher at masked positions on student-generated denoising states. A block-size-four ablation finds comparable performance with random remasking of student completions, separating completion source from state selection.",
               "children": [],
@@ -767,27 +788,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
-              "description": "2026-05-09 · Direct OPD · CodeOPHSD prepares teacher context through a dynamic reasoning harness and supervises direct student rollouts with a frozen initial teacher. Comparisons with static privileged context evaluate the complete preparation recipe, including additional harness computation.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[NeurIPS 2026] Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
-                "homepage": "https://arxiv.org/abs/2605.08741",
-                "id": 1231018959,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-10-19T06:56:45Z",
-                "open_issues": 2,
-                "owner": "zzy1127",
-                "repo": "OPHSD-On-Policy-Harness-Self-Distillation",
-                "stars": 27,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:05:04.438Z"
             },
             {
               "node_type": "item",
@@ -1447,11 +1447,11 @@
                 "id": 1072725553,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T18:19:36Z",
-                "open_issues": 1075,
+                "last_commit": "2026-12-02T05:56:46Z",
+                "open_issues": 1082,
                 "owner": "radixark",
                 "repo": "miles",
-                "stars": 3425,
+                "stars": 3434,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -1472,7 +1472,7 @@
                 "open_issues": 7,
                 "owner": "idanshen",
                 "repo": "Self-Distillation",
-                "stars": 739,
+                "stars": 740,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -1489,11 +1489,11 @@
                 "id": 1237274132,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-27T14:13:20Z",
+                "last_commit": "2026-12-01T16:13:10Z",
                 "open_issues": 8,
                 "owner": "VisionOPD",
                 "repo": "Vision-OPD",
-                "stars": 357,
+                "stars": 358,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -1920,7 +1920,7 @@
                 "open_issues": 77,
                 "owner": "Gen-Verse",
                 "repo": "OpenClaw-RL",
-                "stars": 5752,
+                "stars": 5751,
                 "topics": [
                   "async",
                   "coding",
@@ -1951,11 +1951,11 @@
                 "id": 1238996909,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-15T09:42:26Z",
+                "last_commit": "2026-12-02T03:12:27Z",
                 "open_issues": 11,
                 "owner": "ZJU-REAL",
                 "repo": "SDAR",
-                "stars": 384,
+                "stars": 385,
                 "topics": [
                   "agentic-ai",
                   "agentic-skill",
@@ -2024,7 +2024,7 @@
                 "open_issues": 2,
                 "owner": "queen-project",
                 "repo": "queen",
-                "stars": 86,
+                "stars": 88,
                 "topics": []
               },
               "first_seen": "2026-10-13T17:21:28.335Z"
@@ -2400,7 +2400,7 @@
                 "open_issues": 0,
                 "owner": "caiyuchen-ustc",
                 "repo": "EffOPD",
-                "stars": 79,
+                "stars": 80,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -2799,10 +2799,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-01-09T03:05:47Z",
-                "open_issues": 75,
+                "open_issues": 73,
                 "owner": "QwenLM",
                 "repo": "Qwen3",
-                "stars": 27784,
+                "stars": 27792,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2819,7 +2819,7 @@
                 "id": 1116967234,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-29T02:37:22Z",
+                "last_commit": "2026-12-01T12:23:23Z",
                 "open_issues": 23,
                 "owner": "XiaomiMiMo",
                 "repo": "MiMo-V2-Flash",
@@ -2844,7 +2844,7 @@
                 "open_issues": 0,
                 "owner": "LAMDA-effML",
                 "repo": "AdaFlash",
-                "stars": 135,
+                "stars": 136,
                 "topics": [
                   "diffusion-language-models",
                   "efficient-inference",
@@ -2867,11 +2867,11 @@
                 "id": 1462519757,
                 "language": "Shell",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T16:58:31Z",
+                "last_commit": "2026-12-01T10:07:35Z",
                 "open_issues": 1,
                 "owner": "Tencent",
                 "repo": "WeMM-Ecom",
-                "stars": 85,
+                "stars": 90,
                 "topics": [
                   "e-commerce",
                   "mllms",
@@ -2983,11 +2983,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T22:33:14Z",
-                "open_issues": 11471,
+                "last_commit": "2026-12-02T06:24:51Z",
+                "open_issues": 11615,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97919,
+                "stars": 98008,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -3025,11 +3025,11 @@
                 "id": 881221486,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T12:29:58Z",
-                "open_issues": 1583,
+                "last_commit": "2026-12-02T07:29:30Z",
+                "open_issues": 1590,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24416,
+                "stars": 24433,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3046,11 +3046,11 @@
                 "id": 1019793048,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T21:18:57Z",
-                "open_issues": 179,
+                "last_commit": "2026-12-01T06:33:58Z",
+                "open_issues": 185,
                 "owner": "thinking-machines-lab",
                 "repo": "tinker-cookbook",
-                "stars": 4382,
+                "stars": 4396,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -3071,7 +3071,7 @@
                 "open_issues": 133,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2979,
+                "stars": 2981,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3129,7 +3129,7 @@
                 "open_issues": 25,
                 "owner": "uclaml",
                 "repo": "SPIN",
-                "stars": 1254,
+                "stars": 1255,
                 "topics": [
                   "deep-learning",
                   "fine-tuning",
@@ -3260,7 +3260,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:06:54.841Z",
+    "last_updated": "2026-12-02T07:32:58.259Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of papers and resources on On-Policy Distillation for Large Language Models.",
