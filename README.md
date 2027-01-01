@@ -17,7 +17,7 @@
   <a href="https://arxiv.org/abs/2604.00626"><strong>Read the survey</strong></a> &nbsp;·&nbsp; <a href="https://nick7nlp.github.io/OPDHub/"><strong>Explore OPDHub ↗</strong></a> &nbsp;·&nbsp; <a href="#browse-the-literature">Browse papers</a> &nbsp;·&nbsp; <a href="#citation">Cite</a>
 </p>
 
-<p align="center"><sub>397 entries · 144 with code · Updated&nbsp;2026&#8209;11&#8209;29</sub></p>
+<p align="center"><sub>464 entries · 155 with code · Updated&nbsp;2026&#8209;12&#8209;15</sub></p>
 
 A reading companion to **[A Survey of On-Policy Distillation for Large Language Models](https://arxiv.org/abs/2604.00626)**.
 
@@ -62,38 +62,38 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="objectives-and-update-rules"></a>
 
-<details><summary><strong>Objectives and update rules</strong>&nbsp;·&nbsp;67</summary>
+<details><summary><strong>Objectives and update rules</strong>&nbsp;·&nbsp;71</summary>
 
 *What does the student update optimize?*
 
 * **[MiniLLM: On-Policy Distillation of Large Language Models](https://arxiv.org/abs/2306.08543)**\ <sub>2023-06-14 · Hybrid OPD · [Code](https://github.com/microsoft/LMOps/tree/main/minillm) ⚠️ Archived</sub>\
   MiniLLM targets sequence-level reverse KL using student-generated responses and teacher probabilities. Its update separates an immediate full-vocabulary term from estimated future effects, with teacher-mixed sampling and other stabilizers; its reported evaluation centers on instruction following, not a general rule favoring reverse KL.
 
-* **[Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation](https://arxiv.org/abs/2602.12125)**\ <sub>2026-02-12 · Direct OPD · [Code](https://github.com/RUCBM/G-OPD) ⭐ 302 | 🐛 1 | 🌐 Python | 📅 2026-05-28</sub>\
+* **[Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation](https://arxiv.org/abs/2602.12125)**\ <sub>2026-02-12 · Direct OPD · [Code](https://github.com/RUCBM/G-OPD) ⭐ 307 | 🐛 1 | 🌐 Python | 📅 2026-05-28</sub>\
   Generalized on-policy distillation scores student-generated trajectories with a teacher-to-reference log-probability ratio, scales that implicit reward, and penalizes divergence from the reference. Its extrapolation variants are studied in math and code; using a teacher’s pre-RL checkpoint as the reference requires access to that checkpoint.
 
-* **[DistiLLM: Towards Streamlined Distillation for Large Language Models](https://arxiv.org/abs/2402.03898)**\ <sub>2024-02-06 · Hybrid OPD · [Code](https://github.com/jongwooko/distillm) ⭐ 270 | 🐛 7 | 🌐 Python | 📅 2025-03-13</sub>\
+* **[DistiLLM: Towards Streamlined Distillation for Large Language Models](https://arxiv.org/abs/2402.03898)**\ <sub>2024-02-06 · Hybrid OPD · [Code](https://github.com/jongwooko/distillm) ⭐ 269 | 🐛 7 | 🌐 Python | 📅 2025-03-13</sub>\
   DistiLLM combines skewed token-distribution matching with an adaptive schedule that draws from fixed data or a replay buffer of student-generated responses. Because buffered responses are reused after collection, its data strategy is partly off-policy rather than continuously fresh student rollout.
 
-* **[DAPD: Dual-Anchored Policy Distillation](https://arxiv.org/abs/2608.01735)**\ <sub>2026-08-03 · Direct OPD · [Code](https://github.com/uanu2002/DAPD) ⭐ 81 | 🐛 0 | 🌐 Python | 📅 2026-08-10</sub>\
+* **[DAPD: Dual-Anchored Policy Distillation](https://arxiv.org/abs/2608.01735)**\ <sub>2026-08-03 · Direct OPD · [Code](https://github.com/uanu2002/DAPD) ⭐ 83 | 🐛 0 | 🌐 Python | 📅 2026-12-06</sub>\
   DAPD addresses privilege illusion in on-policy self-distillation with a trainable, self-conditioned bridge. It aligns reference and rollout behavior along inference-context and privileged-context paths in both guidance directions, while retaining the original privileged-teacher supervision rather than replacing it entirely.
 
-* **[DistiLLM-2: A Contrastive Approach Boosts the Distillation of LLMs](https://arxiv.org/abs/2503.07067)**\ <sub>2025-03-10 · Hybrid OPD · [Code](https://github.com/jongwooko/distillm-2) ⭐ 73 | 🐛 6 | 🌐 Python | 📅 2025-06-27</sub>\
+* **[DistiLLM-2: A Contrastive Approach Boosts the Distillation of LLMs](https://arxiv.org/abs/2503.07067)**\ <sub>2025-03-10 · Hybrid OPD · [Code](https://github.com/jongwooko/distillm-2) ⭐ 72 | 🐛 6 | 🌐 Python | 📅 2025-06-27</sub>\
   DistiLLM-2 applies skewed forward divergence to teacher-generated responses and skewed reverse divergence to student-generated responses. The paper proposes adaptive skew and loss weighting; student responses are generated before each epoch and reused within it.
 
-* **[Self-Distilled Policy Gradient](https://arxiv.org/abs/2606.04036)**\ <sub>2026-06-02 · Hybrid OPD · [Code](https://github.com/lauyikfung/SDPG) ⭐ 56 | 🐛 2 | 🌐 Python | 📅 2026-06-15</sub>\
+* **[Self-Distilled Policy Gradient](https://arxiv.org/abs/2606.04036)**\ <sub>2026-06-02 · Hybrid OPD · [Code](https://github.com/lauyikfung/SDPG) ⭐ 57 | 🐛 2 | 🌐 Python | 📅 2026-06-15</sub>\
   SDPG combines outcome optimization, full-vocabulary reverse-KL matching to a privileged self-teacher, and fixed-reference regularization. Removing the teacher or reference component produces different accuracy, length, and entropy behavior in its mathematical-reasoning experiments.
 
-* **[On-policy Distillation with Verifiable Reward](https://arxiv.org/abs/2608.24696)**\ <sub>2026-08-25 · Hybrid OPD · [Code](https://github.com/LeapLabTHU/OPDVR) ⭐ 45 | 🐛 2 | 🌐 Python | 📅 2026-09-08</sub>\
+* **[On-policy Distillation with Verifiable Reward](https://arxiv.org/abs/2608.24696)**\ <sub>2026-08-25 · Hybrid OPD · [Code](https://github.com/LeapLabTHU/OPDVR) ⭐ 47 | 🐛 2 | 🌐 Python | 📅 2026-09-08</sub>\
   On student-generated reasoning trajectories, this method gates each sampled token’s teacher–student log-probability signal by verified correctness, retaining updates that reinforce correct responses or suppress incorrect ones. Its group-relative variant uses the sign, not the magnitude, of the group advantage; the reported tests concern mathematical reasoning.
 
 * **[Mismatch Matters: On-Policy Distillation Beyond Token Agreement](https://arxiv.org/abs/2608.09836)**\ <sub>2026-08-10 · Direct OPD · [Code](https://github.com/yzc-666/TIDE) ⭐ 19 | 🐛 1 | 🌐 Python | 📅 2026-09-15</sub>\
   TIDE diagnoses repetitive rollouts where local teacher agreement masks failure, then independently gates severe student-excess and student-deficit positions. It uses bounded Hellinger-shaped sampled-token suppression and teacher top-K cross-entropy to recover missing mass; its experiments concern mathematical reasoning with fixed external teachers.
 
-* **[Beyond Teacher Likelihood: Group-Calibrated On-Policy Distillation for Long-Context Reasoning](https://arxiv.org/abs/2608.19181)**\ <sub>2026-08-19 · Hybrid OPD · [Code](https://github.com/SolereZhang/GC-OPD) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-08-20</sub>\
+* **[Beyond Teacher Likelihood: Group-Calibrated On-Policy Distillation for Long-Context Reasoning](https://arxiv.org/abs/2608.19181)**\ <sub>2026-08-19 · Hybrid OPD · [Code](https://github.com/SolereZhang/GC-OPD) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-08-20</sub>\
   GC-OPD separately normalizes verifier rewards and mean teacher–student token scores within student rollout groups. It distributes their signed difference across tokens while retaining the original distillation advantage; the correction vanishes when either group-level signal has negligible variation.
 
-* **[When Are Teacher Tokens Reliable? Position-Weighted On-Policy Self-Distillation for Reasoning](https://arxiv.org/abs/2605.21606)**\ <sub>2026-05-20 · Direct OPD · [Code](https://github.com/SaFo-Lab/PW-OPSD) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2026-09-25</sub>\
+* **[When Are Teacher Tokens Reliable? Position-Weighted On-Policy Self-Distillation for Reasoning](https://arxiv.org/abs/2605.21606)**\ <sub>2026-05-20 · Direct OPD · [Code](https://github.com/SaFo-Lab/PW-OPSD) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-09-25</sub>\
   PW-OPSD increases position weights on clipped forward-KL supervision from a privileged-answer self-teacher and averages losses per sequence. Its reliability diagnostic concerns ambiguous candidate tokens on correct reasoning traces; the reported method changes both weighting and aggregation, limiting attribution to weighting alone.
 
 * **[Explain in Your Own Words: Improving Reasoning via Token-Selective Dual Knowledge Distillation](https://arxiv.org/abs/2603.13260)**\ <sub>2026-02-25 · Direct OPD · [Code](https://github.com/kmswin1/TSD-KD) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2026-11-15</sub>\
@@ -105,23 +105,44 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Distillation of Large Language Models via Concrete Score Matching](https://arxiv.org/abs/2509.25837)**\ <sub>2025-09-30 · Direct OPD · [Code](https://github.com/aailab-kaist/CSD) ⭐ 7 | 🐛 1 | 🌐 Python | 📅 2026-06-09</sub>\
   Concrete Score Distillation matches weighted teacher–student logit differences across vocabulary pairs, allowing additive logit shifts. Factorized weights make gradient computation linear in vocabulary size. The objective requires a shared vocabulary and can complement on-policy training without itself requiring student rollouts.
 
+* **[KL for a KL: On-Policy Distillation with Control Variate Baseline](https://arxiv.org/abs/2605.07865)**\ <sub>2026-05-08 · Direct OPD · [Code](https://github.com/holi-lab/vOPD) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-12-27</sub>\
+  vOPD subtracts a detached, action-independent estimate of the per-token negative reverse KL as a baseline for the sampled-token policy-gradient update. Its top-k variant approximates the baseline rather than truncating the distillation objective; the study evaluates token-level reasoning distillation, not sequence-level objectives.
+
 * **[1% of Tokens Can Be Enough: On Gradient Estimation in On-Policy Distillation](https://arxiv.org/abs/2609.24432)**\ <sub>2026-09-21 · Direct OPD · [Code](https://github.com/BruceSheng1202/IER-OPD) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-09-21</sub>\
   This study separates useful teacher corrections from the reliability of estimating their gradients from sampled tokens. It approximates a fixed-prefix signal-to-noise measure to select positions in student rollouts, alone or with usefulness scores; sparse supervision still requires generating and scoring complete trajectories in its implementation.
 
-* **[KL for a KL: On-Policy Distillation with Control Variate Baseline](https://arxiv.org/abs/2605.07865)**\ <sub>2026-05-08 · Direct OPD · [Code](https://github.com/holi-lab/vOPD) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-12-02</sub>\
-  vOPD subtracts a detached, action-independent estimate of the per-token negative reverse KL as a baseline for the sampled-token policy-gradient update. Its top-k variant approximates the baseline rather than truncating the distillation objective; the study evaluates token-level reasoning distillation, not sequence-level objectives.
+* **[PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation](https://arxiv.org/abs/2606.17199)**\ <sub>2026-06-15 · Direct OPD · [Code](https://github.com/EIT-NLP/PowerOPD) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-08-14</sub>\
+  PowerOPD replaces the detached teacher–student log-ratio coefficient on student-sampled tokens with a bounded, sign-preserving difference of powered token probabilities in a policy-gradient update. Its evaluations focus on mathematical reasoning and a limited set of teacher–student pairs.
 
 * **[AlignDistil: Token-Level Language Model Alignment as Adaptive Policy Distillation](https://arxiv.org/abs/2503.02832)**\ <sub>2025-03-04 · Direct OPD · [Code](https://github.com/songmzhang/AlignDistil) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-08-26</sub>\
   AlignDistil constructs a token-level target by extrapolating logits from normal and reverse preference-trained models, with token-specific weights based on their distributional difference. It matches this target on student-sampled prefixes, but also provides an off-policy loss on fixed responses.
 
-* **[PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation](https://arxiv.org/abs/2606.17199)**\ <sub>2026-06-15 · Direct OPD · [Code](https://github.com/EIT-NLP/PowerOPD) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-08-14</sub>\
-  PowerOPD replaces the detached teacher–student log-ratio coefficient on student-sampled tokens with a bounded, sign-preserving difference of powered token probabilities in a policy-gradient update. Its evaluations focus on mathematical reasoning and a limited set of teacher–student pairs.
-
 * **[When Top-K Misses the Decision: Tool-Call Drift in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2607.07050)**\ <sub>2026-07-08 · Analysis · [Code](https://github.com/shen-jiabin/decision-support-opd) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-08-27</sub>\
   The study diagnoses decision-critical coordinates omitted by teacher-only top-K support and compares support restoration with loss shaping. In the reported Qwen setting, Soft Clamp lowers over-calling from 14.2% to 9.0% while lowering required-call recall from 91.5% to 86.5%.
 
-* **[Matching Supervision to the Student's Learning Capacity: A Unified Framework for On-Policy Self-Distillation](https://arxiv.org/abs/2608.08176)**\ <sub>2026-08-08 · Direct OPD · [Code](https://github.com/lauvlalala/USD) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-08-08</sub>\
-  The method jointly adjusts soft token weights and how much reference context a privileged self-teacher sees while scoring student rollouts. A fixed learning-difficulty budget drives both controls through online updates; it is a capacity model, not a measured or automatically changing student-capacity limit.
+* **[Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation](https://arxiv.org/abs/2612.12990)**\ <sub>2026-12-08 · Direct OPD</sub>\
+  VISOR combines segment-level reinforcement learning with self-distillation informed by verifier feedback on the student's reasoning.
+
+* **[Match While Alive: A Survival View of On-Policy Trajectory Distillation](https://arxiv.org/abs/2612.12553)**\ <sub>2026-12-08 · Direct OPD</sub>\
+  Cox-OPD models how long a trajectory remains viable and uses a hazard estimate to allocate credit over time.
+
+* **[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310)**\ <sub>2026-12-06 · Direct OPD</sub>\
+  ECOS studies how extrapolating the teaching reward can concentrate the policy too quickly.
+
+* **[Causally De-duplicated On-Policy Distillation](https://arxiv.org/abs/2612.08461)**\ <sub>2026-12-05 · Direct OPD</sub>\
+  CD-OPD estimates local dependencies to avoid repeatedly charging later decisions for an earlier discrepancy.
+
+* **[Student Decisions Also Matter in On-Policy Distillation](https://arxiv.org/abs/2612.01081)**\ <sub>2026-12-01 · Direct OPD</sub>\
+  SSA protects decisions on successful student trajectories when the teacher undervalues the corresponding tokens.
+
+* **[Progress-Aware On-Policy Distillation for Multimodal Agents](https://arxiv.org/abs/2611.40952)**\ <sub>2026-11-30 · Direct OPD</sub>\
+  Delta-OPD tracks changes in readiness using the reference answer and varies the direction of distribution matching with progress.
+
+* **[Fork Preference Distillation](https://arxiv.org/abs/2611.39843)**\ <sub>2026-11-29 · Direct OPD</sub>\
+  Fork Preference Distillation trains relative preferences between two alternatives at a student prefix. Neither alternative has to be the sampled token.
+
+* **[Reconciling Conflicting Signals in LLM Post-Training](https://arxiv.org/abs/2611.37385)**\ <sub>2026-11-27 · Direct OPD</sub>\
+  MOPA adapts the treatment of disagreement between teacher feedback and a verifier.
 
 * **[Contrastive On-Policy Self-Distillation for LLM Unlearning](https://arxiv.org/abs/2611.31932)**\ <sub>2026-11-24 · Hybrid OPD</sub>\
   Contrastive On-Policy Self-Distillation constructs an unlearning target from ordinary and privileged forget-context predictions of a frozen pre-unlearning model. The student matches the inverse contrastive target on its own responses while retaining a language-model loss, examining the balance between forgetting and utility.
@@ -168,9 +189,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[WDL-OPD: Weak-Driven On-Policy Distillation via Mixture-Constrained Co-Training](https://arxiv.org/abs/2608.09447)**\ <sub>2026-08-10 · Direct OPD</sub>\
   An anchor policy supplies all rollouts while a trainable auxiliary evaluates the same prefixes; both receive gradients from matching their geometric token-distribution mixture to a frozen teacher. The reported stability evidence is descriptive because initialization, curriculum, and compute are not fully matched across comparisons.
 
-* **[Adaptive Supervised Anchoring for On-Policy Self-Distillation](https://arxiv.org/abs/2608.07935)**\ <sub>2026-08-08 · Hybrid OPD</sub>\
-  SDS separates teacher-distribution matching on student-generated prefixes from supervised anchoring on canonical answer prefixes. Its fixed-weight variants provide evidence about this context separation, independently of the unspecified similarity operator used by the adaptive variant.
-
 * **[SPOT: Sparse Probing and Outcome Calibration for On-Policy Distillation](https://arxiv.org/abs/2608.04419)**\ <sub>2026-08-05 · Hybrid OPD</sub>\
   SPOT ranks student-generated positions for sparse probing using teacher entropy, top-candidate mass and student–teacher mismatch. Verifier-scored student continuations then tilt a teacher-anchored target for an additional local distillation loss, applied only at selected positions with a positive-reward branch.
 
@@ -197,9 +215,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 * **[When Context Returns: Toward Robust Internalization in On-Policy Distillation](https://arxiv.org/abs/2606.11627)**\ <sub>2026-06-10 · Direct OPD</sub>\
   After on-policy context distillation, reintroducing privileged context can worsen a student's answers. No-Context Anchoring adds a forward-KL consistency loss that treats the student's no-context output as a stop-gradient target for its context-conditioned output on reused student rollouts; it does not guarantee invariance.
-
-* **[Physics-Guided Policy Optimization with Self-Distillation](https://arxiv.org/abs/2606.03620)**\ <sub>2026-06-02 · Direct OPD</sub>\
-  PGPO scales self-distillation updates using a capped batch-level entropy-gap signal between unassisted and feedback-conditioned predictions. Its reported domain comparisons favor the method in most tested domains, but do not distinguish the signal's value from ordinary step-size tuning.
 
 * **[SafeSteer: Localized On-Policy Distillation for Efficient Safety Alignment](https://arxiv.org/abs/2606.02530)**\ <sub>2026-06-01 · Direct OPD</sub>\
   SafeSteer builds a refusal-oriented self-teacher by activation steering, then votes on teacher–base-model probability contrasts to select safety-related vocabulary items. On student-generated responses to harmful prompts, it applies reverse-KL loss only over those items, rather than restricting generation or scoring to them.
@@ -252,9 +267,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[𝒳-KD: General Experiential Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2602.12674)**\ <sub>2026-02-13 · Hybrid OPD</sub>\
   The generalized X-KD branch adds a learned reward-modeling and temporal-consistency term to GKD on mixed student and supervised prefixes. Comparisons with GKD show setting-dependent gains, while its black-box sequence branch uses offline teacher responses and does not establish recovery of the teacher's original reward.
 
-* **[A Note on Hybrid Online Reinforcement and Imitation Learning for LLMs: Formulations and Algorithms](https://arxiv.org/abs/2512.23097)**\ <sub>2025-12-28 · Analysis</sub>\
-  This note combines trajectory-level student-to-reference KL with task reward, separating an analytic local token-KL gradient from a sampled gradient for future divergence and rewards. It supplies a gradient decomposition and proposed algorithm, while leaving empirical training validation to future work.
-
 * **[KDRL: Post-Training Reasoning LLMs via Unified Knowledge Distillation and Reinforcement Learning](https://arxiv.org/abs/2506.02208)**\ <sub>2025-06-02 · Hybrid OPD</sub>\
   KDRL combines rule-based outcome optimization on student reasoning rollouts with a directly backpropagated sampled-token squared-log-ratio loss toward the teacher. It also tests omitting this auxiliary loss for rewarded responses; the k2 surrogate is distinct from an exact full-vocabulary reverse-KL gradient.
 
@@ -275,66 +287,66 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="teacher-and-supervision-construction"></a>
 
-<details><summary><strong>Teacher and supervision construction</strong>&nbsp;·&nbsp;114</summary>
+<details><summary><strong>Teacher and supervision construction</strong>&nbsp;·&nbsp;136</summary>
 
 *What makes a teacher useful on student trajectories?*
 
 * **[Black-Box On-Policy Distillation of Large Language Models](https://arxiv.org/abs/2511.10643)**\ <sub>2025-11-13 · Teacher-mediated RL · [Code](https://github.com/microsoft/LMOps/tree/main/gad) ⚠️ Archived</sub>\
   GAD trains a discriminator to score teacher responses above current student responses, then uses its scalar score as reinforcement-learning feedback for student rollouts. This permits black-box teacher access, but the feedback is a learned response-level proxy, not teacher token probabilities.
 
-* **[Reinforcement Learning via Self-Distillation](https://arxiv.org/abs/2601.20802)**\ <sub>2026-01-28 · Direct OPD · [Code](https://github.com/lasgroup/SDPO) ⭐ 1,160 | 🐛 15 | 🌐 Python | 📅 2026-07-01</sub>\
+* **[Reinforcement Learning via Self-Distillation](https://arxiv.org/abs/2601.20802)**\ <sub>2026-01-28 · Direct OPD · [Code](https://github.com/lasgroup/SDPO) ⭐ 1,181 | 🐛 14 | 🌐 Python | 📅 2026-07-01</sub>\
   SDPO samples current-policy attempts, then conditions that policy on feedback to re-evaluate those attempts as a self-teacher and distills its next-token distributions into the student. When only scalar outcomes are available, successful attempts can supply feedback; the mechanism relies on the model’s ability to use that context.
 
-* **[UniSD: Towards a Unified Self-Distillation Framework for Large Language Models](https://arxiv.org/abs/2605.06597)**\ <sub>2026-05-07 · Analysis · [Code](https://github.com/Ahren09/UniSD) ⭐ 902 | 🐛 1 | 🌐 Python | 📅 2026-06-13</sub>\
+* **[UniSD: Towards a Unified Self-Distillation Framework for Large Language Models](https://arxiv.org/abs/2605.06597)**\ <sub>2026-05-07 · Analysis · [Code](https://github.com/Ahren09/UniSD) ⭐ 856 | 🐛 1 | 🌐 Python | 📅 2026-06-13</sub>\
   UniSD compares self-distillation variants using EMA targets, contrastive supervision, representation matching, and divergence clipping. Its sequence-agreement weight is constant within each sequence and cancels from the normalized loss when the normalization floor is inactive; below that floor, it still scales the loss.
 
-* **[Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models](https://arxiv.org/abs/2601.18734)**\ <sub>2026-01-26 · Direct OPD · [Code](https://github.com/siyan-zhao/OPSD) ⭐ 730 | 🐛 9 | 🌐 Python | 📅 2026-09-05</sub>\
+* **[Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models](https://arxiv.org/abs/2601.18734)**\ <sub>2026-01-26 · Direct OPD · [Code](https://github.com/siyan-zhao/OPSD) ⭐ 749 | 🐛 9 | 🌐 Python | 📅 2026-12-15</sub>\
   OPSD distills a reference-solution-conditioned teacher into a problem-only student on the student’s rollout prefixes. Its main experiments freeze the initial teacher and use full-vocabulary forward KL with pointwise clipping; the reported selected-checkpoint comparisons favor OPSD over GRPO at 1.7B, 4B, and 8B.
 
-* **[Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation](https://arxiv.org/abs/2605.18740)**\ <sub>2026-05-18 · Direct OPD · [Code](https://github.com/VisionOPD/Vision-OPD) ⭐ 358 | 🐛 8 | 🌐 Python | 📅 2026-12-01</sub>\
+* **[Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation](https://arxiv.org/abs/2605.18740)**\ <sub>2026-05-18 · Direct OPD · [Code](https://github.com/VisionOPD/Vision-OPD) ⭐ 366 | 🐛 2 | 🌐 Python | 📅 2026-12-20</sub>\
   Vision-OPD uses an EMA teacher conditioned on a regional crop to supervise student rollouts from the full image with bounding-box and spatial-prompt guidance during training. Its default Jensen–Shannon objective uses student top-100 tokens plus a residual tail; comparisons evaluate the regional-to-global recipe.
 
-* **[RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2606.11709)**\ <sub>2026-06-10 · Hybrid OPD · [Code](https://github.com/THU-BPM/RLCSD) ⭐ 119 | 🐛 1 | 🌐 Python | 📅 2026-09-14</sub>\
+* **[RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2606.11709)**\ <sub>2026-06-10 · Hybrid OPD · [Code](https://github.com/THU-BPM/RLCSD) ⭐ 121 | 🐛 2 | 🌐 Python | 📅 2026-09-14</sub>\
   RLCSD separately tests contrastive teacher targets within an OPSD plugin, using helpful and incorrect contexts to alter student-prefix supervision. That distillation experiment is distinct from the paper's main verifier-advantage modulation algorithm.
 
-* **[Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL](https://arxiv.org/abs/2604.28123)**\ <sub>2026-04-30 · Teacher-mediated RL · [Code](https://github.com/XIAO4579/PRISM) ⭐ 101 | 🐛 1 | 🌐 Python | 📅 2026-05-06</sub>\
+* **[Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL](https://arxiv.org/abs/2604.28123)**\ <sub>2026-04-30 · Teacher-mediated RL · [Code](https://github.com/XIAO4579/PRISM) ⭐ 102 | 🐛 1 | 🌐 Python | 📅 2026-05-06</sub>\
   PRISM inserts an adversarial pre-alignment stage between multimodal SFT and verifiable-reward RL, using separate perception and reasoning discriminators. Stage and discriminator comparisons support this teacher-mediated training recipe without establishing exact distribution matching or complete correction of rollout shift.
 
-* **[OPRD: On-Policy Representation Distillation](https://arxiv.org/abs/2606.06021)**\ <sub>2026-06-04 · Direct OPD · [Code](https://github.com/ShenzhiYang2000/OPRD) ⭐ 85 | 🐛 3 | 🌐 Python | 📅 2026-09-09</sub>\
+* **[OPRD: On-Policy Representation Distillation](https://arxiv.org/abs/2606.06021)**\ <sub>2026-06-04 · Direct OPD · [Code](https://github.com/ShenzhiYang2000/OPRD) ⭐ 86 | 🐛 3 | 🌐 Python | 📅 2026-09-09</sub>\
   OPRD matches teacher hidden states on student-generated responses, with an optional frozen low-rank bridge for different architectures. Same-architecture comparisons support representation supervision and measured resource benefits, while heterogeneous transfer does not uniformly outperform output-space OPD.
 
-* **[CRISP: Compressed Reasoning via Iterative Self-Policy Distillation](https://arxiv.org/abs/2603.05433)**\ <sub>2026-03-05 · Direct OPD · [Code](https://github.com/HJSang/CRISP_Reasoning_Compression) ⭐ 69 | 🐛 5 | 🌐 Python | 📅 2026-10-16</sub>\
+* **[CRISP: Compressed Reasoning via Iterative Self-Policy Distillation](https://arxiv.org/abs/2603.05433)**\ <sub>2026-03-05 · Direct OPD · [Code](https://github.com/HJSang/CRISP_Reasoning_Compression) ⭐ 68 | 🐛 5 | 🌐 Python | 📅 2026-12-23</sub>\
   This reasoning-compression method scores student-generated continuations with a self-teacher given a conciseness instruction, then minimizes token-level reverse KL with periodic teacher refreshes. The teacher receives no ground-truth solution, and excessive compression can hurt harder problems.
 
-* **[Beyond Imitation: Reflective On-Policy Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.28014)**\ <sub>2026-05-27 · Direct OPD · [Code](https://github.com/ZiqiZhao1/ROSD) ⭐ 44 | 🐛 0 | 🌐 Python | 📅 2026-05-28</sub>\
+* **[Beyond Imitation: Reflective On-Policy Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.28014)**\ <sub>2026-05-27 · Direct OPD · [Code](https://github.com/ZiqiZhao1/ROSD) ⭐ 45 | 🐛 0 | 🌐 Python | 📅 2026-12-29</sub>\
   A self-reflector compares incorrect on-policy rollouts with successful ones to supply a corrective idea and locate the first error. The idea conditions a self-teacher, while distillation skips the valid prefix; correct rollouts and unmatched error quotes receive full-response supervision.
 
-* **[Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision](https://arxiv.org/abs/2604.12002)**\ <sub>2026-04-13 · Direct OPD · [Code](https://github.com/princeton-pli/Self-Distillation-Zero) ⭐ 43 | 🐛 2 | 🌐 Python | 📅 2026-05-27</sub>\
+* **[Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision](https://arxiv.org/abs/2604.12002)**\ <sub>2026-04-13 · Direct OPD · [Code](https://github.com/princeton-pli/Self-Distillation-Zero) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2026-05-27</sub>\
   After training on verified self-revisions, SD-Zero samples generator responses and uses a reviser conditioned on each response and its binary reward to provide token-level targets. The reviser is frozen between synchronizations; the method requires a binary verifier and successful revision traces.
 
-* **[MAD-OPD: Breaking the Ceiling in On-Policy Distillation via Multi-Agent Debate](https://arxiv.org/abs/2605.01347)**\ <sub>2026-05-02 · Direct OPD · [Code](https://github.com/chiefovoavicii/MAD-OPD) ⭐ 39 | 🐛 0 | 🌐 Python | 📅 2026-07-31</sub>\
+* **[MAD-OPD: Breaking the Ceiling in On-Policy Distillation via Multi-Agent Debate](https://arxiv.org/abs/2605.01347)**\ <sub>2026-05-02 · Direct OPD · [Code](https://github.com/chiefovoavicii/MAD-OPD) ⭐ 40 | 🐛 0 | 🌐 Python | 📅 2026-07-31</sub>\
   MAD-OPD uses a confidence-weighted sum of losses to debate-conditioned teachers. Agent training uses sampled actions on ToolACE step instances; complete histories need not come from the current student. Debate alone helps code but slightly lowers the agentic ablation average, while confidence weighting helps both.
 
-* **[Weak-to-Strong On-Policy Distillation](https://arxiv.org/abs/2607.26246)**\ <sub>2026-07-28 · Direct OPD · [Code](https://github.com/Yu-Fangxu/W2S-OPD) ⭐ 34 | 🐛 2 | 📅 2026-08-09</sub>\
+* **[Weak-to-Strong On-Policy Distillation](https://arxiv.org/abs/2607.26246)**\ <sub>2026-07-28 · Direct OPD · [Code](https://github.com/Yu-Fangxu/W2S-OPD) ⭐ 35 | 🐛 2 | 📅 2026-12-19</sub>\
   W2S-OPD forms a proxy teacher by adding the logit difference between weaker positive and negative sources to a frozen copy of the student’s base model, then distills it on student-generated rollouts. The tested contrasts and evaluations concern mathematical reasoning and code generation.
 
 * **[OPD-V: Visual On-Policy Self-Distillation with Modality Balance](https://arxiv.org/abs/2608.05131)**\ <sub>2026-08-05 · Direct OPD · [Code](https://github.com/aniri15/OPD-V) ⭐ 33 | 🐛 2 | 🌐 Python | 📅 2026-09-16</sub>\
   OPD-V uses an EMA self-teacher on an evidence-centered crop to supervise student rollouts from the original image. A positive log-probability margin over a masked-crop teacher both gates and weights Jensen–Shannon matching. The margin is a relative visual-context proxy, not a certificate of correctness or modality balance.
 
-* **[Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning](https://arxiv.org/abs/2605.08741)**\ <sub>2026-05-09 · Direct OPD · [Code](https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation) ⭐ 28 | 🐛 2 | 🌐 Python | 📅 2026-10-19</sub>\
-  OPHSD prepares teacher context through a dynamic reasoning harness and supervises direct student rollouts with a frozen initial teacher. Comparisons with static privileged context evaluate the complete preparation recipe, including additional harness computation.
+* **[Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists](https://arxiv.org/abs/2611.34397)**\ <sub>2026-11-25 · Direct OPD · [Code](https://github.com/AmberHeart/Uni-MOPD) ⭐ 32 | 🐛 1 | 🌐 Python | 📅 2026-12-07</sub>\
+  Uni-MOPD initializes a generalist by uniformly merging five specialists derived from a common base, then routes student-generated responses to domain teachers. Its comparisons separate initialization from distillation and show benefits of distribution targets over sampled-token supervision within the same training backend.
 
-* **[Data-Efficient Autoregressive-to-Diffusion Language Models via On-Policy Distillation](https://arxiv.org/abs/2606.06712)**\ <sub>2026-06-04 · Direct OPD · [Code](https://github.com/divelab/OPDLM) ⭐ 27 | 🐛 1 | 🌐 Python | 📅 2026-08-19</sub>\
+* **[Data-Efficient Autoregressive-to-Diffusion Language Models via On-Policy Distillation](https://arxiv.org/abs/2606.06712)**\ <sub>2026-06-04 · Direct OPD · [Code](https://github.com/divelab/OPDLM) ⭐ 30 | 🐛 1 | 🌐 Python | 📅 2026-08-19</sub>\
   OPDLM converts an autoregressive model into a diffusion language model by matching a frozen AR teacher at masked positions on student-generated denoising states. A block-size-four ablation finds comparable performance with random remasking of student completions, separating completion source from state selection.
 
-* **[SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation](https://arxiv.org/abs/2605.07711)**\ <sub>2026-05-08 · Direct OPD · [Code](https://github.com/sunjie279/SimCT-) ⭐ 27 | 🐛 3 | 🌐 Python | 📅 2026-08-03</sub>\
-  SimCT compares teacher and student on shared tokens plus short text continuations jointly expressible under different tokenizers, using student-generated prefixes and retaining the reverse-KL OPD loss. Its normalized candidate scores are not a probability-preserving mapping of all continuations.
+* **[Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning](https://arxiv.org/abs/2605.08741)**\ <sub>2026-05-09 · Direct OPD · [Code](https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation) ⭐ 30 | 🐛 2 | 🌐 Python | 📅 2026-10-19</sub>\
+  OPHSD prepares teacher context through a dynamic reasoning harness and supervises direct student rollouts with a frozen initial teacher. Comparisons with static privileged context evaluate the complete preparation recipe, including additional harness computation.
 
 * **[dOPSD: On-Policy Self-Distillation for Diffusion Language Models](https://arxiv.org/abs/2607.04428)**\ <sub>2026-07-05 · Direct OPD · [Code](https://github.com/tuandattt/dOPSD) ⭐ 26 | 🐛 1 | 🌐 Python | 📅 2026-07-14</sub>\
   For diffusion language models, dOPSD matches predictions at masked positions in a student decoding state to stop-gradient predictions from later states of the same trajectory. Its reported training keeps only final-answer-correct rollouts; the teacher’s extra context does not come from a reference solution.
 
-* **[Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.12355)**\ <sub>2026-10-08 · Hybrid OPD · [Code](https://github.com/ZJU-REAL/GPD) ⭐ 24 | 🐛 2 | 🌐 Python | 📅 2026-11-05</sub>\
-  GPD combines GRPO with self-distillation on RGB-conditioned student trajectories, using a teacher supplied with question-routed textual 3D cues and the reference answer. Controlled spatial-VLM comparisons favor this recipe over GRPO and answer-privileged OPSD on the reported averages, while ablations favor routed cues and incorrect-only distillation in the tested setting.
+* **[STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation](https://arxiv.org/abs/2611.32472)**\ <sub>2026-11-24 · Direct OPD · [Code](https://github.com/xiaolingdudu/STAR) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2026-12-22</sub>\
+  STAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.
 
 * **[Learning Visual Spatial Planning from Symbolic State via Modality-Gap-Aware Self-Distillation](https://arxiv.org/abs/2606.06076)**\ <sub>2026-06-04 · Direct OPD · [Code](https://github.com/Oranger-l/MGSD) ⭐ 24 | 🐛 1 | 🌐 Python | 📅 2026-06-05</sub>\
   MGSD supervises visual student rollouts with a frozen self-teacher that receives privileged symbolic states and reference plans. Ablations distinguish the roles of perceptual preparation, symbolic information, reference plans, and teacher stability in the tested spatial-planning tasks.
@@ -342,14 +354,14 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Multi-Rollout On-Policy Distillation via Peer Successes and Failures](https://arxiv.org/abs/2605.12652)**\ <sub>2026-05-12 · Direct OPD · [Code](https://github.com/viviable/mopd_code) ⭐ 22 | 🐛 1 | 🌐 Python | 📅 2026-07-26</sub>\
   For each prompt, the student generates multiple rollouts that a verifier divides into successes and failures. A teacher uses other rollouts from the group to supervise each target rollout through token-level divergence; the approach depends on reliable success labels and available peers.
 
+* **[Learning from the Self-future: On-policy Self-distillation for dLLMs](https://arxiv.org/abs/2606.18195)**\ <sub>2026-06-16 · Hybrid OPD · [Code](https://github.com/xingzhejun/d-opsd-code) ⭐ 21 | 🐛 1 | 🌐 Python | 📅 2026-11-18</sub>\
+  d-OPSD periodically samples diffusion-LM denoising trajectories from the evolving student and uses a fixed initial-policy teacher conditioned on selected student-generated future tokens. In the inspected implementation, correctness-filtered trajectories are split across multiple parameter updates, introducing stale student states and motivating the Hybrid OPD label.
+
 * **[Learning with Rare Success but Rich Feedback via Reflection-Enhanced Self-Distillation](https://arxiv.org/abs/2605.12741)**\ <sub>2026-05-12 · Direct OPD · [Code](https://github.com/horizon-llm/RESD) ⭐ 20 | 🐛 5 | 🌐 Python | 📅 2026-05-21</sub>\
   After a student rollout fails, RESD uses environmental feedback to generate a retrospective diagnosis and curate reusable lessons in a persistent playbook. That context guides a self-teacher’s token-level supervision on student rollouts, including when successful demonstrations are unavailable; it requires informative feedback.
 
-* **[Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding](https://arxiv.org/abs/2605.00642)**\ <sub>2026-05-01 · Analysis · [Code](https://github.com/zhangyan-ucas/GUI-SD-code) ⭐ 19 | 🐛 0 | 🌐 Python | 📅 2026-09-25</sub>\
+* **[Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding](https://arxiv.org/abs/2605.00642)**\ <sub>2026-05-01 · Analysis · [Code](https://github.com/zhangyan-ucas/GUI-SD-code) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-12-18</sub>\
   GUI-SD compares privileged visual interfaces for GUI grounding. Its box-and-hint condition yields higher student grounding accuracy than textual coordinates despite lower teacher accuracy, showing that teacher accuracy alone does not determine transfer utility in the tested setting.
-
-* **[Breaking the Tokenizer Barrier: On-Policy Distillation across Model Families](https://arxiv.org/abs/2606.09456)**\ <sub>2026-06-08 · Direct OPD · [Code](https://github.com/ivanniu/On-Policy-Distill) ⭐ 17 | 🐛 1 | 🌐 Python | 📅 2026-06-09</sub>\
-  This cross-tokenizer method aligns student responses and teacher retokenizations into synchronized text chunks, then distributes teacher path likelihoods across student tokens. Two post-SFT comparisons evaluate the full recipe; they do not prove optimal allocation or lossless vocabulary mapping.
 
 * **[A Dual-Space Framework for General Knowledge Distillation of Large Language Models](https://arxiv.org/abs/2504.11426)**\ <sub>2025-04-15 · Hybrid OPD · [Code](https://github.com/songmzhang/DSKDv2) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-01-04</sub>\
   DSKD constructs comparable teacher and student output spaces through learned projections. Cross-tokenizer losses use exactly aligned positions; the student-space term also masks positions where the projected teacher fails to reproduce its top prediction. The method does not provide a lossless mapping between arbitrary tokenizers.
@@ -357,8 +369,11 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[OPD-Aha: From Linguistic Momentum to Visual Reflection in Multimodal On-Policy Distillation](https://arxiv.org/abs/2609.16459)**\ <sub>2026-09-15 · Direct OPD · [Code](https://github.com/Echochef/OPD-Aha) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-09-16</sub>\
   The method contrasts one privileged-vision teacher's predictions with a real image and a visual null under the same student-generated prefix, then distills a reconstructed target on that rollout. It addresses erroneous prefixes that can obscure visual correction; reflection tokens are an observed effect, not an explicit target.
 
-* **[AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals](https://arxiv.org/abs/2605.20643)**\ <sub>2026-05-20 · Direct OPD · [Code](https://github.com/duykhuongnguyen/AVSD) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-05-21</sub>\
+* **[AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals](https://arxiv.org/abs/2605.20643)**\ <sub>2026-05-20 · Direct OPD · [Code](https://github.com/duykhuongnguyen/AVSD) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-05-21</sub>\
   AVSD combines privileged views of the same model on student-generated trajectories. A geometric consensus anchors the target, while gated view-specific residuals adjust it; the student learns through reverse KL. Evaluation covers mathematical and code reasoning, with broader agent applications left untested.
+
+* **[Zero-Data On-Policy Self-Evolution of Large Language Models](https://arxiv.org/abs/2612.00577)**\ <sub>2026-11-30 · Direct OPD · [Code](https://github.com/GasolSun36/OPSE) ⭐ 14 | 🐛 1 | 🌐 Python | 📅 2026-12-02</sub>\
+  Zero-data self-evolution uses strategy hints as privileged guidance and derives feedback from synthesized tasks.
 
 * **[Skill-Conditioned Gated Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.28791)**\ <sub>2026-05-27 · Direct OPD · [Code](https://github.com/walawalagoose/SGSD) ⭐ 14 | 🐛 1 | 🌐 Python | 📅 2026-08-21</sub>\
   The student samples from a plain problem prompt while skill-and-mistake-conditioned self-teachers score that same rollout. Verifier outcomes determine whether each teacher’s support should be followed, reversed, or ignored; a gated sampled-token loss limits weak and extreme disagreements rather than assuming retrieved skills are trustworthy.
@@ -366,17 +381,14 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[PromptKD: Distilling Student-Friendly Knowledge for Generative Language Models via Prompt Tuning](https://arxiv.org/abs/2402.12842)**\ <sub>2024-02-20 · Direct OPD · [Code](https://github.com/gmkim-ai/PromptKD) ⭐ 14 | 🐛 2 | 🌐 Python | 📅 2024-11-28</sub>\
   On student-generated responses, PromptKD alternates student-guided tuning of soft teacher prompts with reverse-KL updates of the student toward the prompted teacher. Teacher weights stay fixed, while an early, decaying regularizer limits how far the prompted teacher departs from its unprompted distribution.
 
-* **[Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists](https://arxiv.org/abs/2611.34397)**\ <sub>2026-11-25 · Direct OPD · [Code](https://github.com/AmberHeart/Uni-MOPD) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-11-26</sub>\
-  Uni-MOPD initializes a generalist by uniformly merging five specialists derived from a common base, then routes student-generated responses to domain teachers. Its comparisons separate initialization from distillation and show benefits of distribution targets over sampled-token supervision within the same training backend.
-
-* **[It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs](https://arxiv.org/abs/2605.20258)**\ <sub>2026-05-18 · Direct OPD · [Code](https://github.com/sw-programmer/SelfCI) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-05-21</sub>\
+* **[It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs](https://arxiv.org/abs/2605.20258)**\ <sub>2026-05-18 · Direct OPD · [Code](https://github.com/sw-programmer/SelfCI) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-05-21</sub>\
   On student-generated responses, two feedback-conditioned self-teachers separately guide task-relevant retention and minimal disclosure through weighted token-level reverse KL, inducing a product-of-experts target. The construction uses explicit attribute partitions and synthetic disclosure decisions, and evaluation focuses on final responses.
+
+* **[StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333)**\ <sub>2026-12-07 · Direct OPD · [Code](https://github.com/Alexios-hub/StreamAPD) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2026-12-08</sub>\
+  StreamAPD uses a multi-step agent that selects video history as a teacher for a streaming model that must act without the search procedure.
 
 * **[Lightning Weave: Improving the Accuracy-Efficiency Frontier of Reasoning Models through Capability Composition](https://arxiv.org/abs/2609.14708)**\ <sub>2026-09-13 · Hybrid OPD · [Code](https://github.com/jet-ai-projects/Lightning-Weave) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-10-12</sub>\
   Lightning Weave combines aligned policy shifts into an explicit target on cached student states and fits a finite-support log-residual loss. Its composition comparisons favor joint target construction over data mixing and sequential application, while full-vocabulary KL identities do not transfer unchanged to the implemented surrogate.
-
-* **[Weak Critics Make Strong Learners: On-Policy Critique Distillation for Scalable Oversight](https://arxiv.org/abs/2606.00424)**\ <sub>2026-05-29 · Direct OPD · [Code](https://github.com/jiakanglee/OPCD-Weak_critiques_strong) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-08-24</sub>\
-  On-Policy Critique Distillation uses a weaker critic to condition a frozen view of the stronger student, which supplies token targets on filtered student answers. The alignment results support the complete filtering-and-distillation recipe, while the reasoning experiment's loss description remains unresolved.
 
 * **[Sharpen Without Search: On-Policy Distillation of Sequence-Level Power Distribution](https://arxiv.org/abs/2610.06804)**\ <sub>2026-10-05 · Direct OPD · [Code](https://github.com/ArminAzizi98/OPPD) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-09-14</sub>\
   OPPD trains on student-generated, teacher-scored particle histories to approximate sequence-level power sharpening; reported comparisons show gains over token-level on-policy distillation, while the exact divergence-gradient interpretation of the resampled implementation remains unestablished.
@@ -387,9 +399,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[π-Play: Multi-Agent Self-Play via Privileged Self-Distillation without External Data](https://arxiv.org/abs/2604.14054)**\ <sub>2026-04-15 · Hybrid OPD · [Code](https://github.com/zhyaoch/pi-play) ⭐ 5 | 🐛 1 | 📅 2026-05-18</sub>\
   In search-agent self-play, an examiner constructs questions and their search paths; a path-conditioned teacher supervises unprivileged student rollouts while the student also learns from outcome rewards. The teacher tracks the student by moving average, and evaluation is limited to search tasks.
 
-* **[STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation](https://arxiv.org/abs/2611.32472)**\ <sub>2026-11-24 · Direct OPD · [Code](https://github.com/xiaolingdudu/STAR) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-11-25</sub>\
-  STAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.
-
 * **[LastOPD: Taming Collapse in Latent On-Policy Distillation](https://arxiv.org/abs/2609.28845)**\ <sub>2026-09-23 · Direct OPD · [Code](https://github.com/Muyiiiii/LastOPD) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-10-01</sub>\
   LastOPD aligns the student’s final pre-head representation with the teacher’s on student-generated responses, then fades that latent loss into token-level distillation. The crossfade is motivated by observed collapse under continued latent supervision in the tested cross-size model pairs.
 
@@ -399,20 +408,95 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Crosslingual On-Policy Self-Distillation for Multilingual Reasoning](https://arxiv.org/abs/2605.09548)**\ <sub>2026-05-10 · Direct OPD · [Code](https://github.com/cisnlp/COPSD) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-05-12</sub>\
   COPSD trains on reasoning generated from low-resource-language problems, using a frozen self-teacher with privileged English translations and reference solutions. Experiments use full-vocabulary reverse KL on the same student prefixes; only the student is updated, and training requires English reference solutions.
 
+* **[MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933)**\ <sub>2026-12-11 · Direct OPD · [Code](https://github.com/jimmylihui/MinCPSD) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-20</sub>\
+  MinCPSD asks a black-box model to diagnose an early divergence in a failed attempt. A local teacher sees a short hint while the student generates without it.
+
+* **[MedKAD: Knowledge-Aligned On-Policy Distillation for Medical Visual Question Answering](https://arxiv.org/abs/2612.07145)**\ <sub>2026-12-04 · Direct OPD · [Code](https://github.com/yunhang8658/MedKAD) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-24</sub>\
+  MedKAD assesses whether a teaching signal agrees with medical knowledge rather than selecting tokens by how much a prediction changes.
+
+* **[RAVO: Reliability-Aware Visual On-Policy Distillation](https://arxiv.org/abs/2612.00724)**\ <sub>2026-12-01 · Direct OPD · [Code](https://github.com/waynechu1021/RAVO) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-04</sub>\
+  RAVO checks the reliability of positive and negative visual teachers separately before combining their signals.
+
 * **[Stable On-Policy Distillation through Adaptive Target Reformulation](https://arxiv.org/abs/2601.07155)**\ <sub>2026-01-12 · Direct OPD · [Code](https://github.com/jjun-0824/Veto) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-06-23</sub>\
   Veto forms a product target from teacher probabilities and a detached student contribution. Its fixed-coefficient comparison tests target reweighting independently of annealing; the paper's parameter-gradient stability guarantee is not established by that empirical result.
 
 * **[Composing What Each Teacher Learned: Delta Distillation for Multi-Teacher On-Policy Learning](https://arxiv.org/abs/2610.10460)**\ <sub>2026-10-07 · Direct OPD · [Code](https://github.com/HJSang/Delta-MOPD) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-10-09</sub>\
   Teacher-relative logit shifts re-anchored at the student's initialization offer a distinct target-construction choice in multi-teacher OPD. Paired experiments report more balanced targets and stronger three-teacher Math composition than endpoint targets, while interleaved single-teacher routing is comparable.
 
+* **[Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation](https://arxiv.org/abs/2612.10933)**\ <sub>2026-12-07 · Direct OPD · [Code](https://github.com/ECNU-RAIL/TROVE) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-12-07</sub>\
+  This meta-learning approach selects visual evidence according to the improvement it induces in the student.
+
+* **[Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing](https://arxiv.org/abs/2611.34700)**\ <sub>2026-11-25 · Direct OPD · [Code](https://github.com/YeeCharm/GeOPD) ⭐ 1 | 🐛 2 | 🌐 Python | 📅 2026-12-03</sub>\
+  GeOPD constructs teacher signals from marked and masked image views and weights them using the student's response to restored visual evidence. Its combined alignment and contrastive supervision improves the tested visual reasoning tasks, whereas the contrastive component alone can hurt performance.
+
 * **[Self-Improving Large Language Models via Progressive Experience Evolution](https://arxiv.org/abs/2608.02139)**\ <sub>2026-08-03 · Hybrid OPD · [Code](https://github.com/rrrsj/SPEE) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-08-03</sub>\
   SPEE consolidates experience from successful and failed trajectories into privileged self-teacher context for distillation on student-generated prefixes, followed by GRPO. Its reported single-round results support the combined experience-distillation recipe without establishing sustained improvement across repeated training cycles.
 
-* **[Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing](https://arxiv.org/abs/2611.34700)**\ <sub>2026-11-25 · Direct OPD · [Code](https://github.com/YeeCharm/GeOPD) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-11-26</sub>\
-  GeOPD constructs teacher signals from marked and masked image views and weights them using the student's response to restored visual evidence. Its combined alignment and contrastive supervision improves the tested visual reasoning tasks, whereas the contrastive component alone can hurt performance.
+* **[SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation](https://arxiv.org/abs/2605.07711)**\ <sub>2026-05-08 · Direct OPD · [Code](https://github.com/sunjie279/SimCT-) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-12-31</sub>\
+  SimCT compares teacher and student on shared tokens plus short text continuations jointly expressible under different tokenizers, using student-generated prefixes and retaining the reverse-KL OPD loss. Its normalized candidate scores are not a probability-preserving mapping of all continuations.
+
+* **[LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](https://arxiv.org/abs/2612.09853)**\ <sub>2026-12-06 · Direct OPD · [Code](https://github.com/WeiWu2025/LinkEdit) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-08</sub>\
+  LinkEdit uses a hyperbolic representation to modulate self-teaching when previously learned facts conflict with edits.
 
 * **[DiCT: Teaching X-ray Vision-Language Models to Reason via Imagining CT](https://arxiv.org/abs/2611.32344)**\ <sub>2026-11-24 · Hybrid OPD · [Code](https://github.com/HongYep/DiCT) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-24</sub>\
   DiCT transfers CT-informed reasoning to an X-ray vision-language model through clipped updates using teacher-versus-student token log-probabilities. The teacher omits the student's X-ray reasoning from its context, so the two conditioning prefixes differ; offline formatting supervision and later clinical GRPO are separate parts of the recipe.
+
+* **[ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation](https://arxiv.org/abs/2612.16368)**\ <sub>2026-12-10 · Direct OPD</sub>\
+  ResiSight compares predictions from full and compressed visual inputs under an EMA teacher to identify information lost to compression.
+
+* **[JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://arxiv.org/abs/2612.16321)**\ <sub>2026-12-10 · Direct OPD</sub>\
+  JoyAI-Retail-VL uses RoadMOPD to reconcile expert guidance during multimodal retail training.
+
+* **[LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318)**\ <sub>2026-12-10 · Direct OPD</sub>\
+  LingSante uses E-MOPD to avoid penalizing valid student alternatives simply because an expert assigns them low probability.
+
+* **[EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator](https://arxiv.org/abs/2612.15347)**\ <sub>2026-12-09 · Direct OPD</sub>\
+  EvoHint alternates between improving a hint generator using the current learner's task performance and teaching the learner with the generator fixed.
+
+* **[When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation](https://arxiv.org/abs/2612.15222)**\ <sub>2026-12-09 · Direct OPD</sub>\
+  RC-OPD checks a teacher's decisions against rules supplied for the individual example before using them to supervise the student.
+
+* **[VED-OPD: Visual Evidence Direction-driven On-Policy Distillation for Medical Visual Reasoning](https://arxiv.org/abs/2612.14095)**\ <sub>2026-12-08 · Direct OPD</sub>\
+  VED-OPD contrasts clear and degraded views to isolate the contribution of visual evidence to a teacher's predictions.
+
+* **[IPD: Iterative-Prompt Distillation for Online Domain Adaptation](https://arxiv.org/abs/2612.10844)**\ <sub>2026-12-07 · Direct OPD</sub>\
+  IPD revises the teaching prompt and uses correctness to decide which corrective information to supply.
+
+* **[VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](https://arxiv.org/abs/2612.07534)**\ <sub>2026-12-04 · Direct OPD</sub>\
+  VISTA combines a routed expert with an importance-weighted correction from additionally sampled teachers.
+
+* **[Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs](https://arxiv.org/abs/2612.08163)**\ <sub>2026-12-03 · Direct OPD</sub>\
+  VA-OPD constructs a negative view by corrupting visual input to identify predictions supported by image evidence.
+
+* **[SP-ViSD: Student-Paced Visual Curriculum for Self-Distillation of Vision-Language Models](https://arxiv.org/abs/2612.03875)**\ <sub>2026-12-02 · Direct OPD</sub>\
+  SP-ViSD uses the student's response attention to localize visual evidence for contrastive self-teaching.
+
+* **[Grasp Any Region v2: Generalist Multimodal Region Experts at Scale](https://arxiv.org/abs/2612.03255)**\ <sub>2026-12-02 · Direct OPD</sub>\
+  GAR-Lite uses separate teachers for bounding-box and crop views of the same region.
+
+* **[Distilling Language Knowledge Across Generative Processes](https://arxiv.org/abs/2612.03006)**\ <sub>2026-12-02 · Direct OPD</sub>\
+  CrossDLM uses an autoregressive teacher to score language predictions made at partially masked diffusion states.
+
+* **[AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training](https://arxiv.org/abs/2612.02892)**\ <sub>2026-12-01 · Hybrid OPD</sub>\
+  Medical AdaOPD removes the image to estimate language-style differences between teacher and student and combines distillation with supervised learning.
+
+* **[Time-Reversal On-Policy Distillation for Video LLMs](https://arxiv.org/abs/2612.01875)**\ <sub>2026-12-01 · Direct OPD</sub>\
+  TRoD uses reversed footage as a control for identifying predictions that depend on temporal direction.
+
+* **[CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](https://arxiv.org/abs/2612.01698)**\ <sub>2026-12-01 · Direct OPD</sub>\
+  CP-MOPD checks specialist guidance against a consensus policy at individual tokens.
+
+* **[Lost in Reality: Measuring the Form Gap and Distilling Stronger, More Robust VLMs](https://arxiv.org/abs/2611.40644)**\ <sub>2026-11-30 · Direct OPD</sub>\
+  REVA exposes the student to a harder observation while preserving a clean view for the teacher.
+
+* **[Decoupled Visual On-Policy Self-Distillation](https://arxiv.org/abs/2611.40583)**\ <sub>2026-11-30 · Direct OPD</sub>\
+  Decoupled Visual OPSD separates the quality of a selected region from the alignment of predictions across input conditions.
+
+* **[Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models](https://arxiv.org/abs/2611.36163)**\ <sub>2026-11-26 · Direct OPD</sub>\
+  Constella pairs an overview available to the student with spatial crops available to an EMA teacher.
+
+* **[Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning](https://arxiv.org/abs/2611.35669)**\ <sub>2026-11-26 · Direct OPD</sub>\
+  Behavioral Traits as Privileged Supervision supplies a teacher with guidance about desired behavior instead of a repaired answer.
 
 * **[PreserveReward: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation](https://arxiv.org/abs/2611.34446)**\ <sub>2026-11-25 · Hybrid OPD</sub>\
   PreserveReward adapts a vision-language reward model that generates reasoning and discrete scores. Local and global EMA teachers supply distribution targets, with reference-score calibration and gradient-alignment routing to combine distillation with score regression.
@@ -525,9 +609,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Rubrics as Privileged Information for Open-Ended Generation](https://arxiv.org/abs/2608.02948)**\ <sub>2026-08-03 · Direct OPD</sub>\
   For open-ended responses, a self-teacher sees natural-language rubrics while the student generates prefixes without them; clipped token-level reverse KL transfers the teacher’s distribution rather than a scalar rubric reward. The main full-finetuning variant uses an EMA teacher, while an adapter variant uses a frozen-base teacher.
 
-* **[Is More Privileged Information Better? From Solution Traces to Problem-Solving Structure in Self-Distilled Reasoning](https://arxiv.org/abs/2608.01589)**\ <sub>2026-08-03 · Direct OPD</sub>\
-  PS-OPSD compares complete reference solutions with structured problem-space guidance for the teacher while retaining the same student-prefix distillation objective. Mismatched and path-corrupted guidance test content, and checkpoint-specific results qualify claims of uniform improvement.
-
 * **[Self-Boosting Vision-Language Models with Noisy Student On-Policy Self-Distillation](https://arxiv.org/abs/2607.23125)**\ <sub>2026-07-25 · Direct OPD</sub>\
   On corrupted-image student rollouts, a vision-language model matches its own stopped-gradient clean-image token distribution using reverse KL. The teacher view shares the student’s parameters rather than supplying external answers; the method depends on visual input corruption.
 
@@ -606,9 +687,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Distillation Traps and Guards: A Calibration Knob for LLM Distillability](https://arxiv.org/abs/2604.18963)**\ <sub>2026-04-21 · Direct OPD</sub>\
   Distillability calibration modifies a teacher using task rewards, an original-teacher anchor, and a smaller proxy model before running student-side GKD. Opposite calibration directions produce different student outcomes under the tested recipe, without establishing universal protection against extraction.
 
-* **[OPSDL: On-Policy Self-Distillation for Long-Context Language Models](https://arxiv.org/abs/2604.17535)**\ <sub>2026-04-19 · Direct OPD</sub>\
-  OPSDL uses short-context predictions of the same model to guide responses generated from long context. Multi-scale RULER and LongBench V2 comparisons evaluate the full recipe, without isolating every data-construction component or establishing the claimed gradient guarantee.
-
 * **[GATES: Self-Distillation under Privileged Context with Consensus Gating](https://arxiv.org/abs/2602.20574)**\ <sub>2026-02-24 · Hybrid OPD</sub>\
   A model samples document-conditioned tutor reasoning, uses agreement on final answers to gate training, and teaches its document-free role through eligible full trajectories. Training is primarily off-policy imitation, supplemented by student-rollout updates; consensus can still reflect shared tutor errors.
 
@@ -629,17 +707,17 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="data-and-training-dynamics"></a>
 
-<details><summary><strong>Data and training dynamics</strong>&nbsp;·&nbsp;75</summary>
+<details><summary><strong>Data and training dynamics</strong>&nbsp;·&nbsp;79</summary>
 
 *Which states, tokens, and training stages matter?*
 
-* **[Miles v0.1: Production-Level Post-Training](https://arxiv.org/abs/2609.08368)**\ <sub>2026-09-08 · Direct OPD · [Code](https://github.com/radixark/miles) ⭐ 3,434 | 🐛 1,082 | 🌐 Python | 📅 2026-12-02</sub>\
+* **[Miles v0.1: Production-Level Post-Training](https://arxiv.org/abs/2609.08368)**\ <sub>2026-09-08 · Direct OPD · [Code](https://github.com/radixark/miles) ⭐ 3,582 | 🐛 1,360 | 🌐 Python | 📅 2027-01-01</sub>\
   Miles integrates teacher log-probability scoring with configurable advantage estimators through served and in-process deployment paths. Its OPD contribution is the scoring and routing interface with explicit tokenizer and architecture constraints, while a five-step example demonstrates use without establishing a system speedup.
 
-* **[Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897)**\ <sub>2026-01-27 · Direct OPD · [Code](https://github.com/idanshen/Self-Distillation) ⭐ 740 | 🐛 7 | 🌐 Python | 📅 2026-04-07</sub>\
+* **[Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897)**\ <sub>2026-01-27 · Direct OPD · [Code](https://github.com/idanshen/Self-Distillation) ⭐ 754 | 🐛 8 | 🌐 Python | 📅 2026-04-07</sub>\
   SDFT distills a demonstration-conditioned EMA teacher on fresh student rollouts. Its practical experiments use full-vocabulary forward KL despite the paper’s reverse-KL motivation; they study continual skill and knowledge adaptation, rely on effective in-context learning, and reduce rather than eliminate forgetting.
 
-* **[ShortOPD: Recovering Pruned LLMs with Short-to-Long On-Policy Distillation](https://arxiv.org/abs/2607.13124)**\ <sub>2026-07-14 · Direct OPD · [Code 1](https://github.com/VisionOPD/Vision-OPD) ⭐ 358 | 🐛 8 | 🌐 Python | 📅 2026-12-01 · [Code 2](https://github.com/icip-cas/ShortX) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2025-10-30</sub>\
+* **[ShortOPD: Recovering Pruned LLMs with Short-to-Long On-Policy Distillation](https://arxiv.org/abs/2607.13124)**\ <sub>2026-07-14 · Direct OPD · [Code 1](https://github.com/VisionOPD/Vision-OPD) ⭐ 366 | 🐛 2 | 🌐 Python | 📅 2026-12-20 · [Code 2](https://github.com/icip-cas/ShortX) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2025-10-30</sub>\
   ShortOPD recovers a structurally pruned student by distilling its pre-pruning self on student-generated rollouts. A controller shortens future rollout horizons when terminal repetition is high and grows them when clean rollouts hit the limit; detected suffixes do not mask the current batch’s loss.
 
 * **[TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084)**\ <sub>2026-04-15 · Direct OPD · [Code](https://github.com/HJSang/OPSD_OnPolicyDistillation) ⭐ 106 | 🐛 3 | 🌐 Python | 📅 2026-09-03</sub>\
@@ -648,16 +726,16 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Distribution-Aligned Sequence Distillation for Superior Long-CoT Reasoning](https://arxiv.org/abs/2601.09088)**\ <sub>2026-01-14 · Hybrid OPD · [Code](https://github.com/D2I-ai/dasd-thinking) ⭐ 104 | 🐛 4 | 📅 2026-01-27</sub>\
   DASD includes a mixed-policy stage in which a teacher completes retained prefixes from student-generated reasoning traces. Its masking comparison studies whether retaining the student segment helps subsequent fine-tuning, alongside substantial offline sequence-distillation stages.
 
-* **[Lightning OPD: Efficient Post-Training for Large Reasoning Models with Offline On-Policy Distillation](https://arxiv.org/abs/2604.13010)**\ <sub>2026-04-14 · Hybrid OPD · [Code](https://github.com/jet-ai-projects/Lightning-OPD) ⭐ 91 | 🐛 3 | 🌐 Python | 📅 2026-05-12</sub>\
+* **[Lightning OPD: Efficient Post-Training for Large Reasoning Models with Offline On-Policy Distillation](https://arxiv.org/abs/2604.13010)**\ <sub>2026-04-14 · Hybrid OPD · [Code](https://github.com/jet-ai-projects/Lightning-OPD) ⭐ 93 | 🐛 3 | 🌐 Python | 📅 2026-05-12</sub>\
   Lightning OPD caches teacher scores on initial-student rollouts and reuses them during student-only optimization. Its experiments compare refresh costs and cross-stage teacher pairings, without establishing that arbitrary cached supervision is equivalent to fresh OPD.
 
-* **[Pass the Baton: Trajectory-Relayed On-Policy Distillation](https://arxiv.org/abs/2607.26057)**\ <sub>2026-07-28 · Hybrid OPD · [Code](https://github.com/zju-real/Relay-OPD) ⭐ 63 | 🐛 0 | 🌐 Python | 📅 2026-07-29</sub>\
+* **[Pass the Baton: Trajectory-Relayed On-Policy Distillation](https://arxiv.org/abs/2607.26057)**\ <sub>2026-07-28 · Hybrid OPD · [Code](https://github.com/zju-real/Relay-OPD) ⭐ 64 | 🐛 0 | 🌐 Python | 📅 2026-07-29</sub>\
   Relay-OPD detects when the teacher favors a reflection token absent from the student’s leading options, then inserts short, budgeted teacher continuations into student rollouts. The student resumes when the budget permits, and distillation uses the resulting mixed trajectories; evaluation focuses on mathematical reasoning.
 
-* **[Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe](https://arxiv.org/abs/2605.03677)**\ <sub>2026-05-05 · Hybrid OPD · [Code](https://github.com/WenjinHou/Uni-OPD) ⭐ 58 | 🐛 5 | 🌐 Python | 📅 2026-06-10</sub>\
+* **[Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe](https://arxiv.org/abs/2605.03677)**\ <sub>2026-05-05 · Hybrid OPD · [Code](https://github.com/WenjinHou/Uni-OPD) ⭐ 59 | 🐛 5 | 🌐 Python | 📅 2026-12-27</sub>\
   Uni-OPD combines offline difficulty balancing and batch-level correctness balancing with outcome calibration of trajectory-average teacher–student log-ratio returns. Each calibrated return is broadcast to the trajectory’s token advantages; component ablations examine the combined recipe.
 
-* **[AsyncOPD: How Stale Can On-Policy Distillation Be?](https://arxiv.org/abs/2606.24143)**\ <sub>2026-06-23 · Direct OPD · [Code](https://github.com/furiosa-ai/async-opd) ⭐ 40 | 🐛 3 | 🌐 Python | 📅 2026-10-28</sub>\
+* **[AsyncOPD: How Stale Can On-Policy Distillation Be?](https://arxiv.org/abs/2606.24143)**\ <sub>2026-06-23 · Direct OPD · [Code](https://github.com/furiosa-ai/async-opd) ⭐ 41 | 🐛 3 | 🌐 Python | 📅 2026-10-28</sub>\
   AsyncOPD studies stale student rollouts when teacher scores are cached for limited token sets, then overlaps rollout, teacher scoring and learning. For reverse-KL updates it refreshes the student-dependent advantage and averages importance-weighted local token samples; this addresses sampled actions at fixed prefixes, not stale prefixes.
 
 * **[Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training](https://arxiv.org/abs/2602.12222)**\ <sub>2026-02-12 · Hybrid OPD · [Code](https://github.com/zhangmiaosen2000/Towards-On-Policy-SFT) ⭐ 28 | 🐛 4 | 🌐 Python | 📅 2026-03-26</sub>\
@@ -675,14 +753,17 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[MixSD: Mixed Contextual Self-Distillation for Knowledge Injection](https://arxiv.org/abs/2605.16865)**\ <sub>2026-05-16 · Hybrid OPD · [Code](https://github.com/jiarui-liu/MixSD) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2026-06-30</sub>\
   MixSD constructs a single offline collection of shared-prefix targets by mixing the initial model's factual-context and prompt-only conditionals, then fits the retained targets with NLL. Independent OPSD diagnostics examine memorization and capability retention, with MIXSD-KL underfitting kept distinct from OPSD results.
 
-* **[On-Policy Distillation with Best-of-N Teacher Rollout Selection](https://arxiv.org/abs/2605.09725)**\ <sub>2026-05-10 · Hybrid OPD · [Code](https://github.com/BWGZK-keke/BRTS) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-05-13</sub>\
+* **[On-Policy Distillation with Best-of-N Teacher Rollout Selection](https://arxiv.org/abs/2605.09725)**\ <sub>2026-05-10 · Hybrid OPD · [Code](https://github.com/BWGZK-keke/BRTS) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2026-05-13</sub>\
   BRTS supplements student-prefix distillation with a teacher-prefix branch selected for answer correctness and compatibility with the student. A recovery comparison supports answer-guided teacher resampling on difficult prompts, while the independent value of the compatibility tie-breaker remains unisolated.
 
 * **[Sequential Beats Joint: On the Interplay between On-Policy Distillation and RLVR](https://arxiv.org/abs/2609.04108)**\ <sub>2026-09-03 · Hybrid OPD · [Code](https://github.com/StringNLPLAB/opd-rlvr) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-08-30</sub>\
   This study compares distillation followed by verifier-reward reinforcement learning with joint updates. On logic and mathematics tasks, reverse-KL distillation expands coverage of teacher-supported solutions and subsequent reinforcement learning sharpens that support; this explanation is based on the evaluated training settings.
 
-* **[Revisiting Complete Reasoning Traces for Post-Training](https://arxiv.org/abs/2609.07103)**\ <sub>2026-09-07 · Analysis · [Code](https://github.com/naver-ai/revisiting-trace) ⭐ 3 | 🐛 2 | 📅 2026-08-31</sub>\
+* **[Revisiting Complete Reasoning Traces for Post-Training](https://arxiv.org/abs/2609.07103)**\ <sub>2026-09-07 · Analysis · [Code](https://github.com/naver-ai/revisiting-trace) ⭐ 4 | 🐛 2 | 📅 2026-08-31</sub>\
   A small OPD comparison tests masking the middle 20% of tokens or reasoning steps against unmasked supervision. Step masking gives the highest reported average, while MATH-500 declines, illustrating a setting-dependent tradeoff in supervision coverage.
+
+* **[Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning](https://arxiv.org/abs/2612.08430)**\ <sub>2026-12-04 · Direct OPD · [Code](https://github.com/RicharMd/TRSD) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-08</sub>\
+  TRSD adjusts a demonstration-conditioned teacher when its predictions are far from the student during continual learning.
 
 * **[Backtracking When It Strays: Mitigating Dual Exposure Biases in LLM Reasoning Distillation](https://arxiv.org/abs/2605.19433)**\ <sub>2026-05-19 · Hybrid OPD · [Code](https://github.com/wangbing1416/MOTAB) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-04-29</sub>\
   MOTAB monitors student reasoning, backtracks when teacher likelihood crosses an adaptive boundary, and generates a corrective continuation from an earlier prefix. Training retains the student's deviation before the correction, and module ablations support backtracking and stitching without proving that the boundary certifies logical validity.
@@ -690,14 +771,26 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Better Starts, Better Ends: Bootstrapped Iterative Self-Reasoning Distillation for Compressed Reasoning](https://arxiv.org/abs/2607.15736)**\ <sub>2026-07-17 · Direct OPD · [Code](https://github.com/PRISM-AI-Lab/BIRD) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-07-23</sub>\
   BIRD first learns verified concise self-generated traces, then performs on-policy matching to a conciseness-conditioned self-teacher. Stage and order comparisons favor this warm start under the reported accuracy-length metric, without isolating prefix quality as the causal mediator.
 
-* **[Reward-Gated On-Policy Distillation](https://arxiv.org/abs/2607.04037)**\ <sub>2026-07-04 · Direct OPD · [Code](https://github.com/UoC-tail/RG-OPD) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-08</sub>\
-  RG-OPD selects student trajectories using agreement between reward advantages and teacher-student likelihood differences, then retains the same distillation objective on selected records. Its generation-based comparisons support the full gate, while reward-only and likelihood-only contributions are not separately isolated.
-
 * **[Making Expert Reasoning Learnable with Self-Distillation](https://arxiv.org/abs/2602.02405)**\ <sub>2026-02-02 · Hybrid OPD · [Code](https://github.com/ethanm88/DAIL) ⭐ 1 | 🐛 2 | 🌐 Python | 📅 2026-06-09</sub>\
   DAIL uses an expert-solution-conditioned self-teacher to accept or replace student proposals and then trains on the collected prefixes with a negative-reference contrast. Its sampling and objective comparisons support the tested construction, with mixed generation helping long-reasoning models more consistently than shorter-reasoning variants.
 
+* **[Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](https://arxiv.org/abs/2612.07748)**\ <sub>2026-12-04 · Hybrid OPD · [Code](https://github.com/dwe-lab/DWC) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-25</sub>\
+  Distillation Without Completion trains on partial generations and limits how far generation may lag behind optimization.
+
 * **[Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation](https://arxiv.org/abs/2611.27131)**\ <sub>2026-11-20 · Direct OPD · [Code](https://github.com/dwe-lab/DWE) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-19</sub>\
   DWE develops sparse output-head backpropagation with an unbiased conditional-gradient estimator and includes an OPD experiment alongside its offline studies. The OPD unit uses a fixed teacher and current-student responses; its reported full-update time reduction is 1.53%, smaller than the savings in offline distillation.
+
+* **[SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking](https://arxiv.org/abs/2612.12969)**\ <sub>2026-12-08 · Direct OPD</sub>\
+  SP-OPD filters supervision according to its conflict with safety preservation at the current update.
+
+* **[FineRich: Towards Holistic Fine-grained Text-rich Image Understanding via Versatile HTML-based Synthesis](https://arxiv.org/abs/2612.11339)**\ <sub>2026-12-07 · Hybrid OPD</sub>\
+  FineRich replaces an incorrect grounding prefix with the teacher's prefix but retains the student's rollout when the prefixes match.
+
+* **[Teaching through Trajectories: Shaping Student Reasoning with On-Policy Distillation](https://arxiv.org/abs/2612.10449)**\ <sub>2026-12-07 · Direct OPD</sub>\
+  Teaching through Trajectories distinguishes practicing useful behavior from visiting mistakes that a teacher can correct.
+
+* **[Off-Policy Hindsight Distillation](https://arxiv.org/abs/2612.08251)**\ <sub>2026-12-04 · Offline comparator</sub>\
+  Off-Policy Hindsight Distillation reuses trajectories from an earlier RL run and scores them with a later checkpoint. The replay phase needs no fresh student rollout.
 
 * **[Rethinking Knowledge Distillation for Diffusion Language Models](https://arxiv.org/abs/2611.33670)**\ <sub>2026-11-25 · Hybrid OPD</sub>\
   This study distills diffusion language models by moving from static warmup to supervision along the student's reverse-process states, with confidence weighting and a periodically frozen anchor. The full recipe gives the best reported perplexity, while trajectory-only training gives the best Dream MAUVE score, exposing a metric-dependent tradeoff.
@@ -776,9 +869,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 * **[Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report](https://arxiv.org/abs/2608.15763)**\ <sub>2026-08-16 · Hybrid OPD</sub>\
   In TaoLive’s staged agent training, base-model on-policy distillation restored instruction-following scores after fixed-harness SFT; its additional gains were smaller after harness-augmented SFT had largely preserved those capabilities.
-
-* **[Adaptive FastOPD: Progress-Aware Rollout Horizon Expansion for Efficient On-Policy Distillation](https://arxiv.org/abs/2607.29494)**\ <sub>2026-07-31 · Direct OPD</sub>\
-  Adaptive FastOPD expands student rollout horizons when teacher–student signals near the current boundary plateau relative to their starting values and enough rollouts use the available length. It retains token-level teacher supervision; evaluation covers mathematical reasoning with two teacher–student pairs.
 
 * **[SAF-OPD: Stable Advantage Fusion for On-Policy Distillation](https://arxiv.org/abs/2607.29209)**\ <sub>2026-07-31 · Hybrid OPD</sub>\
   SAF-OPD sparsifies, compresses, and schedules teacher log-ratio advantages before combining them with verifier-based GRPO advantages. Its complete recipe improves over the tested unit-coefficient fusion across three student scales and two domains, without establishing superiority over tuned fixed coefficients.
@@ -866,32 +956,32 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="agentic-and-multi-turn-distillation"></a>
 
-<details><summary><strong>Agentic and multi-turn distillation</strong>&nbsp;·&nbsp;45</summary>
+<details><summary><strong>Agentic and multi-turn distillation</strong>&nbsp;·&nbsp;54</summary>
 
 *How does supervision change across actions and turns?*
 
-* **[OpenClaw-RL: Train Any Agent Simply by Talking](https://arxiv.org/abs/2603.10165)**\ <sub>2026-03-10 · Hybrid OPD · [Code](https://github.com/Gen-Verse/OpenClaw-RL) ⭐ 5,751 | 🐛 77 | 🌐 Python | 📅 2026-05-23</sub>\
+* **[OpenClaw-RL: Train Any Agent Simply by Talking](https://arxiv.org/abs/2603.10165)**\ <sub>2026-03-10 · Hybrid OPD · [Code](https://github.com/Gen-Verse/OpenClaw-RL) ⭐ 5,768 | 🐛 75 | 🌐 Python | 📅 2026-05-23</sub>\
   OpenClaw-RL turns subsequent interaction feedback into hints for a privileged self-teacher that scores the student’s original response prefixes. The updated report compares overlap-based hint selection with random hints and tests support and clipping choices. Its asynchronous agent results have task-specific training and evaluation limits.
 
-* **[Self-Distilled Agentic Reinforcement Learning](https://arxiv.org/abs/2605.15155)**\ <sub>2026-05-14 · Hybrid OPD · [Code](https://github.com/ZJU-REAL/SDAR) ⭐ 385 | 🐛 11 | 🌐 Python | 📅 2026-12-02</sub>\
+* **[Self-Distilled Agentic Reinforcement Learning](https://arxiv.org/abs/2605.15155)**\ <sub>2026-05-14 · Hybrid OPD · [Code](https://github.com/ZJU-REAL/SDAR) ⭐ 391 | 🐛 8 | 🌐 Python | 📅 2026-12-30</sub>\
   SDAR combines agentic RL with an independent, skill-conditioned auxiliary update whose token weights depend on teacher-student probability gaps. Within-recipe comparisons support gap gating over alternative gates, while the published frozen-reference baseline does not isolate gating alone.
 
-* **[SOD: Step-wise On-policy Distillation for Small Language Model Agents](https://arxiv.org/abs/2605.07725)**\ <sub>2026-05-08 · Hybrid OPD · [Code](https://github.com/YoungZ365/SOD) ⭐ 165 | 🐛 10 | 🌐 Python | 📅 2026-05-22</sub>\
+* **[SOD: Step-wise On-policy Distillation for Small Language Model Agents](https://arxiv.org/abs/2605.07725)**\ <sub>2026-05-08 · Hybrid OPD · [Code](https://github.com/YoungZ365/SOD) ⭐ 134 | 🐛 0 | 🌐 Python | 📅 2026-12-31</sub>\
   SOD addresses tool-call errors that shift later reasoning contexts by weighting each step’s sampled-token teacher–student log-likelihood signal according to changes in their discrepancy, alongside outcome-based reinforcement learning. Tool observations are excluded from the distillation loss; the discrepancy score is a proxy, not full token KL.
 
-* **[TCOD: Exploring Temporal Curriculum in On-Policy Distillation for Multi-turn Autonomous Agents](https://arxiv.org/abs/2604.24005)**\ <sub>2026-04-27 · Hybrid OPD · [Code](https://github.com/kokolerk/TCOD) ⭐ 114 | 🐛 2 | 🌐 Python | 📅 2026-07-09</sub>\
+* **[TCOD: Exploring Temporal Curriculum in On-Policy Distillation for Multi-turn Autonomous Agents](https://arxiv.org/abs/2604.24005)**\ <sub>2026-04-27 · Hybrid OPD · [Code](https://github.com/kokolerk/TCOD) ⭐ 116 | 🐛 2 | 🌐 Python | 📅 2026-07-09</sub>\
   TCOD addresses rising divergence across turns in interactive distillation by gradually extending the student’s training horizon. One variant lengthens student-generated prefixes; another starts student suffixes after successful teacher-executed prefixes, which require pre-collected trajectories and do not contribute gradients.
 
-* **[Language Models that Play Chess and Explain Their Moves](https://arxiv.org/abs/2610.03695)**\ <sub>2026-10-02 · Hybrid OPD · [Code](https://github.com/queen-project/queen) ⭐ 88 | 🐛 2 | 🌐 Python | 📅 2026-10-05</sub>\
+* **[Language Models that Play Chess and Explain Their Moves](https://arxiv.org/abs/2610.03695)**\ <sub>2026-10-02 · Hybrid OPD · [Code](https://github.com/queen-project/queen) ⭐ 96 | 🐛 1 | 🌐 Python | 📅 2026-10-05</sub>\
   QUEEN iteratively distills engine-checked, consolidated analyses of candidate successor positions into a chess-language model, using a mixture of model-play and external root positions. Its reported playing-strength gains support the full training recipe, while weaker conceptual coherence and the absence of component-isolating controls limit stronger claims.
 
 * **[UI-MOPD: Multi-Platform On-Policy Distillation for Unified GUI Agents](https://arxiv.org/abs/2607.04425)**\ <sub>2026-07-05 · Hybrid OPD · [Code](https://github.com/EliSpectre/UI-MOPD) ⭐ 62 | 🐛 3 | 🌐 Python | 📅 2026-08-10</sub>\
   UI-MOPD routes desktop and mobile student rollouts to platform-specialized teachers and combines sampled-token guidance with task rewards. Routing and reward-conditioned masking improve balanced performance over the tested unified-teacher, random-routing, and unmasked alternatives.
 
-* **[UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation](https://arxiv.org/abs/2606.29502)**\ <sub>2026-06-28 · Hybrid OPD · [Code](https://github.com/TU2021/UCOB) ⭐ 35 | 🐛 0 | 🌐 Python | 📅 2026-09-08</sub>\
+* **[UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation](https://arxiv.org/abs/2606.29502)**\ <sub>2026-06-28 · Hybrid OPD · [Code](https://github.com/TU2021/UCOB) ⭐ 34 | 🐛 0 | 🌐 Python | 📅 2026-09-08</sub>\
   UCOB collects skill-conditioned and no-skill agent rollouts and groups records by task and anchor state. The highest-return sampled record selects a reference view, whose stopped token distribution supervises the opposite view on the winning response’s prefixes, alongside RL and skill-memory updates. Teacher direction can reverse.
 
-* **[Look Ahead Before You Distill: Future Trajectory Validation of Teacher Guidance for Agentic On-Policy Distillation](https://arxiv.org/abs/2608.01953)**\ <sub>2026-08-03 · Direct OPD · [Code](https://github.com/ChenChiShui/FutureBridge-OPD) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2026-09-20</sub>\
+* **[Look Ahead Before You Distill: Future Trajectory Validation of Teacher Guidance for Agentic On-Policy Distillation](https://arxiv.org/abs/2608.01953)**\ <sub>2026-08-03 · Direct OPD · [Code](https://github.com/ChenChiShui/FutureBridge-OPD) ⭐ 28 | 🐛 0 | 📅 2026-12-28</sub>\
   FutureBridge-OPD selects a student-controlled turn with weak sampled teacher support, substitutes a teacher action, and compares paired student continuations before retaining the bridge for distillation. This validation uses future teacher-preferred-token density, not task reward, and builds on a curriculum initialized from successful trajectories.
 
 * **[What and When to Distill: Selective Hindsight Distillation for Multi-Turn Agents](https://arxiv.org/abs/2605.19447)**\ <sub>2026-05-19 · Hybrid OPD · [Code](https://github.com/OliverLeeXZ/SERL) ⭐ 26 | 🐛 5 | 🌐 Python | 📅 2026-06-29</sub>\
@@ -906,8 +996,14 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Healthcare AI GYM for Medical Agents](https://arxiv.org/abs/2605.02943)**\ <sub>2026-05-01 · Hybrid OPD · [Code](https://github.com/minstar/Healthcare_GYM) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-08-18</sub>\
   TT-OPD combines GRPO with turn-normalized reverse-KL supervision from an outcome-conditioned EMA teacher on student-generated medical-agent trajectories. Component comparisons examine teacher updates, privileged hints, and length control, while reporting inconsistencies limit quantitative stability claims.
 
-* **[DASH-OPD: Discrepancy-Aware Switching with Hysteresis for On-Policy Distillation](https://arxiv.org/abs/2607.29078)**\ <sub>2026-07-31 · Hybrid OPD · [Code](https://github.com/Lucian1115/DASH-OPD) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2026-09-15</sub>\
+* **[UOPD: Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents](https://arxiv.org/abs/2609.34036)**\ <sub>2026-09-27 · Hybrid OPD · [Code](https://github.com/onepounchman/UOPD) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-10-02</sub>\
+  Unifies on-policy distillation and SFT through selective intervention guided by teacher uncertainty for multi-turn agents. Student turns receive reverse-KL supervision, while selected turns execute teacher actions and train with SFT using adaptive intervention thresholds.
+
+* **[DASH-OPD: Discrepancy-Aware Switching with Hysteresis for On-Policy Distillation](https://arxiv.org/abs/2607.29078)**\ <sub>2026-07-31 · Hybrid OPD · [Code](https://github.com/Lucian1115/DASH-OPD) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-09-15</sub>\
   DASH-OPD accumulates drift and recovery evidence to alternate student and teacher execution, applying different losses to each source. Updated controls isolate recovery and evidence accumulation with matched tuning budgets. Fewer switches and teacher turns are measured execution properties, not a demonstrated end-to-end speedup.
+
+* **[Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](https://arxiv.org/abs/2611.40408)**\ <sub>2026-11-30 · Direct OPD · [Code](https://github.com/namespace-ERI/FrontierSD) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-11-29</sub>\
+  FRONTIERSD locates a bottleneck on the agent's own trajectory and supplies a hindsight rule for local self-distillation.
 
 * **[Trajectory-Relative Hindsight Distillation for Agentic Reinforcement Learning](https://arxiv.org/abs/2608.07371)**\ <sub>2026-08-07 · Hybrid OPD · [Code](https://github.com/Chihaya-Anon-chan/TRIAL) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-11-13</sub>\
   On student-generated multi-turn interactions, this method scores realized tokens with and without their turn’s post-action outcome, then uses signed probability gaps to guide updates. It normalizes gap magnitudes across turns to allocate dense hindsight feedback alongside outcome-based GRPO; evaluation covers two interactive environments.
@@ -915,11 +1011,35 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[MemOPD: On-Policy Distillation through Memory State Alignment for Long-Horizon Agents](https://arxiv.org/abs/2608.07068)**\ <sub>2026-08-07 · Hybrid OPD · [Code](https://github.com/TPssp/MemOPD) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-10-26</sub>\
   For compact-memory agents, this method reconstructs each student invocation’s tokens, positions and causal visibility before a frozen teacher scores sampled actions, avoiding supervision under an unvisited flattened-history state. It combines teacher distribution matching with task-reward PPO; end-to-end training is tested on retrieval tasks.
 
-* **[HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents](https://arxiv.org/abs/2605.17873)**\ <sub>2026-05-18 · Direct OPD · [Code](https://github.com/wgcyeo/HINT-SD) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-10-02</sub>\
+* **[HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents](https://arxiv.org/abs/2605.17873)**\ <sub>2026-05-18 · Direct OPD · [Code](https://github.com/wgcyeo/HINT-SD) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-12-18</sub>\
   HINT-SD selects up to three failure-relevant turns and constructs local feedback for an EMA self-teacher. Reverse KL supervises the original student action spans; feedback-source and placement comparisons support the tested selective-guidance recipe.
 
 * **[Distilling Visual Agents from Limited Interaction Experience](https://arxiv.org/abs/2611.28618)**\ <sub>2026-11-21 · Direct OPD · [Code](https://github.com/elated-sawyer/visual-agent-distillation) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-24</sub>\
   This visual-agent method selects representative histories from a limited initial-student interaction pool, then regenerates current-student responses for teacher scoring. New actions are not executed during distillation; the reported comparisons control response counts rather than all training tokens or computation.
+
+* **[On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077)**\ <sub>2026-12-02 · Direct OPD · [Code](https://github.com/LilRodriguez/opd4phyAgent) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-12-08</sub>\
+  This compact vision-language planner learns from teacher feedback on successful and unsuccessful interactions in the deployment harness.
+
+* **[Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions](https://arxiv.org/abs/2612.17625)**\ <sub>2026-12-10 · Direct OPD</sub>\
+  BluePen uses information hidden from the questioner to critique which questions reveal useful information and which repeat earlier requests.
+
+* **[OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision](https://arxiv.org/abs/2612.14993)**\ <sub>2026-12-09 · Direct OPD</sub>\
+  OPSDM reconstructs privileged memory as the student changes rather than assuming that a fixed memory remains helpful at later prefixes.
+
+* **[Code2LiveDeck: Agentic Generation of Dynamic Presentations](https://arxiv.org/abs/2612.11425)**\ <sub>2026-12-07 · Direct OPD</sub>\
+  Code2LiveDeck reconstructs the HTML at the end of each editing stage and gives it to a teacher scoring earlier authoring decisions.
+
+* **[AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay](https://arxiv.org/abs/2612.00078)**\ <sub>2026-11-30 · Hybrid OPD</sub>\
+  Multi-turn AdaOPD reuses interaction histories and adjusts supervision according to the prefix.
+
+* **[How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search](https://arxiv.org/abs/2611.39796)**\ <sub>2026-11-29 · Analysis</sub>\
+  This agentic search study examines how the interaction harness changes the evidence a learner encounters.
+
+* **[LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks](https://arxiv.org/abs/2611.38242)**\ <sub>2026-11-27 · Direct OPD</sub>\
+  LookAheadOPD branches at disagreements and compares short continuations after the student and teacher actions.
+
+* **[Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges](https://arxiv.org/abs/2611.37849)**\ <sub>2026-11-27 · Interactive imitation</sub>\
+  Apprentice obtains programmatic expert actions at states visited by a visual game agent. These action labels provide a comparison with token-distribution supervision.
 
 * **[Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents](https://arxiv.org/abs/2611.34756)**\ <sub>2026-11-25 · Direct OPD</sub>\
   CARE-OPD expands stored histories through initial-student roll-ins followed by teacher completions, then samples fresh responses from the current student during replay. Confidence gating controls teacher supervision, while hindsight execution evidence allocates replay to consequential turns; the responses are on-policy, but the stored histories are not.
@@ -936,8 +1056,8 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Muted Distillation: Sealing Reasoning from Teacher Unlocks Token-Efficient Agents](https://arxiv.org/abs/2611.28445)**\ <sub>2026-11-21 · Direct OPD</sub>\
   Muted Distillation retains the agent student's private thoughts but removes them from the teacher's history, then distills only the visible response tail. This changes the teacher's conditioning information as well as the loss support, testing a route to more token-efficient agent behavior.
 
-* **[SAIL: Scientific Agentic Intelligence via a Science-Aware Loop](https://arxiv.org/abs/2610.11451)**\ <sub>2026-10-08 · Hybrid OPD</sub>\
-  SAIL applies specialist-teacher distillation to student-generated scientific-agent trajectories, using recorded model-call contexts and episode-linked segments to supervise actions across tools and context compaction; its reported gains are for the full SFT–specialist–MOPD–RL recipe.
+* **[MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234)**\ <sub>2026-10-16 · Hybrid OPD</sub>\
+  A frozen, task-trained teacher scores Searcher tokens on the shared student policy's own delegated rollouts, while the Leader and Answerer receive outcome-based RL updates. A matched prompted-critic comparison tests the Searcher supervision within the same hierarchy.
 
 * **[Stochastic Teacher Intervention for Agentic On-Policy Distillation](https://arxiv.org/abs/2610.10878)**\ <sub>2026-10-07 · Hybrid OPD</sub>\
   STI-OPD uses discrepancy-conditioned stochastic teacher takeovers to shape multi-turn training histories and importance-weights teacher-generated tokens. In the reported agent benchmarks, its recipe outperforms tested OPD baselines and threshold variants; its importance-sampling identity applies to conditional token matching, not the intervention-induced history distribution.
@@ -959,9 +1079,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 * **[CataOPD: Catalytic On-Policy Distillation for Large Language Model Reasoning](https://arxiv.org/abs/2609.29518)**\ <sub>2026-08-25 · Hybrid OPD</sub>\
   CataOPD first attempts unguided recovery of all-failed rollout groups, then uses teacher hints to help the student produce verified training targets. Ablations support recovery, guidance, and guided-versus-unaided token weighting, while the additional sampling has a separate training cost.
-
-* **[OPDSearch+: On-Policy Distillation with RL Refinement for Search-Augmented Reasoning](https://arxiv.org/abs/2608.24310)**\ <sub>2026-08-25 · Hybrid OPD</sub>\
-  OPDSearch+ first distills a frozen teacher on student trajectories that include live retrieval, then refines the student with outcome-based RL. Comparisons with offline preparation, RL alone, and simultaneous training support the sequential recipe in the tested search setting.
 
 * **[Reading is not Reasoning: Bridging the Agentic Policy Gap in Vision-Text Compression](https://arxiv.org/abs/2608.08960)**\ <sub>2026-08-09 · Hybrid OPD</sub>\
   CAPS first trains a visual-history student on successful text-policy responses, then combines environmental-reward training with forward-KL supervision from a frozen text-history self-teacher on student-visited states. The teacher receives the corresponding textual history, without ground-truth solutions; training requires paired history representations.
@@ -1013,20 +1130,20 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="mechanisms-failures-and-evaluation"></a>
 
-<details><summary><strong>Mechanisms, failures, and evaluation</strong>&nbsp;·&nbsp;50</summary>
+<details><summary><strong>Mechanisms, failures, and evaluation</strong>&nbsp;·&nbsp;64</summary>
 
 *What transfers, what fails, and why?*
 
-* **[Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe](https://arxiv.org/abs/2604.13016)**\ <sub>2026-04-14 · Analysis · [Code](https://github.com/Thinking-Space/Rethinking-OPD) ⭐ 1,080 | 🐛 2 | 🌐 Python | 📅 2026-11-23</sub>\
+* **[Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe](https://arxiv.org/abs/2604.13016)**\ <sub>2026-04-14 · Analysis · [Code](https://github.com/Thinking-Space/Rethinking-OPD) ⭐ 1,089 | 🐛 2 | 🌐 Python | 📅 2027-01-01</sub>\
   This study compares teacher preparation, supervised cold starts, and prompt formats in mathematical-reasoning distillation. Its cold-start control fixes the subsequent teacher and prompt set; a separate experiment changes only the prompt template. Token overlap is a diagnostic rather than a universal test of transferable capability.
 
-* **[Trajectory-Refined Distillation](https://arxiv.org/abs/2606.08432)**\ <sub>2026-06-07 · Analysis · [Code](https://github.com/louieworth/trd) ⭐ 141 | 🐛 1 | 🌐 Python | 📅 2026-06-09</sub>\
+* **[Trajectory-Refined Distillation](https://arxiv.org/abs/2606.08432)**\ <sub>2026-06-07 · Analysis · [Code](https://github.com/louieworth/trd) ⭐ 143 | 🐛 1 | 🌐 Python | 📅 2026-06-09</sub>\
   TRD studies cases where incorrect student trajectories still have low teacher–student KL. Its training procedure asks the teacher to rewrite student rollouts, then matches teacher distributions on the refined prefixes. The supervision therefore follows rewritten trajectories, which distinguishes it from matching on the original student states.
 
-* **[Rethinking On-Policy Distillation of Large Language Models II: One Training Example](https://arxiv.org/abs/2609.04172)**\ <sub>2026-09-03 · Analysis · [Code](https://github.com/Thinking-Space/One-Shot-OPD) ⭐ 102 | 🐛 0 | 🌐 Python | 📅 2026-09-04</sub>\
+* **[Rethinking On-Policy Distillation of Large Language Models II: One Training Example](https://arxiv.org/abs/2609.04172)**\ <sub>2026-09-03 · Analysis · [Code](https://github.com/Thinking-Space/One-Shot-OPD) ⭐ 106 | 🐛 0 | 🌐 Python | 📅 2026-09-04</sub>\
   This study compares repeated distillation from very few queries with full-data training. A top-k configuration tests task performance; separate sampled-token runs measure semantic-cluster coverage and alignment rates. The coverage proxy does not measure visitation frequency or instructional value.
 
-* **[Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?](https://arxiv.org/abs/2603.24472)**\ <sub>2026-03-25 · Analysis · [Code](https://github.com/beanie00/self-distillation-analysis) ⭐ 81 | 🐛 1 | 🌐 Python | 📅 2026-10-13</sub>\
+* **[Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?](https://arxiv.org/abs/2603.24472)**\ <sub>2026-03-25 · Analysis · [Code](https://github.com/beanie00/self-distillation-analysis) ⭐ 82 | 🐛 1 | 🌐 Python | 📅 2026-10-13</sub>\
   In the studied mathematical-reasoning settings, solution-conditioned self-distillation is associated with shorter responses, reduced uncertainty expression, and poorer OOD performance.
 
 * **[Learning to Foresee: Unveiling the Unlocking Efficiency of On-Policy Distillation](https://arxiv.org/abs/2605.11739)**\ <sub>2026-05-12 · Analysis · [Code](https://github.com/caiyuchen-ustc/EffOPD) ⭐ 80 | 🐛 0 | 🌐 Python | 📅 2026-10-20</sub>\
@@ -1038,11 +1155,11 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[SCOPE: Signal-Calibrated On-Policy Distillation Enhancement with Dual-Path Adaptive Weighting](https://arxiv.org/abs/2604.10688)**\ <sub>2026-04-12 · Analysis · [Code](https://github.com/machine981/SCOPE) ⭐ 29 | 🐛 7 | 🌐 Python | 📅 2026-06-22</sub>\
   SCOPE includes a diagnostic that groups erroneous student responses by teacher perplexity and tests teacher recovery after prefix truncation. Lower perplexity is associated with higher recovery in its mathematical-reasoning setting. This supports a bounded diagnostic comparison, without certifying each teacher token target or the effect of the proposed weighting implementation.
 
+* **[The Illusion of Certainty: Decoupling Capability and Calibration in On-Policy Distillation](https://arxiv.org/abs/2604.16830)**\ <sub>2026-04-18 · Direct OPD · [Code](https://github.com/SalesforceAIResearch/CaOPD) ⭐ 19 | 🐛 1 | 🌐 Python | 📅 2026-06-02</sub>\
+  CaOPD examines how privileged-context self-teaching can transfer unjustified confidence alongside task behavior. It replaces verbalized confidence in the training completion and teacher context with a verifier-based success estimate from student rollouts, then distills on the revised completion; this requires parseable confidence and additional training rollouts.
+
 * **[Privileged Solutions or Context-Induced Teacher Behavior? Dissecting On-Policy Self-Distillation](https://arxiv.org/abs/2608.09228)**\ <sub>2026-08-10 · Analysis · [Code](https://github.com/MBZUAI-reasoninglab/OP2SD) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-08-28</sub>\
   This diagnostic study replaces the target problem’s reference solution with another mathematics problem’s worked solution in the self-teacher’s context, while preserving student rollouts and the distillation objective. The results challenge a purely answer-transfer explanation but do not identify a unique causal mechanism.
-
-* **[The Illusion of Certainty: Decoupling Capability and Calibration in On-Policy Distillation](https://arxiv.org/abs/2604.16830)**\ <sub>2026-04-18 · Direct OPD · [Code](https://github.com/SalesforceAIResearch/CaOPD) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2026-06-02</sub>\
-  CaOPD examines how privileged-context self-teaching can transfer unjustified confidence alongside task behavior. It replaces verbalized confidence in the training completion and teacher context with a verifier-based success estimate from student rollouts, then distills on the revised completion; this requires parseable confidence and additional training rollouts.
 
 * **[The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/abs/2607.24720)**\ <sub>2026-07-27 · Analysis · [Code](https://github.com/Quester-one/PlanPhysCode) ⭐ 17 | 🐛 0 | 📅 2026-07-27</sub>\
   This synthetic-planning study compares OPD and outcome-reward training across data quality and horizon. Its idealized teacher’s described training source includes evaluation instantiations, whereas the student uses separate pools. The evidence concerns this oracle-teacher setting.
@@ -1050,11 +1167,14 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Reinforcement Learning from Rich Feedback with Distributional DAgger](https://arxiv.org/abs/2606.05152)**\ <sub>2026-06-03 · Analysis · [Code](https://github.com/rishabh-1086/distIL) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2026-05-24</sub>\
   Distributional DAgger gives finite-state counterexamples separating teacher quality from the effect of a distillation update: a higher-reward teacher need not yield a reward-improving reverse-KL natural-gradient step, and local prefix updates can miss consequential early decisions in a restricted policy class.
 
+* **[Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation](https://arxiv.org/abs/2612.11322)**\ <sub>2026-12-07 · Analysis · [Code](https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-12-09</sub>\
+  Not All Teachers Are Reachable compares an RL-trained relative of the student with larger teachers using probability support and divergence on student states.
+
+* **[Rethinking Continual Experience Internalization for Self-Evolving LLM Agents](https://arxiv.org/abs/2606.04703)**\ <sub>2026-06-03 · Analysis · [Code](https://github.com/RUCBM/ExpInternalization) ⭐ 11 | 🐛 1 | 🌐 Python | 📅 2026-06-16</sub>\
+  This web-agent study compares repeated experience internalization, including global versus step-wise context injection and later use of new experience. Degradation varies by task and recipe; its student-rollout versus filtered-teacher-rollout comparison also changes the KL direction and success filtering.
+
 * **[Towards Understanding On-Policy Distillation through the Lens of Test-Time Scaling](https://arxiv.org/abs/2608.11829)**\ <sub>2026-08-12 · Analysis · [Code](https://github.com/Geraldxm/opd-test-time-scaling) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-11-20</sub>\
   Across evaluated OPD settings, pass\@K gains sometimes persist and sometimes reverse at larger sampling budgets; a budget-weighted analysis explains how mixed problem-level changes permit reversal, while pre-training TAS\@K agrees with the resulting teacher ordering in 148 of 177 reported comparisons.
-
-* **[Rethinking Continual Experience Internalization for Self-Evolving LLM Agents](https://arxiv.org/abs/2606.04703)**\ <sub>2026-06-03 · Analysis · [Code](https://github.com/RUCBM/ExpInternalization) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2026-06-16</sub>\
-  This web-agent study compares repeated experience internalization, including global versus step-wise context injection and later use of new experience. Degradation varies by task and recipe; its student-rollout versus filtered-teacher-rollout comparison also changes the KL direction and success filtering.
 
 * **[Gains and Collapse in On-Policy Distillation:A Reinforcement Learning Perspective](https://arxiv.org/abs/2610.03185)**\ <sub>2026-10-02 · Direct OPD · [Code](https://github.com/HancCui/opd_hacking) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2026-10-06</sub>\
   In the studied math-reasoning OPD runs, small-budget gains accompanied increased sampling of initially accessible solutions, while a failing run favored overlong student responses; masking truncated rollouts mitigated the reported degeneration.
@@ -1062,8 +1182,8 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[When EOS Tokens Disagree: Understanding Length Inflation in On-Policy Distillation](https://arxiv.org/abs/2609.20511)**\ <sub>2026-09-17 · Analysis · [Code](https://github.com/UNCSciML/opd-eos) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2026-11-25</sub>\
   This study traces some response-length inflation in sampled-token distillation to students and teachers preferring different tokens for the same stopping action. Aggregating equivalent termination tokens in the training signal mitigates that mismatch in single-turn math tests, but late-run inflation can remain.
 
-* **[GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?](https://arxiv.org/abs/2611.33020)**\ <sub>2026-11-24 · Application / system report · [Code](https://github.com/zhangce01/GRAPE-Bench) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-11-25</sub>\
-  GRAPE-Bench studies video reasoning under visual degradation and includes distillation from a clean-video, answer-conditioned teacher to a corrupted-video student. In its reported comparison, this approach exceeds reasoning SFT but trails direct-answer SFT, showing that richer teacher context need not yield the strongest transfer.
+* **[Learning from Interaction Experience via Localized Context Distillation](https://arxiv.org/abs/2610.21427)**\ <sub>2026-10-15 · Hybrid OPD · [Code](https://github.com/zz-haooo/LoCD) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-10-16</sub>\
+  LoCD preserves student-generated prefixes and uses interaction feedback to localize critical spans for a privileged-context teacher to regenerate. Distillation is restricted to these corrected spans, with fresh student experience collected after each update; localization and trajectory-length comparisons examine when local correction helps.
 
 * **[Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback](https://arxiv.org/abs/2606.30923)**\ <sub>2026-06-29 · Analysis · [Code](https://github.com/plau666/NAIL) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-07-06</sub>\
   This analysis asks why learner-state queries can outperform offline cloning when expert feedback is noisy. It derives an offline horizon barrier and studies interactive imitation through augmented-trajectory matching; its guarantees depend on a finite policy class and corruption assumptions, not on arbitrary OPD procedures.
@@ -1077,11 +1197,47 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Your Teacher Can't Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation](https://arxiv.org/abs/2605.30833)**\ <sub>2026-05-29 · Analysis · [Code](https://github.com/zui-jiang/LGR) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-10-31</sub>\
   This study hands reasoning prefixes of different lengths from a student to a fixed teacher and measures teacher continuation performance. The reported decline on longer student prefixes motivates state-dependent supervision assessment, independently of the paper's unresolved lookahead-loss formulation.
 
+* **[The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](https://arxiv.org/abs/2612.17722)**\ <sub>2026-12-10 · Analysis · [Code](https://github.com/MasterZhou1/posttrain-arithmetic) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-12-19</sub>\
+  The Arithmetic of LLM Post-Training tests whether moving a parameter update to another checkpoint reproduces the effect of training there. The recipient's training stage matters.
+
 * **[When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation](https://arxiv.org/abs/2611.27125)**\ <sub>2026-11-20 · Analysis · [Code](https://github.com/zhangxinnan123/learning-dynamic-opd) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-19</sub>\
   This analysis distinguishes immediate token-level distillation updates from the full sequence-KL gradient and studies weak updates at extreme probabilities and coupling across positions. An adaptive switch between forward- and reverse-KL supervision improves the tested learning dynamics, with the strongest reported gains on LiveCodeBench.
 
 * **[Why On-Policy Distillation Sometimes Fails: Vanishing Learning Signals](https://arxiv.org/abs/2610.11247)**\ <sub>2026-10-08 · Analysis · [Code](https://github.com/leizhao7/opd-learning-signals) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-30</sub>\
   For an idealized full-KL OPD flow, Zhao et al. decompose loss decay into a fixed-prefix learning signal and a rollout-occupancy term, and prove a finite-local-time recovery bound for sufficiently nearby teachers sharing the student's parameterization. Their single-run training logs show associated plateaus and declining gradient proxies, not a causal explanation of them.
+
+* **[On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://arxiv.org/abs/2612.17319)**\ <sub>2026-12-10 · Analysis</sub>\
+  The automatisation study examines whether a student can replace explicit reasoning with behavior learned from a longer context. Shorter answers can come at a cost on harder problems.
+
+* **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](https://arxiv.org/abs/2612.15491)**\ <sub>2026-12-09 · Analysis</sub>\
+  Let's Fail Step by Step compares positive and negative steering for a contrastive teaching signal. Steering toward mistakes supplies a useful contrast in the reported experiments.
+
+* **[Recovery, Transfer and Forgetting with On-Policy Distillation](https://arxiv.org/abs/2612.13544)**\ <sub>2026-12-08 · Analysis</sub>\
+  Recovery, Transfer and Forgetting separates recovery of existing skills from later transfer. Its extended runs do not exhibit inevitable forgetting.
+
+* **[When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation](https://arxiv.org/abs/2612.07712)**\ <sub>2026-12-04 · Analysis</sub>\
+  This study finds that a teacher can follow a student's erroneous reasoning instead of correcting it and tests an explicit opportunity to reconsider.
+
+* **[What Does Cross-Source On-Policy Distillation Transfer?](https://arxiv.org/abs/2612.06556)**\ <sub>2026-12-03 · Analysis</sub>\
+  This cross-source OPD study tracks response format, length and use of irrelevant numbers as the prompt source changes.
+
+* **[Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation](https://arxiv.org/abs/2612.04920)**\ <sub>2026-12-03 · Analysis</sub>\
+  Shifted in Training, Recovered at Inference examines an activation offset after self-distillation and tests the effect of removing it at inference.
+
+* **[What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation](https://arxiv.org/abs/2612.01296)**\ <sub>2026-12-01 · Analysis</sub>\
+  What Words Cannot Carry investigates when a transcript-conditioned teacher suppresses distinctions present in audio but absent from the transcript.
+
+* **[Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along](https://arxiv.org/abs/2611.38946)**\ <sub>2026-11-28 · Analysis · [Code](https://github.com/qiangqiang-he/thinking-switches)</sub>\
+  Teacher Reversal Alignment studies cases where a student moves away from a privileged teacher's preferences as its reasoning becomes longer.
+
+* **[Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps in Code and Math](https://arxiv.org/abs/2611.38593)**\ <sub>2026-11-28 · Analysis</sub>\
+  Proximity over Strength compares candidate teachers using the likelihood they assign to student attempts and contrasts this with initial distributional distance.
+
+* **[Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139)**\ <sub>2026-11-27 · Analysis</sub>\
+  The IDRA audit holds out parts of a domain to distinguish retained knowledge from performance on the adaptation task.
+
+* **[More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation](https://arxiv.org/abs/2611.36826)**\ <sub>2026-11-27 · Analysis</sub>\
+  More Informed Teachers compares privileged evidence under free-form and normalized answers. Extra evidence does not guarantee a more useful teaching signal.
 
 * **[Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think](https://arxiv.org/abs/2611.34579)**\ <sub>2026-11-25 · Analysis</sub>\
   Tune for Retention compares supervised fine-tuning with self-distillation from a demonstration-conditioned EMA teacher on student prefixes. Jointly tuning task gains and capability retention narrows the apparent gap between the methods, while self-distillation retains advantages in retention and learning-rate robustness in the reported settings.
@@ -1097,6 +1253,9 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 * **[Does On-Policy Distillation for Safety Pose Backdoor Risks?](https://arxiv.org/abs/2610.07654)**\ <sub>2026-10-06 · Direct OPD</sub>\
   In tested safety-OPD setups, a backdoored teacher and a small number of triggered prompts can yield trigger-conditioned harmful behavior despite improved trigger-free safety; additional training and the choice of token-level KL update materially affect when that behavior appears, while reward clipping only delays it in some settings.
+
+* **[Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/abs/2610.04272)**\ <sub>2026-10-03 · Analysis</sub>\
+  Re-evaluates multi-teacher capability merging among RL-trained experts sharing a base model. Across two setups, four models, and eleven benchmarks, independently tuned SFT and SoftKD baselines achieve accuracy comparable to MOPD, clarifying the dependence of on-policy gains on baseline tuning and the merging setting.
 
 * **[Divergence controls entropy in distillation](https://arxiv.org/abs/2610.03529)**\ <sub>2026-10-02 · Hybrid OPD</sub>\
   Under fixed-context stationarity assumptions, forward-KL distillation has an exact average entropy–residual-KL identity. In the reported OPD comparisons, token-level divergence affected student entropy more than whether prefixes came from student or teacher rollouts; self-distillation ablations identified divergence, teacher-update, and tail-handling choices associated with entropy collapse.
@@ -1175,33 +1334,78 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 <a id="applications-and-systems"></a>
 
-<details><summary><strong>Applications and systems</strong>&nbsp;·&nbsp;26</summary>
+<details><summary><strong>Applications and systems</strong>&nbsp;·&nbsp;40</summary>
 
 *How does distillation fit into a deployed system?*
 
-* **[Qwen3 Technical Report](https://arxiv.org/abs/2505.09388)**\ <sub>2025-05-14 · Application / system report · [Code](https://github.com/QwenLM/Qwen3) ⭐ 27,792 | 🐛 73 | 🌐 Python | 📅 2026-01-09</sub>\
+* **[Qwen3 Technical Report](https://arxiv.org/abs/2505.09388)**\ <sub>2025-05-14 · Application / system report · [Code](https://github.com/QwenLM/Qwen3) ⭐ 27,851 | 🐛 81 | 🌐 Python | 📅 2026-01-09</sub>\
   The report describes a small-model compression pipeline that uses off-policy transfer from stronger models before on-policy distillation with teacher-logit guidance. It also describes separate supervised and reinforcement-learning stages for preparing larger models; its student-stage comparison does not account for preparing the stronger teacher.
 
-* **[MiMo-V2-Flash Technical Report](https://arxiv.org/abs/2601.02780)**\ <sub>2026-01-06 · Hybrid OPD · [Code](https://github.com/XiaomiMiMo/MiMo-V2-Flash) ⭐ 1,403 | 🐛 23 | 📅 2026-12-01</sub>\
+* **[MiMo-V2-Flash Technical Report](https://arxiv.org/abs/2601.02780)**\ <sub>2026-01-06 · Hybrid OPD · [Code](https://github.com/XiaomiMiMo/MiMo-V2-Flash) ⭐ 1,404 | 🐛 25 | 📅 2026-12-01</sub>\
   The report uses multi-teacher on-policy distillation to consolidate domain-specialist capabilities, combining dense token-level teacher rewards with verifiable outcome rewards. This is one stage of a broader post-training pipeline, so the final model’s capabilities cannot be attributed to distillation alone.
 
-* **[AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223)**\ <sub>2026-07-21 · Hybrid OPD · [Code](https://github.com/ZinYY/AdaFlash) ⭐ 136 | 🐛 0 | 🌐 Python | 📅 2026-10-28</sub>\
+* **[AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223)**\ <sub>2026-07-21 · Hybrid OPD · [Code](https://github.com/ZinYY/AdaFlash) ⭐ 138 | 🐛 1 | 🌐 Python | 📅 2026-10-28</sub>\
   AdaFlash studies live on-policy distillation of diffusion speculative drafters with a clipped reverse-KL and hard-label objective, alongside online verification-length control; its ablations and serving comparisons show conditional acceptance and throughput gains, without establishing net savings after accounting for separate training resources.
 
-* **[WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://arxiv.org/abs/2611.30662)**\ <sub>2026-11-23 · Application / system report · [Code](https://github.com/Tencent/WeMM-Ecom) ⭐ 90 | 🐛 1 | 🌐 Shell | 📅 2026-12-01</sub>\
-  WeMM-Ecom applies OPD to multimodal e-commerce models, using teacher token scores on student-generated responses in thinking and non-thinking modes. Distillation is followed by parameter merging and GRPO; the reported final-model comparisons evaluate the overall training recipe.
-
-* **[HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents](https://arxiv.org/abs/2605.07177)**\ <sub>2026-05-08 · Hybrid OPD · [Code](https://github.com/DeepExperience/HyperEyes) ⭐ 78 | 🐛 1 | 🌐 Python | 📅 2026-05-23</sub>\
+* **[HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents](https://arxiv.org/abs/2605.07177)**\ <sub>2026-05-08 · Hybrid OPD · [Code](https://github.com/DeepExperience/HyperEyes) ⭐ 79 | 🐛 1 | 🌐 Python | 📅 2026-05-23</sub>\
   HyperEyes trains a multimodal search agent with an adaptive trajectory-level reward for tool use and external-teacher token correction on failed student rollouts. Its parallel grounded-search action also changes; OPD is enabled for the smaller variant, so full-system results cannot isolate distillation.
 
-* **[Multi-Token Prediction via Self-Distillation](https://arxiv.org/abs/2602.06019)**\ <sub>2026-02-05 · Direct OPD · [Code](https://github.com/jwkirchenbauer/mtp-lm) ⭐ 41 | 🐛 1 | 🌐 Python | 📅 2026-02-21</sub>\
-  A pretrained autoregressive model learns to propose token blocks in one pass while a frozen copy scores the student’s own greedy proposals. The resulting predictor uses confidence-adaptive decoding; the conversion is evaluated on selected generation tasks rather than all text domains.
-
-* **[Reducing the Safety Tax in LLM Safety Alignment with On-Policy Self-Distillation](https://arxiv.org/abs/2605.15239)**\ <sub>2026-05-14 · Direct OPD · [Code](https://github.com/FYYFU/OPSA) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-05-15</sub>\
+* **[Reducing the Safety Tax in LLM Safety Alignment with On-Policy Self-Distillation](https://arxiv.org/abs/2605.15239)**\ <sub>2026-05-14 · Direct OPD · [Code](https://github.com/FYYFU/OPSA) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-05-15</sub>\
   For safety alignment, the student generates responses to harmful and benign prompts while a frozen copy conditioned on type-specific safety or helpfulness context supplies token-distribution targets. Context search uses teacher flip rate; the approach depends on privileged prompts eliciting safer behavior.
 
-* **[SecOPD: Mitigating Adaptive Prompt Injections by On-Policy Distillation](https://arxiv.org/abs/2608.21500)**\ <sub>2026-08-21 · Application / system report · [Code](https://github.com/pppyb/SecOPD) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2026-08-25</sub>\
+* **[SecOPD: Mitigating Adaptive Prompt Injections by On-Policy Distillation](https://arxiv.org/abs/2608.21500)**\ <sub>2026-08-21 · Application / system report · [Code](https://github.com/pppyb/SecOPD) ⭐ 16 | 🐛 2 | 🌐 Python | 📅 2026-12-31</sub>\
   For indirect prompt-injection defense, this application samples student responses to attacked inputs and scores each token with a frozen initialization model given the corresponding clean input, using detached token advantages for policy updates. It assumes trusted instructions and untrusted data are distinguishable.
+
+* **[Unifying Expert Distillation for Multimodal Understanding and Generation](https://arxiv.org/abs/2612.06875)**\ <sub>2026-12-04 · Direct OPD · [Code](https://github.com/Lqf-HFNJU/IRIS-OPD) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-12-08</sub>\
+  IRIS-OPD applies on-policy expert supervision to language predictions within a unified multimodal model.
+
+* **[CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models](https://arxiv.org/abs/2612.08174)**\ <sub>2026-12-04 · Direct OPD · [Code](https://github.com/Xigmoid/CoFE) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-12-23</sub>\
+  CoFE uses resolution-dependent self-distillation for document understanding.
+
+* **[LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928)**\ <sub>2026-12-10 · Direct OPD</sub>\
+  LoopBit restricts adaptation to loop parameters in a low-bit recurrent language model.
+
+* **[SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://arxiv.org/abs/2612.14240)**\ <sub>2026-12-09 · Direct OPD</sub>\
+  SAMTok-v2 uses expert-balanced multi-teacher training to consolidate multimodal tasks involving regions and language.
+
+* **[MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://arxiv.org/abs/2612.11484)**\ <sub>2026-12-07 · Direct OPD</sub>\
+  MiniMax-M4 describes how a distributed training system consolidates independently trained specialists through multi-teacher OPD.
+
+* **[CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://arxiv.org/abs/2612.11463)**\ <sub>2026-12-07 · Direct OPD</sub>\
+  CausalViT uses dense visual information to supervise language predictions made from a sparser visual input.
+
+* **[Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation](https://arxiv.org/abs/2612.07023)**\ <sub>2026-12-04 · Direct OPD</sub>\
+  Assess, Then Answer separates assessment from response generation to study over-refusal in multilingual alignment.
+
+* **[GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871)**\ <sub>2026-12-03 · Direct OPD</sub>\
+  GenesisPi uses a grounding warmup followed by routed multi-teacher supervision for spatial language outputs.
+
+* **[Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning](https://arxiv.org/abs/2612.04778)**\ <sub>2026-12-03 · Direct OPD</sub>\
+  CoMT applies on-policy language supervision at text positions while training visual latent representations separately.
+
+* **[Anchor: Amortized KV-Cache Compaction for Procedural Skills](https://arxiv.org/abs/2612.02283)**\ <sub>2026-12-01 · Direct OPD</sub>\
+  ANCHOR trains a cache emitter using predictions on student rollouts conditioned on compact key–value states.
+
+* **[SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](https://arxiv.org/abs/2612.02025)**\ <sub>2026-12-01 · Hybrid OPD</sub>\
+  SIMB restricts adaptation to the bridge between modalities and shifts the balance from teacher-generated to student-generated prefixes.
+
+* **[From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation](https://arxiv.org/abs/2612.01078)**\ <sub>2026-12-01 · Direct OPD</sub>\
+  SALSA uses privileged safety instructions to teach a long-context student that must respond without the extra prompt.
+
+* **[MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation](https://arxiv.org/abs/2611.40814)**\ <sub>2026-11-30 · Direct OPD</sub>\
+  Online video annotation supplies a self-teacher with extra information from generated questions and answers.
+
+* **[MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents](https://arxiv.org/abs/2611.39870)**\ <sub>2026-11-29 · Direct OPD</sub>\
+  MobileLLM-R2 describes how supervised preparation and response rewriting enter a small language model's distillation pipeline.
+
+* **[Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models](https://arxiv.org/abs/2611.36226)**\ <sub>2026-11-26 · Direct OPD</sub>\
+  OHiSA uses intermediate hidden states for on-policy supervision of a model with adaptive computation depth.
+
+* **[TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models](https://arxiv.org/abs/2611.36091)**\ <sub>2026-11-26 · Direct OPD</sub>\
+  TAPD evaluates cumulative prefixes of speech-language-model outputs using a TTS teacher.
+
+* **[AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains](https://arxiv.org/abs/2611.36016)**\ <sub>2026-11-26 · Direct OPD</sub>\
+  AbstentionOPSD studies whether a single example in a frozen teacher prompt can transfer abstention behavior.
 
 * **[Post-Training Agents for Long-Document Reasoning](https://arxiv.org/abs/2611.30090)**\ <sub>2026-11-23 · Application / system report</sub>\
   This long-document agent study begins with fresh student responses supervised by the same model conditioned on privileged written feedback, followed by two rubric-based RL stages. It describes preserving response space and token alignment under long teacher contexts and reports the distillation-stage model separately.
@@ -1251,9 +1455,6 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[ORBIT: On-policy Exploration-Exploitation for Controllable Multi-Budget Reasoning](https://arxiv.org/abs/2601.08310)**\ <sub>2026-01-13 · Direct OPD</sub>\
   ORBIT trains reasoning-budget specialists through staged reinforcement learning under progressively tighter context limits, then initializes a unified student by merging them and distills their mode-specific behavior on student-generated responses. Its evaluation mainly covers reasoning tasks with structured correctness signals.
 
-* **[VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation](https://arxiv.org/abs/2510.23497)**\ <sub>2025-10-27 · Hybrid OPD</sub>\
-  VOLD transfers text reasoning into a vision-language model through teacher-trace preparation followed by joint reward learning and student-prefix distillation. Controlled comparisons show that the value of the distillation stage depends on preparation and selective supervision, while inconsistent divergence descriptions limit a precise estimator interpretation.
-
 * **[DistillSpec: Improving Speculative Decoding via Knowledge Distillation](https://arxiv.org/abs/2310.08461)**\ <sub>2023-10-12 · Application / system report</sub>\
   DistillSpec trains a speculative-decoding draft model on draft-generated contexts to match a target model’s next-token distributions, choosing the divergence according to the task and decoding strategy. Its purpose is draft–target alignment for deployment-time verification, not faster distillation training.
 
@@ -1269,28 +1470,28 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 
 *Which foundations and comparators clarify OPD?*
 
-* **[Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180)**\ <sub>2023-09-12 · Background · [Code](https://github.com/vllm-project/vllm) ⭐ 98,008 | 🐛 11,615 | 🌐 Python | 📅 2026-12-02</sub>\
+* **[Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180)**\ <sub>2023-09-12 · Background · [Code](https://github.com/vllm-project/vllm) ⭐ 100,014 | 🐛 15,143 | 🌐 Python | 📅 2027-01-01</sub>\
   PagedAttention stores attention key–value caches in fixed-size blocks that need not occupy contiguous memory, allowing an LLM serving engine to allocate and share cache space across sequences. It addresses generation-time memory management, not teacher supervision or a distillation update.
 
-* **[HybridFlow: A Flexible and Efficient RLHF Framework](https://arxiv.org/abs/2409.19256)**\ <sub>2024-09-28 · Background · [Code](https://github.com/verl-project/verl) ⭐ 24,433 | 🐛 1,590 | 🌐 Python | 📅 2026-12-02</sub>\
+* **[HybridFlow: A Flexible and Efficient RLHF Framework](https://arxiv.org/abs/2409.19256)**\ <sub>2024-09-28 · Background · [Code](https://github.com/verl-project/verl) ⭐ 24,729 | 🐛 2,001 | 🌐 Python | 📅 2026-12-31</sub>\
   HybridFlow is an RLHF execution framework that centrally coordinates dependencies between distributed models while letting each model manage its own computation. It also reshards actor weights between generation and training; these systems mechanisms do not specify teacher targets for on-policy distillation.
 
-* **[On-Policy Distillation](https://www.thinkingmachines.ai/blog/on-policy-distillation/)**\ <sub>2025-10-27 · Background · [Code](https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/distillation) ⭐ 4,396 | 🐛 185 | 🌐 Python | 📅 2026-12-01</sub>\
+* **[On-Policy Distillation](https://www.thinkingmachines.ai/blog/on-policy-distillation/)**\ <sub>2025-10-27 · Background · [Code](https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/distillation) ⭐ 4,495 | 🐛 216 | 🌐 Python | 📅 2026-12-25</sub>\
   Student-generated trajectories are scored using teacher log probabilities for sampled tokens, and a policy-gradient-style update uses the negative log-ratio as per-token feedback. This implementation uses immediate next-token credit, not full-vocabulary teacher distributions or future-token returns; the citation here supports sampled-token supervision.
 
-* **[Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110)**\ <sub>2022-11-16 · Background · [Code](https://github.com/stanford-crfm/helm) ⭐ 2,981 | 🐛 133 | 🌐 Python | 📅 2026-09-01</sub>\
+* **[Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110)**\ <sub>2022-11-16 · Background · [Code](https://github.com/stanford-crfm/helm) ⭐ 3,005 | 🐛 160 | 🌐 Python | 📅 2026-09-01</sub>\
   This evaluation framework organizes language-model use cases and metrics, then benchmarks models across shared scenarios using multiple measures beyond accuracy. Its implemented coverage is selective, and its standardized prompting evaluations are not a training or on-policy distillation method.
 
-* **[A Survey on Knowledge Distillation of Large Language Models](https://arxiv.org/abs/2402.13116)**\ <sub>2024-02-20 · Background · [Code](https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs) ⭐ 1,320 | 🐛 5 | 📅 2025-03-09</sub>\
+* **[A Survey on Knowledge Distillation of Large Language Models](https://arxiv.org/abs/2402.13116)**\ <sub>2024-02-20 · Background · [Code](https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs) ⭐ 1,323 | 🐛 7 | 📅 2025-03-09</sub>\
   This survey organizes language-model knowledge distillation by algorithms, transferred skills, and domain-specific uses, including data augmentation and self-generated knowledge. It synthesizes prior work rather than introducing a training rule or establishing which surveyed methods use student-generated prefixes.
 
-* **[Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models](https://arxiv.org/abs/2401.01335)**\ <sub>2024-01-02 · Background · [Code](https://github.com/uclaml/SPIN) ⭐ 1,255 | 🐛 25 | 🌐 Python | 📅 2024-05-08</sub>\
+* **[Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models](https://arxiv.org/abs/2401.01335)**\ <sub>2024-01-02 · Background · [Code](https://github.com/uclaml/SPIN) ⭐ 1,258 | 🐛 25 | 🌐 Python | 📅 2024-05-08</sub>\
   SPIN repeatedly generates responses from a previous version of a supervised fine-tuned model and trains the next version to favor existing SFT demonstrations over those responses. Its comparison target is a fixed demonstration dataset, not a teacher’s token distributions on current student rollouts.
 
 * **[Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes](https://arxiv.org/abs/2305.02301)**\ <sub>2023-05-03 · Background · [Code](https://github.com/google-research/distilling-step-by-step) ⚠️ Archived</sub>\
   A teacher generates labels and natural-language rationales for task examples; a smaller model learns separate label-prediction and rationale-generation tasks from those outputs. Training uses collected teacher responses rather than student-visited prefixes, and the student can predict labels without requesting a rationale at test time.
 
-* **[MiniPLM: Knowledge Distillation for Pre-Training Language Models](https://arxiv.org/abs/2410.17215)**\ <sub>2024-10-22 · Background · [Code](https://github.com/thu-coai/MiniPLM) ⭐ 80 | 🐛 5 | 🌐 Python | 📅 2024-11-23</sub>\
+* **[MiniPLM: Knowledge Distillation for Pre-Training Language Models](https://arxiv.org/abs/2410.17215)**\ <sub>2024-10-22 · Background · [Code](https://github.com/thu-coai/MiniPLM) ⭐ 82 | 🐛 5 | 🌐 Python | 📅 2024-11-23</sub>\
   MiniPLM selects pre-training texts offline using the probability difference between a teacher and a small reference model, then trains students with ordinary next-token prediction on the selected corpus. Selection does not use current student rollouts or require teacher inference during student training.
 
 * **[Sequence-Level Knowledge Distillation](https://arxiv.org/abs/1606.07947)**\ <sub>2016-06-25 · Background · [Code 1](https://github.com/harvardnlp/nmt-android) ⭐ 61 | 🐛 0 | 🌐 Lua | 📅 2016-06-28 · [Code 2](https://github.com/harvardnlp/seq2seq-attn) ⭐ 1,279 | 🐛 15 | 🌐 Lua | 📅 2020-12-30</sub>\
@@ -1299,7 +1500,7 @@ Expand a topic to read the paper summaries, or **[search and filter on OPDHub �
 * **[Rethinking Kullback-Leibler Divergence in Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2404.02657)**\ <sub>2024-04-03 · Background · [Code](https://github.com/wutaiqiang/LLM_KD_AKL) ⭐ 23 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-10-22</sub>\
   AKL weights forward and reverse token KL according to teacher–student gaps in the distribution’s head and tail, motivated by their different early training behavior. The study uses instruction-response training data and does not establish distillation on student-generated prefixes.
 
-* **[Why Knowledge Distillation Works in Generative Models: A Minimal Working Explanation](https://arxiv.org/abs/2505.13111)**\ <sub>2025-05-19 · Background · [Code](https://github.com/csm9493/kd-minimal-explanation) ⭐ 17 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-12-23</sub>\
+* **[Why Knowledge Distillation Works in Generative Models: A Minimal Working Explanation](https://arxiv.org/abs/2505.13111)**\ <sub>2025-05-19 · Background · [Code](https://github.com/csm9493/kd-minimal-explanation) ⭐ 18 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-12-23</sub>\
   This analysis asks how teacher selectivity changes a distilled generator’s balance between sample quality and distributional coverage. Gaussian-mixture simulations and language-model pretraining experiments find higher precision with lower recall when teacher samples become more selective; they do not test on-policy distillation or post-training.
 
 * **[SAPD: Step-Aligned Privileged Distillation](https://arxiv.org/abs/2610.09665)**\ <sub>2026-10-07 · Offline comparator</sub>\
@@ -1376,8 +1577,8 @@ These figures use the [current catalog](resources/catalog.json). The [chart data
 
 <details><summary>Latest additions and survey releases</summary>
 
-* **2026-11-27** — Added 35 papers on multi-teacher and multimodal distillation, agent replay, capability retention, and learning dynamics. The collection now contains 397 entries, with updated topic charts and repository links. [Explore the latest papers](https://nick7nlp.github.io/OPDHub/)
-* **2026-10-13** — Refreshed paper metadata and repository links across the reading list and OPDHub. New collection charts show topic, role, and first-release date distributions from the current catalog. [View the collection](https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation#the-collection-in-view)
+* **2026-12-15** — The collection now covers 464 entries, including 155 with code links. Recent additions examine teacher reliability, multimodal supervision, agent intervention, training dynamics, and capability transfer. [Explore the collection](https://nick7nlp.github.io/OPDHub/)
+* **2026-12-07** — Added five community-recommended papers: LoCD, Rethinking Self-Distillation, MultiAgent-OPD, UOPD, and d-OPSD. The collection now contains 402 entries, covering localized correction, expert merging, agent intervention, and diffusion-language-model self-distillation. [Explore the collection](https://nick7nlp.github.io/OPDHub/)
 
 [All updates and survey releases](CHANGELOG.md)
 
@@ -1419,4 +1620,4 @@ For corrections, provide the paper version and the primary source supporting the
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._

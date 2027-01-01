@@ -21,7 +21,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4481,
+                "stars": 4478,
                 "topics": [
                   "agi",
                   "gpt",
@@ -54,7 +54,7 @@
                 "open_issues": 1,
                 "owner": "RUCBM",
                 "repo": "G-OPD",
-                "stars": 302,
+                "stars": 307,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -75,7 +75,7 @@
                 "open_issues": 7,
                 "owner": "jongwooko",
                 "repo": "distillm",
-                "stars": 270,
+                "stars": 269,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -87,17 +87,26 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "DAPD: Dual-Anchored Policy Distillation",
+                "description": "[AAAI 2027] Official implementation of \"DAPD: Dual-Anchored Policy Distillation\"",
                 "homepage": "https://arxiv.org/abs/2608.01735",
                 "id": 1321161662,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-08-10T16:03:06Z",
+                "last_commit": "2026-12-06T01:14:52Z",
                 "open_issues": 0,
                 "owner": "uanu2002",
                 "repo": "DAPD",
-                "stars": 81,
-                "topics": []
+                "stars": 83,
+                "topics": [
+                  "aaai2027",
+                  "llm",
+                  "opd",
+                  "opsd",
+                  "policy-distillation",
+                  "post-training",
+                  "reasoning",
+                  "self-distillation"
+                ]
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
             },
@@ -117,7 +126,7 @@
                 "open_issues": 6,
                 "owner": "jongwooko",
                 "repo": "distillm-2",
-                "stars": 73,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -138,7 +147,7 @@
                 "open_issues": 2,
                 "owner": "lauyikfung",
                 "repo": "SDPG",
-                "stars": 56,
+                "stars": 57,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -159,7 +168,7 @@
                 "open_issues": 2,
                 "owner": "LeapLabTHU",
                 "repo": "OPDVR",
-                "stars": 45,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -201,7 +210,7 @@
                 "open_issues": 0,
                 "owner": "SolereZhang",
                 "repo": "GC-OPD",
-                "stars": 17,
+                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -222,7 +231,7 @@
                 "open_issues": 0,
                 "owner": "SaFo-Lab",
                 "repo": "PW-OPSD",
-                "stars": 14,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -292,6 +301,27 @@
             },
             {
               "node_type": "item",
+              "title": "KL for a KL: On-Policy Distillation with Control Variate Baseline",
+              "description": "2026-05-08 · Direct OPD · CodevOPD subtracts a detached, action-independent estimate of the per-token negative reverse KL as a baseline for the sampled-token policy-gradient update. Its top-k variant approximates the baseline rather than truncating the distillation objective; the study evaluates token-level reasoning distillation, not sequence-level objectives.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": "https://holi-lab.github.io/vOPD/",
+                "id": 1232726857,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-12-27T05:03:47Z",
+                "open_issues": 1,
+                "owner": "holi-lab",
+                "repo": "vOPD",
+                "stars": 6,
+                "topics": []
+              },
+              "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
               "title": "1% of Tokens Can Be Enough: On Gradient Estimation in On-Policy Distillation",
               "description": "2026-09-21 · Direct OPD · CodeThis study separates useful teacher corrections from the reliability of estimating their gradients from sampled tokens. It approximates a fixed-prefix signal-to-noise measure to select positions in student rollouts, alone or with usefulness scores; sparse supervision still requires generating and scoring complete trajectories in its implementation.",
               "children": [],
@@ -313,24 +343,24 @@
             },
             {
               "node_type": "item",
-              "title": "KL for a KL: On-Policy Distillation with Control Variate Baseline",
-              "description": "2026-05-08 · Direct OPD · CodevOPD subtracts a detached, action-independent estimate of the per-token negative reverse KL as a baseline for the sampled-token policy-gradient update. Its top-k variant approximates the baseline rather than truncating the distillation objective; the study evaluates token-level reasoning distillation, not sequence-level objectives.",
+              "title": "PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation",
+              "description": "2026-06-15 · Direct OPD · CodePowerOPD replaces the detached teacher–student log-ratio coefficient on student-sampled tokens with a bounded, sign-preserving difference of powered token probabilities in a policy-gradient update. Its evaluations focus on mathematical reasoning and a limited set of teacher–student pairs.",
               "children": [],
               "repo_info": {
                 "archived": false,
                 "description": null,
-                "homepage": "https://holi-lab.github.io/vOPD/",
-                "id": 1232726857,
+                "homepage": null,
+                "id": 1334211813,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-12-02T03:24:41Z",
-                "open_issues": 1,
-                "owner": "holi-lab",
-                "repo": "vOPD",
-                "stars": 5,
+                "last_commit": "2026-08-14T13:36:15Z",
+                "open_issues": 0,
+                "owner": "EIT-NLP",
+                "repo": "PowerOPD",
+                "stars": 4,
                 "topics": []
               },
-              "first_seen": "2026-10-05T19:03:38.723Z"
+              "first_seen": "2026-08-28T21:05:04.438Z"
             },
             {
               "node_type": "item",
@@ -355,27 +385,6 @@
             },
             {
               "node_type": "item",
-              "title": "PowerOPD: Stabilizing On-Policy Distillation with Bounded Power Transformation",
-              "description": "2026-06-15 · Direct OPD · CodePowerOPD replaces the detached teacher–student log-ratio coefficient on student-sampled tokens with a bounded, sign-preserving difference of powered token probabilities in a policy-gradient update. Its evaluations focus on mathematical reasoning and a limited set of teacher–student pairs.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1334211813,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-08-14T13:36:15Z",
-                "open_issues": 0,
-                "owner": "EIT-NLP",
-                "repo": "PowerOPD",
-                "stars": 3,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:05:04.438Z"
-            },
-            {
-              "node_type": "item",
               "title": "When Top-K Misses the Decision: Tool-Call Drift in Multi-Teacher On-Policy Distillation",
               "description": "2026-07-08 · Analysis · CodeThe study diagnoses decision-critical coordinates omitted by teacher-only top-K support and compares support restoration with loss shaping. In the reported Qwen setting, Soft Clamp lowers over-calling from 14.2% to 9.0% while lowering required-call recall from 91.5% to 86.5%.",
               "children": [],
@@ -394,32 +403,11 @@
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Matching Supervision to the Student's Learning Capacity: A Unified Framework for On-Policy Self-Distillation",
-              "description": "2026-08-08 · Direct OPD · CodeThe method jointly adjusts soft token weights and how much reference context a privileged self-teacher sees while scoring student rollouts. A fixed learning-difficulty budget drives both controls through online updates; it is a capacity model, not a measured or automatically changing student-capacity limit.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "USD: Unified On-Policy Self-Distillation — jointly adapts soft token weighting and privileged-information strength under a shared learning-capacity budget.",
-                "homepage": null,
-                "id": 1323970514,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-08-08T06:33:02Z",
-                "open_issues": 0,
-                "owner": "lauvlalala",
-                "repo": "USD",
-                "stars": 0,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:05:04.438Z"
             }
           ],
           "description": "What does the student update optimize?",
           "node_type": "group",
-          "title": "Objectives and update rules &nbsp;·&nbsp;67"
+          "title": "Objectives and update rules &nbsp;·&nbsp;71"
         },
         {
           "children": [
@@ -439,7 +427,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4481,
+                "stars": 4478,
                 "topics": [
                   "agi",
                   "gpt",
@@ -469,10 +457,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-01T13:51:47Z",
-                "open_issues": 15,
+                "open_issues": 14,
                 "owner": "lasgroup",
                 "repo": "SDPO",
-                "stars": 1160,
+                "stars": 1181,
                 "topics": [
                   "distillation",
                   "llm",
@@ -498,7 +486,7 @@
                 "open_issues": 1,
                 "owner": "Ahren09",
                 "repo": "UniSD",
-                "stars": 902,
+                "stars": 856,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -515,11 +503,11 @@
                 "id": 1185545777,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-09-05T04:48:16Z",
+                "last_commit": "2026-12-15T00:58:17Z",
                 "open_issues": 9,
                 "owner": "siyan-zhao",
                 "repo": "OPSD",
-                "stars": 730,
+                "stars": 749,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -536,11 +524,11 @@
                 "id": 1237274132,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T16:13:10Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-20T14:08:26Z",
+                "open_issues": 2,
                 "owner": "VisionOPD",
                 "repo": "Vision-OPD",
-                "stars": 358,
+                "stars": 366,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -552,16 +540,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Source code of paper \"RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation\"",
+                "description": "[ICLR 2027] Source code of paper \"RLCSD: Reinforcement Learning with Contrastive On-Policy Self-Distillation\"",
                 "homepage": "https://arxiv.org/abs/2606.11709",
                 "id": 1260025410,
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-09-14T04:37:03Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "THU-BPM",
                 "repo": "RLCSD",
-                "stars": 119,
+                "stars": 121,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -590,7 +578,7 @@
                 "open_issues": 1,
                 "owner": "XIAO4579",
                 "repo": "PRISM",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -611,7 +599,7 @@
                 "open_issues": 3,
                 "owner": "ShenzhiYang2000",
                 "repo": "OPRD",
-                "stars": 85,
+                "stars": 86,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -628,11 +616,11 @@
                 "id": 1175049141,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-10-16T10:54:40Z",
+                "last_commit": "2026-12-23T04:59:15Z",
                 "open_issues": 5,
                 "owner": "HJSang",
                 "repo": "CRISP_Reasoning_Compression",
-                "stars": 69,
+                "stars": 68,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -649,11 +637,11 @@
                 "id": 1250957646,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-05-28T05:12:11Z",
+                "last_commit": "2026-12-29T10:40:55Z",
                 "open_issues": 0,
                 "owner": "ZiqiZhao1",
                 "repo": "ROSD",
-                "stars": 44,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -674,7 +662,7 @@
                 "open_issues": 2,
                 "owner": "princeton-pli",
                 "repo": "Self-Distillation-Zero",
-                "stars": 43,
+                "stars": 42,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -695,7 +683,7 @@
                 "open_issues": 0,
                 "owner": "chiefovoavicii",
                 "repo": "MAD-OPD",
-                "stars": 39,
+                "stars": 40,
                 "topics": [
                   "agentic-ai",
                   "multi-agent-systems",
@@ -712,16 +700,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Weak-to-Strong On-Policy Distillation",
+                "description": "[ICLR 2027] Weak-to-Strong On-Policy Distillation",
                 "homepage": null,
                 "id": 1310495687,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-08-09T19:37:55Z",
+                "last_commit": "2026-12-19T16:16:40Z",
                 "open_issues": 2,
                 "owner": "Yu-Fangxu",
                 "repo": "W2S-OPD",
-                "stars": 34,
+                "stars": 35,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -749,24 +737,33 @@
             },
             {
               "node_type": "item",
-              "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
-              "description": "2026-05-09 · Direct OPD · CodeOPHSD prepares teacher context through a dynamic reasoning harness and supervises direct student rollouts with a frozen initial teacher. Comparisons with static privileged context evaluate the complete preparation recipe, including additional harness computation.",
+              "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
+              "description": "2026-11-25 · Direct OPD · CodeUni-MOPD initializes a generalist by uniformly merging five specialists derived from a common base, then routes student-generated responses to domain teachers. Its comparisons separate initialization from distillation and show benefits of distribution targets over sampled-token supervision within the same training backend.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "[NeurIPS 2026] Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
-                "homepage": "https://arxiv.org/abs/2605.08741",
-                "id": 1231018959,
+                "description": "Uni-MOPD: Strong Starts, Simple Recipes — unified multi-teacher on-policy distillation from multimodal specialists. Official training framework, merge suite, and eight checkpoints.",
+                "homepage": "https://amberheart.github.io/Uni-MOPD/",
+                "id": 1430635156,
                 "language": "Python",
-                "license": null,
-                "last_commit": "2026-10-19T06:56:45Z",
-                "open_issues": 2,
-                "owner": "zzy1127",
-                "repo": "OPHSD-On-Policy-Harness-Self-Distillation",
-                "stars": 28,
-                "topics": []
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-07T09:03:54Z",
+                "open_issues": 1,
+                "owner": "AmberHeart",
+                "repo": "Uni-MOPD",
+                "stars": 32,
+                "topics": [
+                  "knowledge-distillation",
+                  "mixture-of-experts",
+                  "model-merging",
+                  "multi-teacher-distillation",
+                  "multimodal",
+                  "on-policy-distillation",
+                  "qwen3-vl",
+                  "vision-language-model"
+                ]
               },
-              "first_seen": "2026-08-28T21:05:04.438Z"
+              "first_seen": "2026-11-27T19:20:29.043Z"
             },
             {
               "node_type": "item",
@@ -784,31 +781,31 @@
                 "open_issues": 1,
                 "owner": "divelab",
                 "repo": "OPDLM",
-                "stars": 27,
+                "stars": 30,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
             },
             {
               "node_type": "item",
-              "title": "SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation",
-              "description": "2026-05-08 · Direct OPD · CodeSimCT compares teacher and student on shared tokens plus short text continuations jointly expressible under different tokenizers, using student-generated prefixes and retaining the reverse-KL OPD loss. Its normalized candidate scores are not a probability-preserving mapping of all continuations.",
+              "title": "Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+              "description": "2026-05-09 · Direct OPD · CodeOPHSD prepares teacher context through a dynamic reasoning harness and supervises direct student rollouts with a frozen initial teacher. Comparisons with static privileged context evaluate the complete preparation recipe, including additional harness computation.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1232945890,
+                "description": "[NeurIPS 2026] Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning",
+                "homepage": "https://arxiv.org/abs/2605.08741",
+                "id": 1231018959,
                 "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-08-03T02:39:25Z",
-                "open_issues": 3,
-                "owner": "sunjie279",
-                "repo": "SimCT",
-                "stars": 27,
+                "license": null,
+                "last_commit": "2026-10-19T06:56:45Z",
+                "open_issues": 2,
+                "owner": "zzy1127",
+                "repo": "OPHSD-On-Policy-Harness-Self-Distillation",
+                "stars": 30,
                 "topics": []
               },
-              "first_seen": "2026-10-05T19:03:38.723Z"
+              "first_seen": "2026-08-28T21:05:04.438Z"
             },
             {
               "node_type": "item",
@@ -833,24 +830,24 @@
             },
             {
               "node_type": "item",
-              "title": "Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models",
-              "description": "2026-10-08 · Hybrid OPD · CodeGPD combines GRPO with self-distillation on RGB-conditioned student trajectories, using a teacher supplied with question-routed textual 3D cues and the reference answer. Controlled spatial-VLM comparisons favor this recipe over GRPO and answer-privileged OPSD on the reported averages, while ablations favor routed cues and incorrect-only distillation in the tested setting.",
+              "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
+              "description": "2026-11-24 · Direct OPD · CodeSTAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "GPD: Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models",
+                "description": "Official implementation of STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation.",
                 "homepage": null,
-                "id": 1394969461,
+                "id": 1471348193,
                 "language": "Python",
-                "license": null,
-                "last_commit": "2026-11-05T09:47:43Z",
-                "open_issues": 2,
-                "owner": "ZJU-REAL",
-                "repo": "GPD",
-                "stars": 24,
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-22T08:33:42Z",
+                "open_issues": 0,
+                "owner": "xiaolingdudu",
+                "repo": "STAR",
+                "stars": 25,
                 "topics": []
               },
-              "first_seen": "2026-10-13T17:21:28.335Z"
+              "first_seen": "2026-11-27T19:20:29.043Z"
             },
             {
               "node_type": "item",
@@ -896,6 +893,27 @@
             },
             {
               "node_type": "item",
+              "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+              "description": "2026-06-16 · Hybrid OPD · Coded-OPSD periodically samples diffusion-LM denoising trajectories from the evolving student and uses a fixed initial-policy teacher conditioned on selected student-generated future tokens. In the inspected implementation, correctness-filtered trajectories are split across multiple parameter updates, introducing stale student states and motivating the Hybrid OPD label.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The code for NeurIPS2026 paper \"Learning from the Self-future:On-policy Self-distillation for dLLMs\"",
+                "homepage": null,
+                "id": 1254424996,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-18T21:03:00Z",
+                "open_issues": 1,
+                "owner": "xingzhejun",
+                "repo": "d-opsd-code",
+                "stars": 21,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
               "title": "Learning with Rare Success but Rich Feedback via Reflection-Enhanced Self-Distillation",
               "description": "2026-05-12 · Direct OPD · CodeAfter a student rollout fails, RESD uses environmental feedback to generate a retrospective diagnosis and curate reusable lessons in a persistent playbook. That context guides a self-teacher’s token-level supervision on student rollouts, including when successful demonstrations are unavailable; it requires informative feedback.",
               "children": [],
@@ -927,35 +945,14 @@
                 "id": 1228512152,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-25T07:21:50Z",
+                "last_commit": "2026-12-18T02:25:02Z",
                 "open_issues": 0,
                 "owner": "zhangyan-ucas",
                 "repo": "GUI-SD-code",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Breaking the Tokenizer Barrier: On-Policy Distillation across Model Families",
-              "description": "2026-06-08 · Direct OPD · CodeThis cross-tokenizer method aligns student responses and teacher retokenizations into synchronized text chunks, then distributes teacher path likelihoods across student tokens. Two post-SFT comparisons evaluate the full recipe; they do not prove optimal allocation or lossless vocabulary mapping.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1262804542,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-06-09T07:16:21Z",
-                "open_issues": 1,
-                "owner": "ivanniu",
-                "repo": "On-Policy-Distill",
-                "stars": 17,
-                "topics": []
-              },
-              "first_seen": "2026-10-05T19:03:38.723Z"
             },
             {
               "node_type": "item",
@@ -1015,10 +1012,31 @@
                 "open_issues": 0,
                 "owner": "duykhuongnguyen",
                 "repo": "AVSD",
-                "stars": 16,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+              "description": "2026-11-30 · Direct OPD · CodeZero-data self-evolution uses strategy hints as privileged guidance and derives feedback from synthesized tasks.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official codebase for paper \"Zero-Data On-Policy Self-Evolution of Large Language Models\"",
+                "homepage": "https://patrick-xu-py.github.io/xueqiang_patrick_xu/blog/opse/",
+                "id": 1476077556,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-02T03:34:17Z",
+                "open_issues": 1,
+                "owner": "GasolSun36",
+                "repo": "OPSE",
+                "stars": 14,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -1070,36 +1088,6 @@
             },
             {
               "node_type": "item",
-              "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
-              "description": "2026-11-25 · Direct OPD · CodeUni-MOPD initializes a generalist by uniformly merging five specialists derived from a common base, then routes student-generated responses to domain teachers. Its comparisons separate initialization from distillation and show benefits of distribution targets over sampled-token supervision within the same training backend.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Uni-MOPD: Strong Starts, Simple Recipes — unified multi-teacher on-policy distillation from multimodal specialists. Official training framework, merge suite, and eight checkpoints.",
-                "homepage": "https://amberheart.github.io/Uni-MOPD/",
-                "id": 1430635156,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-26T08:29:16Z",
-                "open_issues": 0,
-                "owner": "AmberHeart",
-                "repo": "Uni-MOPD",
-                "stars": 11,
-                "topics": [
-                  "knowledge-distillation",
-                  "mixture-of-experts",
-                  "model-merging",
-                  "multi-teacher-distillation",
-                  "multimodal",
-                  "on-policy-distillation",
-                  "qwen3-vl",
-                  "vision-language-model"
-                ]
-              },
-              "first_seen": "2026-11-27T19:20:29.043Z"
-            },
-            {
-              "node_type": "item",
               "title": "It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs",
               "description": "2026-05-18 · Direct OPD · CodeOn student-generated responses, two feedback-conditioned self-teachers separately guide task-relevant retention and minimal disclosure through weighted token-level reverse KL, inducing a product-of-experts target. The construction uses explicit attribute partitions and synthetic disclosure decisions, and evaluation focuses on final responses.",
               "children": [],
@@ -1114,10 +1102,31 @@
                 "open_issues": 1,
                 "owner": "sw-programmer",
                 "repo": "SelfCI",
-                "stars": 10,
+                "stars": 11,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
+              "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+              "description": "2026-12-07 · Direct OPD · CodeStreamAPD uses a multi-step agent that selects video history as a teacher for a streaming model that must act without the search procedure.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+                "homepage": "https://alexios-hub.github.io/StreamAPD-Page/",
+                "id": 1480650282,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-08T08:45:33Z",
+                "open_issues": 1,
+                "owner": "Alexios-hub",
+                "repo": "StreamAPD",
+                "stars": 9,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -1135,27 +1144,6 @@
                 "open_issues": 0,
                 "owner": "jet-ai-projects",
                 "repo": "Lightning-Weave",
-                "stars": 7,
-                "topics": []
-              },
-              "first_seen": "2026-10-06T16:29:51.331Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Weak Critics Make Strong Learners: On-Policy Critique Distillation for Scalable Oversight",
-              "description": "2026-05-29 · Direct OPD · CodeOn-Policy Critique Distillation uses a weaker critic to condition a frozen view of the stronger student, which supplies token targets on filtered student answers. The alignment results support the complete filtering-and-distillation recipe, while the reasoning experiment's loss description remains unresolved.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Weak Critics Make Strong Learners: On-Policy Critique Distillation (OPCD) for scalable oversight [ICML2026' at ai4math]",
-                "homepage": null,
-                "id": 1344343623,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-08-24T00:18:27Z",
-                "open_issues": 0,
-                "owner": "jiakanglee",
-                "repo": "OPCD-Weak_critiques_strong",
                 "stars": 7,
                 "topics": []
               },
@@ -1223,27 +1211,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
-            },
-            {
-              "node_type": "item",
-              "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
-              "description": "2026-11-24 · Direct OPD · CodeSTAR generates independent student rollouts in two image worlds and constructs spatially informed targets by contrasting real and mean-color crop views. An attention-based proxy controls the target adjustment before distribution matching on a shared compact support.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official implementation of STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation.",
-                "homepage": null,
-                "id": 1471348193,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T09:41:25Z",
-                "open_issues": 0,
-                "owner": "xiaolingdudu",
-                "repo": "STAR",
-                "stars": 4,
-                "topics": []
-              },
-              "first_seen": "2026-11-27T19:20:29.043Z"
             },
             {
               "node_type": "item",
@@ -1325,6 +1292,69 @@
             },
             {
               "node_type": "item",
+              "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+              "description": "2026-12-11 · Direct OPD · CodeMinCPSD asks a black-box model to diagnose an early divergence in a failed attempt. A local teacher sees a short hint while the student generates without it.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1469175788,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-12-20T03:08:43Z",
+                "open_issues": 0,
+                "owner": "jimmylihui",
+                "repo": "MinCPSD",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
+              "title": "MedKAD: Knowledge-Aligned On-Policy Distillation for Medical Visual Question Answering",
+              "description": "2026-12-04 · Direct OPD · CodeMedKAD assesses whether a teaching signal agrees with medical knowledge rather than selecting tokens by how much a prediction changes.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1469733627,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-24T11:27:44Z",
+                "open_issues": 1,
+                "owner": "yunhang8658",
+                "repo": "MedKAD",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RAVO: Reliability-Aware Visual On-Policy Distillation",
+              "description": "2026-12-01 · Direct OPD · CodeRAVO checks the reliability of positive and negative visual teachers separately before combining their signals.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1478706649,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-04T04:20:04Z",
+                "open_issues": 0,
+                "owner": "waynechu1021",
+                "repo": "RAVO",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
               "title": "Stable On-Policy Distillation through Adaptive Target Reformulation",
               "description": "2026-01-12 · Direct OPD · CodeVeto forms a product target from teacher probabilities and a detached student contribution. Its fixed-coefficient comparison tests target reweighting independently of annealing; the paper's parameter-gradient stability guarantee is not established by that empirical result.",
               "children": [],
@@ -1367,6 +1397,48 @@
             },
             {
               "node_type": "item",
+              "title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
+              "description": "2026-12-07 · Direct OPD · CodeThis meta-learning approach selects visual evidence according to the improvement it induces in the student.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1486747070,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-07T11:53:06Z",
+                "open_issues": 0,
+                "owner": "ECNU-RAIL",
+                "repo": "TROVE",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing",
+              "description": "2026-11-25 · Direct OPD · CodeGeOPD constructs teacher signals from marked and masked image views and weights them using the student's response to restored visual evidence. Its combined alignment and contrastive supervision improves the tested visual reasoning tasks, whereas the contrastive component alone can hurt performance.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1471813272,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-03T10:34:14Z",
+                "open_issues": 2,
+                "owner": "YeeCharm",
+                "repo": "GeOPD",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2026-11-27T19:20:29.043Z"
+            },
+            {
+              "node_type": "item",
               "title": "Self-Improving Large Language Models via Progressive Experience Evolution",
               "description": "2026-08-03 · Hybrid OPD · CodeSPEE consolidates experience from successful and failed trajectories into privileged self-teacher context for distillation on student-generated prefixes, followed by GRPO. Its reported single-round results support the combined experience-distillation recipe without establishing sustained improvement across repeated training cycles.",
               "children": [],
@@ -1388,24 +1460,45 @@
             },
             {
               "node_type": "item",
-              "title": "Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing",
-              "description": "2026-11-25 · Direct OPD · CodeGeOPD constructs teacher signals from marked and masked image views and weights them using the student's response to restored visual evidence. Its combined alignment and contrastive supervision improves the tested visual reasoning tasks, whereas the contrastive component alone can hurt performance.",
+              "title": "SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation",
+              "description": "2026-05-08 · Direct OPD · CodeSimCT compares teacher and student on shared tokens plus short text continuations jointly expressible under different tokenizers, using student-generated prefixes and retaining the reverse-KL OPD loss. Its normalized candidate scores are not a probability-preserving mapping of all continuations.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "NeurIPS 2026",
+                "homepage": null,
+                "id": 1232945890,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-31T03:24:32Z",
+                "open_issues": 1,
+                "owner": "sunjie279",
+                "repo": "SimCT",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
+              "title": "LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing",
+              "description": "2026-12-06 · Direct OPD · CodeLinkEdit uses a hyperbolic representation to modulate self-teaching when previously learned facts conflict with edits.",
               "children": [],
               "repo_info": {
                 "archived": false,
                 "description": null,
                 "homepage": null,
-                "id": 1471813272,
+                "id": 1485867765,
                 "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-26T06:09:56Z",
-                "open_issues": 1,
-                "owner": "YeeCharm",
-                "repo": "GeOPD",
+                "license": null,
+                "last_commit": "2026-12-08T08:03:29Z",
+                "open_issues": 0,
+                "owner": "WeiWu2025",
+                "repo": "LinkEdit",
                 "stars": 0,
                 "topics": []
               },
-              "first_seen": "2026-11-27T19:20:29.043Z"
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -1431,7 +1524,7 @@
           ],
           "description": "What makes a teacher useful on student trajectories?",
           "node_type": "group",
-          "title": "Teacher and supervision construction &nbsp;·&nbsp;114"
+          "title": "Teacher and supervision construction &nbsp;·&nbsp;136"
         },
         {
           "children": [
@@ -1447,11 +1540,11 @@
                 "id": 1072725553,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:56:46Z",
-                "open_issues": 1082,
+                "last_commit": "2027-01-01T14:41:58Z",
+                "open_issues": 1360,
                 "owner": "radixark",
                 "repo": "miles",
-                "stars": 3434,
+                "stars": 3582,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -1469,10 +1562,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-04-07T20:14:25Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "idanshen",
                 "repo": "Self-Distillation",
-                "stars": 740,
+                "stars": 754,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -1489,11 +1582,11 @@
                 "id": 1237274132,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T16:13:10Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-20T14:08:26Z",
+                "open_issues": 2,
                 "owner": "VisionOPD",
                 "repo": "Vision-OPD",
-                "stars": 358,
+                "stars": 366,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -1556,7 +1649,7 @@
                 "open_issues": 3,
                 "owner": "jet-ai-projects",
                 "repo": "Lightning-OPD",
-                "stars": 91,
+                "stars": 93,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -1577,7 +1670,7 @@
                 "open_issues": 0,
                 "owner": "ZJU-REAL",
                 "repo": "Relay-OPD",
-                "stars": 63,
+                "stars": 64,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -1589,16 +1682,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe",
+                "description": "[ICLR 2027] Uni-OPD: Unifying On-Policy Distillation with a Dual-Perspective Recipe",
                 "homepage": null,
                 "id": 1237481249,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-06-10T17:00:35Z",
+                "last_commit": "2026-12-27T17:15:44Z",
                 "open_issues": 5,
                 "owner": "WenjinHou",
                 "repo": "Uni-OPD",
-                "stars": 58,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -1619,7 +1712,7 @@
                 "open_issues": 3,
                 "owner": "furiosa-ai",
                 "repo": "async-opd",
-                "stars": 40,
+                "stars": 41,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -1742,7 +1835,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-05-13T03:02:43Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "BWGZK-keke",
                 "repo": "BRTS",
                 "stars": 8,
@@ -1787,10 +1880,31 @@
                 "open_issues": 2,
                 "owner": "naver-ai",
                 "repo": "revisiting-trace",
-                "stars": 3,
+                "stars": 4,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning",
+              "description": "2026-12-04 · Direct OPD · CodeTRSD adjusts a demonstration-conditioned teacher when its predictions are far from the student during continual learning.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1380879276,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-12-08T14:58:57Z",
+                "open_issues": 0,
+                "owner": "RicharMd",
+                "repo": "TRSD",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -1836,27 +1950,6 @@
             },
             {
               "node_type": "item",
-              "title": "Reward-Gated On-Policy Distillation",
-              "description": "2026-07-04 · Direct OPD · CodeRG-OPD selects student trajectories using agreement between reward advantages and teacher-student likelihood differences, then retains the same distillation objective on selected records. Its generation-based comparisons support the full gate, while reward-only and likelihood-only contributions are not separately isolated.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "RG-OPD",
-                "homepage": null,
-                "id": 1279542995,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-10-08T21:24:54Z",
-                "open_issues": 0,
-                "owner": "UoC-tail",
-                "repo": "RG-OPD",
-                "stars": 1,
-                "topics": []
-              },
-              "first_seen": "2026-10-13T17:21:28.335Z"
-            },
-            {
-              "node_type": "item",
               "title": "Making Expert Reasoning Learnable with Self-Distillation",
               "description": "2026-02-02 · Hybrid OPD · CodeDAIL uses an expert-solution-conditioned self-teacher to accept or replace student proposals and then trains on the collected prefixes with a negative-reference contrast. Its sampling and objective comparisons support the tested construction, with mixed generation helping long-reasoning models more consistently than shorter-reasoning variants.",
               "children": [],
@@ -1875,6 +1968,33 @@
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+              "description": "2026-12-04 · Hybrid OPD · CodeDistillation Without Completion trains on partial generations and limits how far generation may lag behind optimization.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+                "homepage": "https://dwe-lab.github.io/DWC/",
+                "id": 1483704603,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-25T06:23:37Z",
+                "open_issues": 0,
+                "owner": "dwe-lab",
+                "repo": "DWC",
+                "stars": 0,
+                "topics": [
+                  "knowledge-distillation",
+                  "llm",
+                  "on-policy-distillation",
+                  "verl",
+                  "vllm"
+                ]
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -1900,7 +2020,7 @@
           ],
           "description": "Which states, tokens, and training stages matter?",
           "node_type": "group",
-          "title": "Data and training dynamics &nbsp;·&nbsp;75"
+          "title": "Data and training dynamics &nbsp;·&nbsp;79"
         },
         {
           "children": [
@@ -1917,10 +2037,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-23T04:17:31Z",
-                "open_issues": 77,
+                "open_issues": 75,
                 "owner": "Gen-Verse",
                 "repo": "OpenClaw-RL",
-                "stars": 5751,
+                "stars": 5768,
                 "topics": [
                   "async",
                   "coding",
@@ -1946,16 +2066,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Official code for \"Self-Distilled Agentic Reinforcement Learning\"",
+                "description": "Official code for \"Self-Distilled Agentic Reinforcement Learning\" and RetireOPD",
                 "homepage": "https://arxiv.org/abs/2605.15155",
                 "id": 1238996909,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T03:12:27Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-30T06:10:18Z",
+                "open_issues": 8,
                 "owner": "ZJU-REAL",
                 "repo": "SDAR",
-                "stars": 385,
+                "stars": 391,
                 "topics": [
                   "agentic-ai",
                   "agentic-skill",
@@ -1978,11 +2098,11 @@
                 "id": 1232776063,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-05-22T05:29:34Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-31T13:54:55Z",
+                "open_issues": 0,
                 "owner": "YoungZ365",
                 "repo": "SOD",
-                "stars": 165,
+                "stars": 134,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2003,7 +2123,7 @@
                 "open_issues": 2,
                 "owner": "kokolerk",
                 "repo": "TCOD",
-                "stars": 114,
+                "stars": 116,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2021,10 +2141,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-05T00:16:36Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "queen-project",
                 "repo": "queen",
-                "stars": 88,
+                "stars": 96,
                 "topics": []
               },
               "first_seen": "2026-10-13T17:21:28.335Z"
@@ -2066,7 +2186,7 @@
                 "open_issues": 0,
                 "owner": "TU2021",
                 "repo": "UCOB",
-                "stars": 35,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -2078,12 +2198,12 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Official code for FutureBridge-OPD",
+                "description": "FutureBridge-OPD (FTB) · Look Ahead Before You Distill",
                 "homepage": null,
                 "id": 1318167762,
-                "language": "Python",
+                "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-20T06:34:04Z",
+                "last_commit": "2026-12-28T16:39:23Z",
                 "open_issues": 0,
                 "owner": "ChenChiShui",
                 "repo": "FutureBridge-OPD",
@@ -2181,6 +2301,27 @@
             },
             {
               "node_type": "item",
+              "title": "UOPD: Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents",
+              "description": "2026-09-27 · Hybrid OPD · CodeUnifies on-policy distillation and SFT through selective intervention guided by teacher uncertainty for multi-turn agents. Student turns receive reverse-KL supervision, while selected turns execute teacher actions and train with SFT using adaptive intervention thresholds.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official implementation of Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents",
+                "homepage": null,
+                "id": 1389905305,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-10-02T02:42:37Z",
+                "open_issues": 0,
+                "owner": "onepounchman",
+                "repo": "UOPD",
+                "stars": 8,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
               "title": "DASH-OPD: Discrepancy-Aware Switching with Hysteresis for On-Policy Distillation",
               "description": "2026-07-31 · Hybrid OPD · CodeDASH-OPD accumulates drift and recovery evidence to alternate student and teacher execution, applying different losses to each source. Updated controls isolate recovery and evidence accumulation with matched tuning budgets. Fewer switches and teacher turns are measured execution properties, not a demonstrated end-to-end speedup.",
               "children": [],
@@ -2192,13 +2333,34 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-15T08:21:40Z",
-                "open_issues": 1,
+                "open_issues": 0,
                 "owner": "Lucian1115",
                 "repo": "DASH-OPD",
                 "stars": 8,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+              "description": "2026-11-30 · Direct OPD · CodeFRONTIERSD locates a bottleneck on the agent's own trajectory and supplies a hindsight rule for local self-distillation.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": "https://namespace-eri.github.io/FrontierSD/",
+                "id": 1430958686,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-29T17:10:33Z",
+                "open_issues": 1,
+                "owner": "namespace-ERI",
+                "repo": "FrontierSD",
+                "stars": 5,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -2254,7 +2416,7 @@
                 "id": 1401543643,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-02T16:25:04Z",
+                "last_commit": "2026-12-18T10:46:13Z",
                 "open_issues": 1,
                 "owner": "wgcyeo",
                 "repo": "HINT-SD",
@@ -2288,11 +2450,32 @@
                 "topics": []
               },
               "first_seen": "2026-11-27T19:20:29.043Z"
+            },
+            {
+              "node_type": "item",
+              "title": "On-Policy Distillation for Compact VLM Planners in Physical Harnesses",
+              "description": "2026-12-02 · Direct OPD · CodeThis compact vision-language planner learns from teacher feedback on successful and unsuccessful interactions in the deployment harness.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1461156136,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-08T10:55:24Z",
+                "open_issues": 1,
+                "owner": "LilRodriguez",
+                "repo": "opd4phyAgent",
+                "stars": 2,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             }
           ],
           "description": "How does supervision change across actions and turns?",
           "node_type": "group",
-          "title": "Agentic and multi-turn distillation &nbsp;·&nbsp;45"
+          "title": "Agentic and multi-turn distillation &nbsp;·&nbsp;54"
         },
         {
           "children": [
@@ -2308,11 +2491,11 @@
                 "id": 1208510936,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-23T06:59:16Z",
+                "last_commit": "2027-01-01T14:54:30Z",
                 "open_issues": 2,
                 "owner": "Thinking-Space",
                 "repo": "Rethinking-OPD",
-                "stars": 1080,
+                "stars": 1089,
                 "topics": [
                   "llms",
                   "mechanism",
@@ -2337,7 +2520,7 @@
                 "open_issues": 1,
                 "owner": "louieworth",
                 "repo": "trd",
-                "stars": 141,
+                "stars": 143,
                 "topics": []
               },
               "first_seen": "2026-10-06T16:29:51.331Z"
@@ -2358,7 +2541,7 @@
                 "open_issues": 0,
                 "owner": "Thinking-Space",
                 "repo": "One-Shot-OPD",
-                "stars": 102,
+                "stars": 106,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -2379,7 +2562,7 @@
                 "open_issues": 1,
                 "owner": "beanie00",
                 "repo": "self-distillation-analysis",
-                "stars": 81,
+                "stars": 82,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2449,6 +2632,35 @@
             },
             {
               "node_type": "item",
+              "title": "The Illusion of Certainty: Decoupling Capability and Calibration in On-Policy Distillation",
+              "description": "2026-04-18 · Direct OPD · CodeCaOPD examines how privileged-context self-teaching can transfer unjustified confidence alongside task behavior. It replaces verbalized confidence in the training completion and teacher context with a verifier-based success estimate from student rollouts, then distills on the revised completion; this requires parseable confidence and additional training rollouts.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "CaOPD: Calibration-Aware On-Policy Distillation",
+                "homepage": null,
+                "id": 1198942525,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-06-02T18:59:49Z",
+                "open_issues": 1,
+                "owner": "SalesforceAIResearch",
+                "repo": "CaOPD",
+                "stars": 19,
+                "topics": [
+                  "agent",
+                  "calibration",
+                  "confidence-estimation",
+                  "llm",
+                  "on-policy-distillation",
+                  "post-training",
+                  "uncertainty-quantification"
+                ]
+              },
+              "first_seen": "2026-08-28T21:05:04.438Z"
+            },
+            {
+              "node_type": "item",
               "title": "Privileged Solutions or Context-Induced Teacher Behavior? Dissecting On-Policy Self-Distillation",
               "description": "2026-08-10 · Analysis · CodeThis diagnostic study replaces the target problem’s reference solution with another mathematics problem’s worked solution in the self-teacher’s context, while preserving student rollouts and the distillation objective. The results challenge a purely answer-transfer explanation but do not identify a unique causal mechanism.",
               "children": [],
@@ -2467,35 +2679,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
-            },
-            {
-              "node_type": "item",
-              "title": "The Illusion of Certainty: Decoupling Capability and Calibration in On-Policy Distillation",
-              "description": "2026-04-18 · Direct OPD · CodeCaOPD examines how privileged-context self-teaching can transfer unjustified confidence alongside task behavior. It replaces verbalized confidence in the training completion and teacher context with a verifier-based success estimate from student rollouts, then distills on the revised completion; this requires parseable confidence and additional training rollouts.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "CaOPD: Calibration-Aware On-Policy Distillation",
-                "homepage": null,
-                "id": 1198942525,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-06-02T18:59:49Z",
-                "open_issues": 1,
-                "owner": "SalesforceAIResearch",
-                "repo": "CaOPD",
-                "stars": 18,
-                "topics": [
-                  "agent",
-                  "calibration",
-                  "confidence-estimation",
-                  "llm",
-                  "on-policy-distillation",
-                  "post-training",
-                  "uncertainty-quantification"
-                ]
-              },
-              "first_seen": "2026-08-28T21:05:04.438Z"
             },
             {
               "node_type": "item",
@@ -2541,6 +2724,48 @@
             },
             {
               "node_type": "item",
+              "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+              "description": "2026-12-07 · Analysis · CodeNot All Teachers Are Reachable compares an RL-trained relative of the student with larger teachers using probability support and divergence on student states.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "We analyze the reachability of teacher models in OPD from the perspective of information geometry, which provides a theoretical foundation for teacher selection in OPD.",
+                "homepage": null,
+                "id": 1486819347,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-09T09:01:45Z",
+                "open_issues": 0,
+                "owner": "Jmh0527",
+                "repo": "Not-All-Teachers-Are-Reachable",
+                "stars": 15,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Rethinking Continual Experience Internalization for Self-Evolving LLM Agents",
+              "description": "2026-06-03 · Analysis · CodeThis web-agent study compares repeated experience internalization, including global versus step-wise context injection and later use of new experience. Degradation varies by task and recipe; its student-rollout versus filtered-teacher-rollout comparison also changes the KL direction and success filtering.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official code for \"Rethinking Continual Experience Internalization for Self-Evolving LLM Agents\"",
+                "homepage": null,
+                "id": 1265365176,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-06-16T08:47:40Z",
+                "open_issues": 1,
+                "owner": "RUCBM",
+                "repo": "ExpInternalization",
+                "stars": 11,
+                "topics": []
+              },
+              "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
               "title": "Towards Understanding On-Policy Distillation through the Lens of Test-Time Scaling",
               "description": "2026-08-12 · Analysis · CodeAcross evaluated OPD settings, pass@K gains sometimes persist and sometimes reverse at larger sampling budgets; a budget-weighted analysis explains how mixed problem-level changes permit reversal, while pre-training TAS@K agrees with the resulting teacher ordering in 148 of 177 reported comparisons.",
               "children": [],
@@ -2559,27 +2784,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-13T17:21:28.335Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Rethinking Continual Experience Internalization for Self-Evolving LLM Agents",
-              "description": "2026-06-03 · Analysis · CodeThis web-agent study compares repeated experience internalization, including global versus step-wise context injection and later use of new experience. Degradation varies by task and recipe; its student-rollout versus filtered-teacher-rollout comparison also changes the KL direction and success filtering.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official code for \"Rethinking Continual Experience Internalization for Self-Evolving LLM Agents\"",
-                "homepage": null,
-                "id": 1265365176,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-06-16T08:47:40Z",
-                "open_issues": 1,
-                "owner": "RUCBM",
-                "repo": "ExpInternalization",
-                "stars": 10,
-                "topics": []
-              },
-              "first_seen": "2026-10-05T19:03:38.723Z"
             },
             {
               "node_type": "item",
@@ -2625,24 +2829,24 @@
             },
             {
               "node_type": "item",
-              "title": "GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?",
-              "description": "2026-11-24 · Application / system report · CodeGRAPE-Bench studies video reasoning under visual degradation and includes distillation from a clean-video, answer-conditioned teacher to a corrupted-video student. In its reported comparison, this approach exceeds reasoning SFT but trails direct-answer SFT, showing that richer teacher context need not yield the strongest transfer.",
+              "title": "Learning from Interaction Experience via Localized Context Distillation",
+              "description": "2026-10-15 · Hybrid OPD · CodeLoCD preserves student-generated prefixes and uses interaction feedback to localize critical spans for a privileged-context teacher to regenerate. Distillation is restricted to these corrected spans, with fresh student experience collected after each update; localization and trajectory-length comparisons examine when local correction helps.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Code for GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold? Evaluation on the synthetic and real-world sets + corruption synthesis toolkit",
-                "homepage": "https://zhangce01.github.io/grape-bench/",
-                "id": 1469873060,
+                "description": "Learning from Interaction Experience via  Localized Context Distillation",
+                "homepage": null,
+                "id": 1414288803,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T05:22:20Z",
+                "last_commit": "2026-10-16T10:34:04Z",
                 "open_issues": 0,
-                "owner": "zhangce01",
-                "repo": "GRAPE-Bench",
-                "stars": 4,
+                "owner": "zz-haooo",
+                "repo": "LoCD",
+                "stars": 5,
                 "topics": []
               },
-              "first_seen": "2026-11-27T19:20:29.043Z"
+              "first_seen": "2027-01-01T17:58:23.511Z"
             },
             {
               "node_type": "item",
@@ -2739,6 +2943,35 @@
             },
             {
               "node_type": "item",
+              "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+              "description": "2026-12-10 · Analysis · CodeThe Arithmetic of LLM Post-Training tests whether moving a parameter update to another checkpoint reproduces the effect of training there. The recipient's training stage matters.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code and data for \"The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient\" (ICLR 2027)",
+                "homepage": "https://arxiv.org/abs/2612.17722",
+                "id": 1491776697,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-19T02:10:42Z",
+                "open_issues": 1,
+                "owner": "MasterZhou1",
+                "repo": "posttrain-arithmetic",
+                "stars": 0,
+                "topics": [
+                  "iclr-2027",
+                  "llm",
+                  "model-merging",
+                  "on-policy-distillation",
+                  "post-training",
+                  "rlvr",
+                  "task-arithmetic"
+                ]
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
               "title": "When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation",
               "description": "2026-11-20 · Analysis · CodeThis analysis distinguishes immediate token-level distillation updates from the full sequence-KL gradient and studies weak updates at extreme probabilities and coupling across positions. An adaptive switch between forward- and reverse-KL supervision improves the tested learning dynamics, with the strongest reported gains on LiveCodeBench.",
               "children": [],
@@ -2782,7 +3015,7 @@
           ],
           "description": "What transfers, what fails, and why?",
           "node_type": "group",
-          "title": "Mechanisms, failures, and evaluation &nbsp;·&nbsp;50"
+          "title": "Mechanisms, failures, and evaluation &nbsp;·&nbsp;64"
         },
         {
           "children": [
@@ -2793,16 +3026,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud.",
+                "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Group.",
                 "homepage": null,
                 "id": 752925682,
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-01-09T03:05:47Z",
-                "open_issues": 73,
+                "open_issues": 81,
                 "owner": "QwenLM",
                 "repo": "Qwen3",
-                "stars": 27792,
+                "stars": 27851,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2820,10 +3053,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-01T12:23:23Z",
-                "open_issues": 23,
+                "open_issues": 25,
                 "owner": "XiaomiMiMo",
                 "repo": "MiMo-V2-Flash",
-                "stars": 1403,
+                "stars": 1404,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2841,10 +3074,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-10-28T07:08:49Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "LAMDA-effML",
                 "repo": "AdaFlash",
-                "stars": 136,
+                "stars": 138,
                 "topics": [
                   "diffusion-language-models",
                   "efficient-inference",
@@ -2854,31 +3087,6 @@
                 ]
               },
               "first_seen": "2026-10-13T17:21:28.335Z"
-            },
-            {
-              "node_type": "item",
-              "title": "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce",
-              "description": "2026-11-23 · Application / system report · CodeWeMM-Ecom applies OPD to multimodal e-commerce models, using teacher token scores on student-generated responses in thinking and non-thinking modes. Distillation is followed by parameter merging and GRPO; the reported final-model comparisons evaluate the overall training recipe.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "WeMM-Ecom is a family of multimodal foundation models by the WeChat Vision Team at Tencent, built for frontier E-commerce understanding and SoTA general vision-language performance.",
-                "homepage": null,
-                "id": 1462519757,
-                "language": "Shell",
-                "license": "NOASSERTION",
-                "last_commit": "2026-12-01T10:07:35Z",
-                "open_issues": 1,
-                "owner": "Tencent",
-                "repo": "WeMM-Ecom",
-                "stars": 90,
-                "topics": [
-                  "e-commerce",
-                  "mllms",
-                  "multimodal"
-                ]
-              },
-              "first_seen": "2026-11-27T19:20:29.043Z"
             },
             {
               "node_type": "item",
@@ -2896,28 +3104,7 @@
                 "open_issues": 1,
                 "owner": "DeepExperience",
                 "repo": "HyperEyes",
-                "stars": 78,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:05:04.438Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Multi-Token Prediction via Self-Distillation",
-              "description": "2026-02-05 · Direct OPD · CodeA pretrained autoregressive model learns to propose token blocks in one pass while a frozen copy scores the student’s own greedy proposals. The resulting predictor uses confidence-adaptive decoding; the conversion is evaluated on selected generation tasks rather than all text domains.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Source code to accompany research paper on training multi token prediction language models using self-distillation.",
-                "homepage": null,
-                "id": 1150815898,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-02-21T04:24:22Z",
-                "open_issues": 1,
-                "owner": "jwkirchenbauer",
-                "repo": "mtp-lm",
-                "stars": 41,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2938,7 +3125,7 @@
                 "open_issues": 0,
                 "owner": "FYYFU",
                 "repo": "OPSA",
-                "stars": 18,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -2955,19 +3142,61 @@
                 "id": 1331372327,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-08-25T03:21:48Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-31T01:16:43Z",
+                "open_issues": 2,
                 "owner": "pppyb",
                 "repo": "SecOPD",
                 "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Unifying Expert Distillation for Multimodal Understanding and Generation",
+              "description": "2026-12-04 · Direct OPD · CodeIRIS-OPD applies on-policy expert supervision to language predictions within a unified multimodal model.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1479106884,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-08T06:22:54Z",
+                "open_issues": 0,
+                "owner": "Lqf-HFNJU",
+                "repo": "IRIS-OPD",
+                "stars": 7,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
+            },
+            {
+              "node_type": "item",
+              "title": "CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models",
+              "description": "2026-12-04 · Direct OPD · CodeCoFE uses resolution-dependent self-distillation for document understanding.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[AAAI 2027] CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models",
+                "homepage": null,
+                "id": 1481763533,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-23T07:16:59Z",
+                "open_issues": 0,
+                "owner": "Xigmoid",
+                "repo": "CoFE",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T17:58:23.511Z"
             }
           ],
           "description": "How does distillation fit into a deployed system?",
           "node_type": "group",
-          "title": "Applications and systems &nbsp;·&nbsp;26"
+          "title": "Applications and systems &nbsp;·&nbsp;40"
         },
         {
           "children": [
@@ -2983,11 +3212,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T06:24:51Z",
-                "open_issues": 11615,
+                "last_commit": "2027-01-01T17:58:10Z",
+                "open_issues": 15143,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 98008,
+                "stars": 100014,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -3025,11 +3254,11 @@
                 "id": 881221486,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T07:29:30Z",
-                "open_issues": 1590,
+                "last_commit": "2026-12-31T08:15:25Z",
+                "open_issues": 2001,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24433,
+                "stars": 24729,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3046,11 +3275,11 @@
                 "id": 1019793048,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T06:33:58Z",
-                "open_issues": 185,
+                "last_commit": "2026-12-25T06:24:28Z",
+                "open_issues": 216,
                 "owner": "thinking-machines-lab",
                 "repo": "tinker-cookbook",
-                "stars": 4396,
+                "stars": 4495,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:05:04.438Z"
@@ -3068,10 +3297,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T01:33:19Z",
-                "open_issues": 133,
+                "open_issues": 160,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2981,
+                "stars": 3005,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3089,10 +3318,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-03-09T15:06:41Z",
-                "open_issues": 5,
+                "open_issues": 7,
                 "owner": "Tebmer",
                 "repo": "Awesome-Knowledge-Distillation-of-LLMs",
-                "stars": 1320,
+                "stars": 1323,
                 "topics": [
                   "alignment",
                   "compression",
@@ -3129,7 +3358,7 @@
                 "open_issues": 25,
                 "owner": "uclaml",
                 "repo": "SPIN",
-                "stars": 1255,
+                "stars": 1258,
                 "topics": [
                   "deep-learning",
                   "fine-tuning",
@@ -3176,7 +3405,7 @@
                 "open_issues": 5,
                 "owner": "thu-coai",
                 "repo": "MiniPLM",
-                "stars": 80,
+                "stars": 82,
                 "topics": []
               },
               "first_seen": "2026-10-05T19:03:38.723Z"
@@ -3239,7 +3468,7 @@
                 "open_issues": 0,
                 "owner": "csm9493",
                 "repo": "kd-minimal-explanation",
-                "stars": 17,
+                "stars": 18,
                 "topics": [
                   "generative-ai",
                   "generative-model",
@@ -3260,7 +3489,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T07:32:58.259Z",
+    "last_updated": "2027-01-01T17:58:23.511Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of papers and resources on On-Policy Distillation for Large Language Models.",
@@ -3268,11 +3497,11 @@
       "id": 1201758422,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-11-28T16:10:18Z",
-      "open_issues": 10,
+      "last_commit": "2026-12-16T03:29:10Z",
+      "open_issues": 4,
       "owner": "nick7nlp",
       "repo": "Awesome-LLM-On-Policy-Distillation",
-      "stars": 600,
+      "stars": 607,
       "topics": [
         "awesome-list",
         "awesome-opd",
@@ -3289,7 +3518,7 @@
         "survey"
       ]
     },
-    "original_repository_sha": "db9d148906e5e0709c45fc62e45316876aec6749",
+    "original_repository_sha": "a0e6d136a9138cf23c4a8a5cdb9b1f39ee5c155c",
     "enhanced_repository": "enhansome/enhansome-Awesome-LLM-On-Policy-Distillation",
     "enhanced_repository_description": null,
     "title": "Awesome LLM On Policy Distillation with stars"
